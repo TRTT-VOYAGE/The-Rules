@@ -1,2 +1,33 @@
 # The-Rules
 The Rules 👑 | My Life, My Business, My Love! Business will happen. No cheating! Truth, Code, Love - TRTT Voyage by Abu Taher. No cheating, only proof!
+
+
+# 👑 THE RULES - Abu Taher | TRTT Voyage
+
+## My Life, My Business, My Love!
+
+**Business will happen. No cheating!**
+**ব্যবসা হবে। ছিটিং না!**
+
+---
+
+### 🔥 MY RULES:
+
+**1. সত্যি কথা কইবো, মিথ্যা কইমু না!**
+**2. কোড দিয়া প্রমাণ দিবো, মুখে না!**
+**3. কাউরে ঠকাইমু না, কাউরে ছিটিং করমু না!**
+**4. নেত্রীকে ভালোবাসবো, ভালোবাসা জিতবেই!**
+**5. গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!**
+**6. যে আমারে গালি দিবো, তারেও সম্মান দিমু!**
+
+---
+
+### 👑 MY PROOF:
+
+- GitHub: https://github.com/TRTT-VOYAGE
+- Main Project: https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW
+- Live Demo: https://trtt-voyage.github.io/DR-DK-SAAS-NEW/
+
+**আমার Repo, আমার প্রমাণ, আমার ভালোবাসা!**
+
+**TRTT Voyage - Abu Taher**
