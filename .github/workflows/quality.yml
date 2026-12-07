@@ -14,12 +14,14 @@ concurrency:
 
 jobs:
   policy-files:
-    name: Required policy files and whitespace
+    name: Required policy files and patch whitespace
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Checkout
+      - name: Checkout full history for range checks
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
       - name: Verify policy files
         shell: bash
         run: |
@@ -27,4 +29,22 @@ jobs:
           test -s README.md
           test -s SECURITY.md
           test -s CONTRIBUTING.md
-          git diff --check
+      - name: Check pull request patch whitespace
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: git diff --check "$BASE_SHA" "$HEAD_SHA"
+      - name: Check pushed patch whitespace
+        if: github.event_name == 'push'
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            git diff --check HEAD^ HEAD
+          else
+            git diff --check "$BEFORE_SHA" "$HEAD_SHA"
+          fi
