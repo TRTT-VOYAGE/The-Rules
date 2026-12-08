@@ -38,7 +38,7 @@
 </g>
 <g transform="translate(510 535)">
 <rect x="0" y="0" width="420" height="315" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
-<text x="22" y="42" fill="#D6A542" font-family="Arial,sans-serif" font-size="25" font-weight="700">05 / FREE TOOLS</text>
+<text x="22" y="42" fill="#D6A542" font-family="Arial,sans-serif" font-size="21" font-weight="700">05 / TRTT VOYAGE FREE TOOLS</text>
 <text x="22" y="88" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="20" font-weight="700">Standalone utility collection</text>
 <text x="22" y="132" fill="#D1FAE5" font-family="Arial,sans-serif" font-size="17">Intended home for independent tools; catalogue and code review pending.</text>
 <rect x="22" y="238" width="250" height="42" rx="9" fill="#374151"/>
@@ -46,7 +46,7 @@
 </g>
 <g transform="translate(960 535)">
 <rect x="0" y="0" width="420" height="315" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
-<text x="22" y="42" fill="#D6A542" font-family="Arial,sans-serif" font-size="25" font-weight="700">06 / ALL LIVE</text>
+<text x="22" y="42" fill="#D6A542" font-family="Arial,sans-serif" font-size="21" font-weight="700">06 / TRTT VOYAGE ALL LIVE</text>
 <text x="22" y="88" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="20" font-weight="700">Live web and content workspace</text>
 <text x="22" y="132" fill="#D1FAE5" font-family="Arial,sans-serif" font-size="17">Intended public web destination; deployment and integrations unverified.</text>
 <rect x="22" y="238" width="250" height="42" rx="9" fill="#374151"/>
