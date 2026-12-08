@@ -21,6 +21,8 @@ The Rules 👑 | My Life, My Business, My Love! Business will happen. No cheatin
 **6. যে আমারে গালি দিবো, তারেও সম্মান দিমু!**
 
 ---
+work like #Automated_GitOps_&_AI-Driven_Workflow
+#Headless_AI-Powered_Content_Pipeline system. every time first make reposite blueprint,find problem and fix it for 100% valid code.no fake code. its final. work like smart not studip dump
 
 ### 👑 MY PROOF:
 
