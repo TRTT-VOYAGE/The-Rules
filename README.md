@@ -113,15 +113,23 @@ flowchart LR
 
 A platform is **NOT CONNECTED** until permissions, configuration, integration tests and evidence are checked. Prefer one primary host per application unless an architecture decision justifies more.
 
-## 📰 Publishing & Build Journey
+## 📰 Publishing & Build Journey · 👑 Owner Governance
+
+<img src="assets/governance/publishing-owner-governance.svg" alt="TRTT Voyage publishing workflow, coverage lanes, private diary safeguards and six Owner governance rules" width="100%">
+
+<details>
+<summary>Read the publishing and governance rules as text</summary>
+
+### Publishing workflow
 
 `SOURCE → VERIFY FACTS → DRAFT → OWNER REVIEW → APPROVE → PUBLISH → DISTRIBUTE`
 
-Coverage lanes: Open Source & GitHub · AI / Developer News · SaaS / CRM / ERP / EPM · Apps & Tools · Travel Guides · Our Build Journey.
+**Coverage lanes:** Open Source & GitHub · AI / Developer News · SaaS / CRM / ERP / EPM · Apps & Tools · Travel Guides · Our Build Journey.
 
-**MY Diary is private by default.** Personal content is never published automatically. Build Journey entries must describe verifiable engineering work.
+- **MY Diary is private by default.** Personal content is never published automatically.
+- Build Journey entries must describe verifiable engineering work.
 
-## 👑 Owner Governance
+### Owner Governance
 
 - **Founder / Owner:** ABU TAHER · TRTT VOYAGE.
 - AI may inspect, plan, code, test, document and prepare PRs within granted access.
@@ -129,6 +137,8 @@ Coverage lanes: Open Source & GitHub · AI / Developer News · SaaS / CRM / ERP 
 - Never expose secrets, publish private diary content, or claim unverified results.
 - Every change records scope, changed files, risks, test evidence and rollback notes when relevant.
 - No blind fleet-wide edits. Audit first; onboard repositories in controlled waves.
+
+</details>
 
 ## 📚 Read the full rules
 
