@@ -4,7 +4,7 @@
 
 ### DR-DK SOVEREIGN AI OS · THE GOVERNED REPOSITORY ECOSYSTEM
 
-**RISE FROM ASHES | FOUNDER**  
+**RISE FROM ASHES | FOUNDER**
 **WE ARE NOT A USER. WE ARE THE OS!**
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage Sovereign AI OS — emerald and gold architecture" width="100%">
