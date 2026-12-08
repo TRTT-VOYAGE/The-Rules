@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1160" viewBox="0 0 1200 1160">
+  <title>TRTT Voyage — Publishing and Owner Governance</title>
+  <desc>Seven-stage publishing workflow, six coverage lanes, private-by-default diary safeguards, verifiable Build Journey standards, and six Owner governance rules for the DR-DK Sovereign AI OS.</desc>
+  <rect width="1200" height="1160" rx="28" fill="#071D1B"/>
+  <rect x="24" y="24" width="1152" height="1112" rx="22" fill="none" stroke="#D6A542" stroke-width="2"/>
+  <text x="600" y="76" text-anchor="middle" fill="#FFD700" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">TRTT VOYAGE · THE RULES</text>
+  <text x="600" y="126" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="34" font-weight="700">PUBLISHING &amp; OWNER GOVERNANCE</text>
+  <text x="600" y="158" text-anchor="middle" fill="#BFD4CA" font-family="Arial,sans-serif" font-size="16">TRUSTED CONTENT · HUMAN AUTHORITY · VERIFIED ENGINEERING</text>
+
+  <text x="72" y="218" fill="#FFD700" font-family="Arial,sans-serif" font-size="20" font-weight="700">01 · PUBLISHING WORKFLOW</text>
+  <g font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="56" y="244" width="138" height="72" rx="12" fill="#0C5B46" stroke="#D6A542" stroke-width="2"/>
+    <text x="125" y="286" fill="#FFFFFF">SOURCE</text>
+    <path d="M198 280 H218" stroke="#FFD700" stroke-width="3"/><path d="M211 273 L219 280 L211 287" fill="none" stroke="#FFD700" stroke-width="3"/>
+    <rect x="224" y="244" width="138" height="72" rx="12" fill="#0C5B46" stroke="#D6A542" stroke-width="2"/>
+    <text x="293" y="276" fill="#FFFFFF">VERIFY</text><text x="293" y="296" fill="#FFFFFF">FACTS</text>
+    <path d="M366 280 H386" stroke="#FFD700" stroke-width="3"/><path d="M379 273 L387 280 L379 287" fill="none" stroke="#FFD700" stroke-width="3"/>
+    <rect x="392" y="244" width="138" height="72" rx="12" fill="#0C5B46" stroke="#D6A542" stroke-width="2"/>
+    <text x="461" y="286" fill="#FFFFFF">DRAFT</text>
+    <path d="M534 280 H554" stroke="#FFD700" stroke-width="3"/><path d="M547 273 L555 280 L547 287" fill="none" stroke="#FFD700" stroke-width="3"/>
+    <rect x="560" y="244" width="138" height="72" rx="12" fill="#174338" stroke="#FFD700" stroke-width="2"/>
+    <text x="629" y="276" fill="#FFFFFF">OWNER</text><text x="629" y="296" fill="#FFFFFF">REVIEW</text>
+    <path d="M702 280 H722" stroke="#FFD700" stroke-width="3"/><path d="M715 273 L723 280 L715 287" fill="none" stroke="#FFD700" stroke-width="3"/>
+    <rect x="728" y="244" width="138" height="72" rx="12" fill="#174338" stroke="#FFD700" stroke-width="2"/>
+    <text x="797" y="286" fill="#FFFFFF">APPROVE</text>
+    <path d="M870 280 H890" stroke="#FFD700" stroke-width="3"/><path d="M883 273 L891 280 L883 287" fill="none" stroke="#FFD700" stroke-width="3"/>
+    <rect x="896" y="244" width="112" height="72" rx="12" fill="#0C5B46" stroke="#D6A542" stroke-width="2"/>
+    <text x="952" y="286" fill="#FFFFFF">PUBLISH</text>
+    <path d="M1012 280 H1032" stroke="#FFD700" stroke-width="3"/><path d="M1025 273 L1033 280 L1025 287" fill="none" stroke="#FFD700" stroke-width="3"/>
+    <rect x="1038" y="244" width="106" height="72" rx="12" fill="#0C5B46" stroke="#D6A542" stroke-width="2"/>
+    <text x="1091" y="286" fill="#FFFFFF">SHARE</text>
+  </g>
+
+  <text x="72" y="378" fill="#FFD700" font-family="Arial,sans-serif" font-size="20" font-weight="700">02 · COVERAGE LANES</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="402" width="344" height="86" rx="14" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="82" y="438" fill="#FFD700" font-size="18" font-weight="700">OPEN SOURCE &amp; GITHUB</text>
+    <text x="82" y="464" fill="#D4E3DC" font-size="14">Repositories · releases · community</text>
+    <rect x="428" y="402" width="344" height="86" rx="14" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="454" y="438" fill="#FFD700" font-size="18" font-weight="700">AI / DEVELOPER NEWS</text>
+    <text x="454" y="464" fill="#D4E3DC" font-size="14">Research · engineering · ecosystem</text>
+    <rect x="800" y="402" width="344" height="86" rx="14" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="826" y="438" fill="#FFD700" font-size="18" font-weight="700">SAAS / CRM / ERP / EPM</text>
+    <text x="826" y="464" fill="#D4E3DC" font-size="14">Products · workflows · business systems</text>
+    <rect x="56" y="506" width="344" height="86" rx="14" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <text x="82" y="542" fill="#FFD700" font-size="18" font-weight="700">APPS &amp; TOOLS</text>
+    <text x="82" y="568" fill="#D4E3DC" font-size="14">Useful software · honest reviews</text>
+    <rect x="428" y="506" width="344" height="86" rx="14" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <text x="454" y="542" fill="#FFD700" font-size="18" font-weight="700">TRAVEL GUIDES</text>
+    <text x="454" y="568" fill="#D4E3DC" font-size="14">Places · practical guidance · updates</text>
+    <rect x="800" y="506" width="344" height="86" rx="14" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <text x="826" y="542" fill="#FFD700" font-size="18" font-weight="700">OUR BUILD JOURNEY</text>
+    <text x="826" y="568" fill="#D4E3DC" font-size="14">Verifiable engineering work only</text>
+  </g>
+
+  <rect x="56" y="622" width="1088" height="116" rx="16" fill="#2A2415" stroke="#FFD700" stroke-width="2"/>
+  <text x="84" y="660" fill="#FFD700" font-family="Arial,sans-serif" font-size="20" font-weight="700">PRIVACY GUARDRAIL · MY DIARY</text>
+  <text x="84" y="694" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700">PRIVATE BY DEFAULT</text>
+  <text x="340" y="694" fill="#E8E1CF" font-family="Arial,sans-serif" font-size="16">Personal content is never published automatically.</text>
+  <text x="84" y="720" fill="#E8E1CF" font-family="Arial,sans-serif" font-size="15">Build Journey posts require evidence of the engineering work described.</text>
+
+  <text x="72" y="794" fill="#FFD700" font-family="Arial,sans-serif" font-size="20" font-weight="700">03 · OWNER GOVERNANCE</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="818" width="528" height="76" rx="12" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <text x="82" y="849" fill="#FFD700" font-size="17" font-weight="700">01 · FOUNDER / OWNER</text>
+    <text x="82" y="875" fill="#FFFFFF" font-size="15">ABU TAHER · TRTT VOYAGE</text>
+    <rect x="616" y="818" width="528" height="76" rx="12" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <text x="642" y="849" fill="#FFD700" font-size="17" font-weight="700">02 · AUTHORIZED AI WORK</text>
+    <text x="642" y="875" fill="#FFFFFF" font-size="15">Inspect · plan · code · test · document · prepare PRs</text>
+    <rect x="56" y="908" width="528" height="76" rx="12" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="82" y="939" fill="#FFD700" font-size="17" font-weight="700">03 · HUMAN AUTHORITY</text>
+    <text x="82" y="965" fill="#FFFFFF" font-size="15">Owner merges and approves consequential actions</text>
+    <rect x="616" y="908" width="528" height="76" rx="12" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="642" y="939" fill="#FFD700" font-size="17" font-weight="700">04 · PROTECT TRUST</text>
+    <text x="642" y="965" fill="#FFFFFF" font-size="15">No secrets · no private diary leaks · no false claims</text>
+    <rect x="56" y="998" width="528" height="76" rx="12" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="82" y="1029" fill="#FFD700" font-size="17" font-weight="700">05 · CHANGE EVIDENCE</text>
+    <text x="82" y="1055" fill="#FFFFFF" font-size="15">Scope · files · risks · tests · rollback notes as relevant</text>
+    <rect x="616" y="998" width="528" height="76" rx="12" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="642" y="1029" fill="#FFD700" font-size="17" font-weight="700">06 · CONTROLLED ONBOARDING</text>
+    <text x="642" y="1055" fill="#FFFFFF" font-size="15">Audit first · no blind fleet-wide edits · onboard in waves</text>
+  </g>
+  <text x="600" y="1110" text-anchor="middle" fill="#FFD700" font-family="Arial,sans-serif" font-size="17" font-weight="700">BROTHERHOOD · VISION · INNOVATION · TRUTH</text>
+</svg>
