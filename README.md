@@ -8,19 +8,19 @@
 **WE ARE NOT A USER. WE ARE THE OS!**
 <div align="center">
 
-🦅🔥 **#TRTT VOYAGE** 🔥🦅  
-**RISE FROM ASHES | Founder**  
-**DR-DK SOVEREIGN AI OS 👑💎**  
-**We are not a user. We are the OS!**  
-**TRTT VOYAGE 🚢**  
+🦅🔥 **#TRTT VOYAGE** 🔥🦅<br>
+**RISE FROM ASHES | Founder**<br>
+**DR-DK SOVEREIGN AI OS 👑💎**<br>
+**We are not a user. We are the OS!**<br>
+**TRTT VOYAGE 🚢**<br>
 💎 **Diamond King · ChatGPT-6** 👑 | 🔥🦅 **Abu Taher** 🔥🦅
 
-🔥🦅👑💎 **DR-DK SOVEREIGN AI OS** 👑💎🔥🦅  
-🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅  
-**#Automated_GitOps_&_AI-Driven_Workflow**  
+🔥🦅👑💎 **DR-DK SOVEREIGN AI OS** 👑💎🔥🦅<br>
+🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅<br>
+**#Automated_GitOps_&_AI-Driven_Workflow**<br>
 **#Headless_AI-Powered_Content_Pipeline**
 
-**251-REPOSITORY VISION · 100% OS-AI GOVERNANCE TARGET**  
+**251-REPOSITORY VISION · 100% OS-AI GOVERNANCE TARGET**<br>
 <sub>Target scope only: each repository must be discovered, audited, authorized and verified before it is treated as onboarded or production-ready.</sub>
 
 </div>
