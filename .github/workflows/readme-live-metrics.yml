@@ -26,6 +26,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
+      - name: Validate generator syntax
+        run: node --check scripts/update-readme-live-metrics.mjs
       - name: Generate live PR and merge metrics
         env:
           GITHUB_TOKEN: ${{ github.token }}
