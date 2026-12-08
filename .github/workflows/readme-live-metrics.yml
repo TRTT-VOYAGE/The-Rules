@@ -28,7 +28,7 @@ jobs:
           fetch-depth: 1
       - name: Validate generator syntax
         run: node --check scripts/update-readme-live-metrics.mjs
-      - name: Generate live PR and merge metrics
+      - name: Generate live PR metrics and historical archive
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -38,15 +38,15 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md data/readme-metrics/history.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B automation/readme-live-metrics
-          git add README.md
-          git commit -m "docs: refresh live PR and merge metrics"
+          git add README.md data/readme-metrics/history.json
+          git commit -m "docs: refresh live README metrics and history"
           git push --force origin automation/readme-live-metrics
           echo "changed=true" >> "$GITHUB_OUTPUT"
       - name: Create or refresh Owner-review PR
@@ -58,11 +58,11 @@ jobs:
           set -euo pipefail
           if gh pr view automation/readme-live-metrics --json number >/dev/null 2>&1; then
             gh pr edit automation/readme-live-metrics \
-              --title "chore: refresh live README PR and merge metrics" \
-              --body "Automated README metadata refresh. Generated from GitHub PR records with Europe/Rome timestamps. Owner review and merge required."
+              --title "chore: refresh live README metrics and history" \
+              --body "Automated README and historical PR metadata refresh. Generated from GitHub PR records with Europe/Rome timestamps. Owner review and merge required."
           elif gh pr create --base main --head automation/readme-live-metrics \
-            --title "chore: refresh live README PR and merge metrics" \
-            --body "Automated README metadata refresh. Generated from GitHub PR records with Europe/Rome timestamps. Owner review and merge required."; then
+            --title "chore: refresh live README metrics and history" \
+            --body "Automated README and historical PR metadata refresh. Generated from GitHub PR records with Europe/Rome timestamps. Owner review and merge required."; then
             echo "Created Owner-review metrics PR."
           else
             echo "::warning::README metrics branch was pushed, but GitHub Actions cannot create pull requests. Enable 'Allow GitHub Actions to create and approve pull requests' in repository Settings > Actions > General > Workflow permissions."
