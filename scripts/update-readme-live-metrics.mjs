@@ -127,8 +127,21 @@ const activityRows = [...days.entries()].sort((a, b) => b[0].localeCompare(a[0])
 const dailyRows = activityRows.length ? activityRows.join("\n") : "| No PR events recorded | 0 | 0 |";
 const latestPRText = latestPR ? `[#${latestPR.number}](${latestPR.html_url})` : "—";
 const latestMergeText = latestMerge ? `[#${latestMerge.number}](${latestMerge.html_url}) · ${formatItaly(latestMerge.merged_at)}` : "—";
+const recentPRRows = [...prs]
+  .sort((a, b) => b.number - a.number)
+  .slice(0, 8)
+  .map(pr => `| [#${pr.number}](${pr.html_url}) | ${formatItaly(pr.created_at)} | ${formatItaly(pr.merged_at)} | ${pr.merged_at ? "MERGED" : pr.state.toUpperCase()} |`);
+const recentPRTable = recentPRRows.length
+  ? recentPRRows.join("\\n")
+  : "| No pull requests found | — | — | — |";
 const section = [
-  `> **Last synchronized:** ${formatItaly(nowIso)} · **Timezone:** ${timezone} · **Date:** ${today}`,
+  "> **GitHub account:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) · **Activity window:** rolling 12 months · **Refresh target:** every 15 minutes",
+  "",
+  "[![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)",
+  "",
+  "<sub>This heatmap is generated from GitHub's official GraphQL contribution calendar (commits, pull requests, issues and reviews counted by GitHub). The scheduled workflow refreshes the SVG every 15 minutes; GitHub image/CDN caching can add delay. By default, the workflow token may show public contributions only. To include private contribution counts where enabled on the profile, add an Actions secret named <code>PROFILE_READ_TOKEN</code> with the <code>read:user</code> scope. No contribution total is hard-coded.</sub>",
+  "",
+  "### Repository PR & merge ledger",
   "",
   "| Repository-wide PRs | Count |",
   "|---|---:|",
@@ -136,28 +149,19 @@ const section = [
   `| Open | ${openCount} |`,
   `| Merged | ${mergedCount} |`,
   `| Closed without merge | ${closedCount} |`,
-  `| Opened today | ${openedToday.length} |`,
-  `| Merged today | ${mergedToday.length} |`,
   `| Latest PR | ${latestPRText} |`,
   `| Latest merge | ${latestMergeText} |`,
   "",
-  "### 🥇 First README Live Metrics PR",
-  `| Milestone | Evidence |`,
-  `|---|---|`,
-  `| First PR | [#${kickoff.number}](${kickoff.html_url}) · ${kickoff.title.replaceAll("|", "\\|")} |`,
-  `| Opened (Italy) | **${formatItaly(kickoff.created_at)}** |`,
-  `| Merged (Italy) | **${formatItaly(kickoff.merged_at)}** |`,
+  "### Recent repository PR activity (Italy time)",
   "",
-  "### 📅 Historical PR activity (Italy dates)",
-  "",
-  "| Date | PRs opened | PRs merged |",
-  "|---|---:|---:|",
-  dailyRows,
+  "| PR | Opened | Merged | Status |",
+  "|---|---|---|---|",
+  recentPRTable,
   "",
   `**Snapshot archive:** ${history.snapshots.length} local-date snapshot(s) saved in [history.json](data/readme-metrics/history.json). PR event timestamps are backfilled from GitHub records; daily point-in-time snapshots begin ${history.snapshots[0]?.date_italy ?? today}.`,
   "",
-  "<sub>Generated from GitHub Pull Requests API. Europe/Rome timestamps. Historical PR event dates are reconstructed from GitHub metadata; daily count snapshots are retained from the first successful archive run. This dashboard is metadata, not a code-quality or production-readiness claim.</sub>",
-].join("\n");
+  "<sub>Account-wide contributions and repository-specific PR totals are different metrics. They are shown separately and must not be added together. Repository data is generated from the GitHub Pull Requests API; this ledger is metadata, not a code-quality or production-readiness claim.</sub>",
+]
 const readmePath = "README.md";
 const content = await readFile(readmePath, "utf8");
 const marker = /<!-- README-LIVE-METRICS:START -->[\s\S]*?<!-- README-LIVE-METRICS:END -->/;
