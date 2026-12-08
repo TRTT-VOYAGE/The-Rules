@@ -9,6 +9,11 @@ on:
     paths:
       - ".github/workflows/github-profile-contributions.yml"
       - "scripts/update-github-profile-contributions.mjs"
+  pull_request:
+    paths:
+      - ".github/workflows/github-profile-contributions.yml"
+      - "scripts/update-github-profile-contributions.mjs"
+      - "scripts/update-readme-live-metrics.mjs"
 
 permissions:
   contents: write
@@ -18,7 +23,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  validate-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout pull request
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Validate Node.js generator syntax
+        run: |
+          node --check scripts/update-github-profile-contributions.mjs
+          node --check scripts/update-readme-live-metrics.mjs
+
   refresh-graph:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
