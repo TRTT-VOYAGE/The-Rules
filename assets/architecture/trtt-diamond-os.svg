@@ -1,31 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">TRTT Voyage — DR-DK Sovereign AI OS</title>
-<desc id="desc">Emerald green and diamond gold architecture showing Owner governance, Sovereign AI OS, six GitOps stages, and the 251-repository target fleet.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071D1B"/><stop offset=".55" stop-color="#102D27"/><stop offset="1" stop-color="#11152D"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#B77927"/><stop offset=".5" stop-color="#FFD700"/><stop offset="1" stop-color="#E9B949"/></linearGradient>
- <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C5B46"/><stop offset="1" stop-color="#12382F"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <style>.title{font:700 30px Arial;fill:#fff;letter-spacing:1px}.sub{font:16px Arial;fill:#C5D8CF}.head{font:700 20px Arial;fill:#fff}.body{font:14px Arial;fill:#C8D9D0}.node{fill:#102D27;stroke:#D6A542;stroke-width:2}.stage{fill:url(#green);stroke:#4CD6A0;stroke-width:1.6}.line{stroke:#D6A542;stroke-width:3;fill:none;filter:url(#glow)}</style>
-</defs>
-<rect width="1200" height="760" rx="28" fill="url(#bg)"/>
-<rect x="25" y="25" width="1150" height="710" rx="24" fill="none" stroke="#D6A542" stroke-opacity=".35" stroke-width="2"/>
-<text x="60" y="65" class="title">DR-DK SOVEREIGN AI OS</text><text x="60" y="96" class="sub">TRTT VOYAGE · RISE FROM ASHES · TRUTH BEFORE HYPE</text>
-<g transform="translate(1010 42)"><path d="M0 22L24 0L48 22L24 44Z" fill="none" stroke="#FFD700" stroke-width="3"/><path d="M24 7L39 22L24 37L9 22Z" fill="none" stroke="#4CD6A0" stroke-width="2"/></g>
-<rect x="365" y="130" width="470" height="82" rx="18" class="node"/><text x="600" y="164" text-anchor="middle" class="head">FOUNDER · OWNER CONTROL</text><text x="600" y="190" text-anchor="middle" class="body">ABU TAHER · Human approval · Merge authority</text>
-<path d="M600 212V250" class="line"/>
-<rect x="365" y="250" width="470" height="88" rx="18" fill="url(#green)" stroke="#4CD6A0" stroke-width="2"/><text x="600" y="286" text-anchor="middle" class="head">DR-DK SOVEREIGN AI OS</text><text x="600" y="314" text-anchor="middle" class="body">Policy · GitOps · orchestration · audit evidence</text>
-<path d="M600 338V375" class="line"/><text x="600" y="405" text-anchor="middle" class="head">THE SIX-STAGE DELIVERY PIPELINE</text>
-<g>
-<rect x="42" y="430" width="174" height="106" rx="14" class="stage"/><text x="129" y="466" text-anchor="middle" class="head">01 · COMMAND</text><text x="129" y="495" text-anchor="middle" class="body">Scoped task</text><text x="129" y="516" text-anchor="middle" class="body">/ trigger</text>
-<rect x="238" y="430" width="174" height="106" rx="14" class="stage"/><text x="325" y="466" text-anchor="middle" class="head">02 · GOVERN</text><text x="325" y="495" text-anchor="middle" class="body">Rules + policy</text><text x="325" y="516" text-anchor="middle" class="body">validation</text>
-<rect x="434" y="430" width="174" height="106" rx="14" class="stage"/><text x="521" y="466" text-anchor="middle" class="head">03 · BUILD</text><text x="521" y="495" text-anchor="middle" class="body">Feature branch</text><text x="521" y="516" text-anchor="middle" class="body">real source code</text>
-<rect x="630" y="430" width="174" height="106" rx="14" class="stage"/><text x="717" y="466" text-anchor="middle" class="head">04 · VERIFY</text><text x="717" y="495" text-anchor="middle" class="body">Tests + security</text><text x="717" y="516" text-anchor="middle" class="body">quality gates</text>
-<rect x="826" y="430" width="174" height="106" rx="14" class="stage"/><text x="913" y="466" text-anchor="middle" class="head">05 · REVIEW</text><text x="913" y="495" text-anchor="middle" class="body">Pull Request</text><text x="913" y="516" text-anchor="middle" class="body">Owner decision</text>
-<rect x="1022" y="430" width="136" height="106" rx="14" class="node"/><text x="1090" y="466" text-anchor="middle" class="head">06 · SHIP</text><text x="1090" y="495" text-anchor="middle" class="body">Owner merge</text><text x="1090" y="516" text-anchor="middle" class="body">verify deploy</text>
-<path d="M216 483H238M412 483H434M608 483H630M804 483H826M1000 483H1022" class="line"/>
-</g>
-<path d="M600 536V575" class="line"/><rect x="125" y="575" width="950" height="112" rx="18" class="node"/>
-<text x="600" y="612" text-anchor="middle" class="head">GOVERNED REPOSITORY & PRODUCT FLEET</text><text x="600" y="644" text-anchor="middle" class="body">251 repositories = target scope · each repo must be discovered, audited and approved</text><text x="600" y="669" text-anchor="middle" class="body">OS-AI · SaaS · Publishing · Free Tools · Shared Packages · Ideas / Archive</text>
-<text x="600" y="720" text-anchor="middle" class="body">BROTHERHOOD · VISION · INNOVATION · TRUTH</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <title>TRTT Voyage — DR-DK Sovereign AI OS</title>
+  <desc>Owner-governed architecture for the DR-DK Sovereign AI OS, its six-stage GitOps delivery pipeline, and the 251-repository target fleet.</desc>
+  <rect x="0" y="0" width="1200" height="760" rx="28" fill="#071D1B"/>
+  <rect x="24" y="24" width="1152" height="712" rx="22" fill="none" stroke="#D6A542" stroke-width="2"/>
+  <text x="60" y="68" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="30" font-weight="700">DR-DK SOVEREIGN AI OS</text>
+  <text x="60" y="98" fill="#C5D8CF" font-family="Arial,sans-serif" font-size="16">TRTT VOYAGE · RISE FROM ASHES · TRUTH BEFORE HYPE</text>
+  <path d="M1034 45 L1058 22 L1082 45 L1058 68 Z" fill="none" stroke="#FFD700" stroke-width="3"/>
+  <path d="M1058 31 L1072 45 L1058 59 L1044 45 Z" fill="none" stroke="#4CD6A0" stroke-width="2"/>
+
+  <rect x="365" y="130" width="470" height="82" rx="16" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+  <text x="600" y="164" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="20" font-weight="700">FOUNDER · OWNER CONTROL</text>
+  <text x="600" y="190" text-anchor="middle" fill="#C8D9D0" font-family="Arial,sans-serif" font-size="14">ABU TAHER · Human approval · Merge authority</text>
+  <path d="M600 212 V250" stroke="#D6A542" stroke-width="3" fill="none"/>
+
+  <rect x="365" y="250" width="470" height="88" rx="16" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+  <text x="600" y="286" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="20" font-weight="700">DR-DK SOVEREIGN AI OS</text>
+  <text x="600" y="314" text-anchor="middle" fill="#E0F2E9" font-family="Arial,sans-serif" font-size="14">Policy · GitOps · orchestration · audit evidence</text>
+  <path d="M600 338 V375" stroke="#D6A542" stroke-width="3" fill="none"/>
+  <text x="600" y="405" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="20" font-weight="700">THE SIX-STAGE DELIVERY PIPELINE</text>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="42" y="430" width="174" height="106" rx="12" fill="#12382F" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="129" y="466" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">01 · COMMAND</text>
+    <text x="129" y="495" text-anchor="middle" fill="#C8D9D0" font-size="14">Scoped task</text>
+    <text x="129" y="516" text-anchor="middle" fill="#C8D9D0" font-size="14">/ trigger</text>
+
+    <rect x="238" y="430" width="174" height="106" rx="12" fill="#12382F" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="325" y="466" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">02 · GOVERN</text>
+    <text x="325" y="495" text-anchor="middle" fill="#C8D9D0" font-size="14">Rules + policy</text>
+    <text x="325" y="516" text-anchor="middle" fill="#C8D9D0" font-size="14">validation</text>
+
+    <rect x="434" y="430" width="174" height="106" rx="12" fill="#12382F" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="521" y="466" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">03 · BUILD</text>
+    <text x="521" y="495" text-anchor="middle" fill="#C8D9D0" font-size="14">Feature branch</text>
+    <text x="521" y="516" text-anchor="middle" fill="#C8D9D0" font-size="14">real source code</text>
+
+    <rect x="630" y="430" width="174" height="106" rx="12" fill="#12382F" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="717" y="466" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">04 · VERIFY</text>
+    <text x="717" y="495" text-anchor="middle" fill="#C8D9D0" font-size="14">Tests + security</text>
+    <text x="717" y="516" text-anchor="middle" fill="#C8D9D0" font-size="14">quality gates</text>
+
+    <rect x="826" y="430" width="174" height="106" rx="12" fill="#12382F" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="913" y="466" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">05 · REVIEW</text>
+    <text x="913" y="495" text-anchor="middle" fill="#C8D9D0" font-size="14">Pull Request</text>
+    <text x="913" y="516" text-anchor="middle" fill="#C8D9D0" font-size="14">Owner decision</text>
+
+    <rect x="1022" y="430" width="136" height="106" rx="12" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <text x="1090" y="466" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">06 · SHIP</text>
+    <text x="1090" y="495" text-anchor="middle" fill="#C8D9D0" font-size="14">Owner merge</text>
+    <text x="1090" y="516" text-anchor="middle" fill="#C8D9D0" font-size="14">verify deploy</text>
+  </g>
+  <path d="M216 483 H238 M412 483 H434 M608 483 H630 M804 483 H826 M1000 483 H1022" stroke="#D6A542" stroke-width="3" fill="none"/>
+  <path d="M600 536 V575" stroke="#D6A542" stroke-width="3" fill="none"/>
+
+  <rect x="125" y="575" width="950" height="112" rx="16" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+  <text x="600" y="612" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="20" font-weight="700">GOVERNED REPOSITORY &amp; PRODUCT FLEET</text>
+  <text x="600" y="644" text-anchor="middle" fill="#C8D9D0" font-family="Arial,sans-serif" font-size="14">251 repositories = target scope · each repo must be discovered, audited and approved</text>
+  <text x="600" y="669" text-anchor="middle" fill="#C8D9D0" font-family="Arial,sans-serif" font-size="14">OS-AI · SaaS · Publishing · Free Tools · Shared Packages · Ideas / Archive</text>
+  <text x="600" y="720" text-anchor="middle" fill="#C8D9D0" font-family="Arial,sans-serif" font-size="14">BROTHERHOOD · VISION · INNOVATION · TRUTH</text>
 </svg>
