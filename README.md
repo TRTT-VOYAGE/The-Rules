@@ -146,6 +146,23 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 - **[Architecture SVG](assets/architecture/trtt-diamond-os.svg)** — visual system map.
 - **[Identity Banner SVG](assets/brand/trtt-voyage-the-rules-banner.svg)** — Founder identity, governance target and core mission.
 
+## 🚢 Our 12 TRTT Voyage Repositories
+
+The following repository links were checked against GitHub. Private repositories are marked **Owner access only**; their contents are not public.
+
+1. [TRTT VOYAGE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE) — organization / identity repository.
+2. [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) — core OS-AI.
+3. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) — command and control hub.
+4. [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) — learning and development.
+5. [TRTT Voyage Free Tools](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-FREE-TOOLS) — free tools collection.
+6. [TRTT Voyage All Live](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) — live publishing / web projects.
+7. [DK Ideas Godown](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) — **Owner access only · Private**.
+8. [DR-DK SaaS New](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) — SaaS workspace.
+9. [TRTT Voyage All Back Up](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) — **Owner access only · Private backup**.
+10. [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) — Founder profile and vision.
+11. [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) — publishing website.
+12. [TRTT Voyage Diamond King Private Vault](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) — **Owner access only · Private vault**.
+
 <div align="center">
 
 **BROTHERHOOD · VISION · INNOVATION · TRUTH**
