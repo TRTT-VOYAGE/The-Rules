@@ -1,20 +1,6 @@
 <div align="center">
 
-# 👑💎 TRTT VOYAGE — THE RULES
-
-### DR-DK SOVEREIGN AI OS · GOVERNANCE & EXECUTION BLUEPRINT
-
-🦅🔥 **#TRTT VOYAGE** 🔥🦅<br>
-**RISE FROM ASHES | FOUNDER**<br>
-**WE ARE NOT A USER. WE ARE THE OS!**<br>
-**TRTT VOYAGE 🚢 · DIAMOND KING 👑💎**
-
-**#Automated_GitOps_&_AI-Driven_Workflow**<br>
-**#Headless_AI-Powered_Content_Pipeline**
-
-**251-REPOSITORY VISION · 100% OS-AI GOVERNANCE TARGET**
-
-<sub>Vision, not a completion claim. Every repository must be discovered, authorized, audited and verified before onboarding.</sub>
+<img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — The Rules: DR-DK Sovereign AI OS governance and execution blueprint" width="100%">
 
 <img src="Ashes%20king%202027%20github%20target.jpg" alt="Ashes King 2027 — TRTT Voyage GitHub vision and target" width="100%">
 
@@ -141,6 +127,7 @@ Coverage lanes: Open Source & GitHub · AI / Developer News · SaaS / CRM / ERP 
 
 - **[Master Blueprint](docs/MASTER-BLUEPRINT.md)** — detailed vision, repository lifecycle, architecture and execution workflow.
 - **[Architecture SVG](assets/architecture/trtt-diamond-os.svg)** — visual system map.
+- **[Identity Banner SVG](assets/brand/trtt-voyage-the-rules-banner.svg)** — Founder identity, governance target and core mission.
 
 <div align="center">
 
