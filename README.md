@@ -342,3 +342,155 @@ Proposed first implementation package for later Owner scheduling:
 - **Owner's 2027 visual target:** [Ashes King 2027 GitHub Target](https://github.com/TRTT-VOYAGE/ABU-TAHER/blob/main/Ashes%20king%202027%20github%20target.jpg)
 
 **TRTT VOYAGE 🚢 — RISE FROM ASHES. TRUTH BEFORE HYPE. CODE WITH PROOF.**
+
+
+---
+
+# 22. VISUAL CONTROL PLANE — SEE THE SYSTEM, NOT WALLS OF TEXT
+
+![TRTT Voyage Diamond OS architecture](assets/architecture/trtt-diamond-os.svg)
+
+![TRTT Voyage shared navigation system](assets/architecture/trtt-shared-navigation.svg)
+
+The diagrams are target architecture, not live telemetry. Replace every planned state with data-backed status only after its API, source, timestamp, and health check exist.
+
+## 23. FOUR-SITE PUBLISHING FEDERATION — ONE MENU, ONE DESIGN SYSTEM
+
+**Goal:** four independently deployable publishing websites that look and behave like one TRTT Voyage network.
+
+| Shared capability | Single source of truth | Each site must provide |
+|---|---|---|
+| Global navigation | Versioned menu manifest | Local route adapter and active state |
+| Brand/design | Design tokens and SVG icon library | Theme adapter and responsive layout |
+| Header/footer | Shared component contract | Site-specific links/legal details |
+| Content taxonomy | Shared category/tag vocabulary | Local content mapping |
+| SEO | Shared metadata rules | Canonical URL, sitemap, robots, structured data |
+| Search | Search API/adapter contract | Site index and result rendering |
+| Analytics | Event schema and consent rules | Site ID, consent state, verified event delivery |
+| Release health | Versioned deployment manifest | Build SHA, deployed version, health endpoint |
+
+**Do not guess or hard-code the four site names.** Keep the actual verified domains and repository mapping in a versioned `sites.registry.json`. Until that inventory is verified, use `site-01` through `site-04` as planning slots only.
+
+### Shared navigation contract
+
+`BRAND → HOME → EXPLORE → NEWS → TRAVEL → TOOLS → ABOUT → SEARCH → LANGUAGE → ACCOUNT`
+
+- Same menu labels, order, keyboard behavior, focus states, mobile drawer, and accessibility rules on all four sites.
+- One active menu version; each site reports the exact version it has loaded.
+- Route destinations are configured per site; a menu item must never point to a guessed or broken URL.
+- Mobile: compact brand + menu button; desktop: full navigation; keyboard and screen-reader support required.
+- Menu changes are versioned, previewed, tested, and rolled out; rollback to the last known-good version is supported.
+- A site that has not updated must show `VERSION DRIFT`, not a false green status.
+
+### Theme and design tokens
+
+Use one TRTT Voyage Diamond design-token source:
+
+| Token | Initial value |
+|---|---|
+| `--trtt-navy` | `#11152D` |
+| `--trtt-rose` | `#E98BAF` |
+| `--trtt-muted-rose` | `#B77991` |
+| `--trtt-gold` | `#D6A542` |
+| `--trtt-white` | `#FFFFFF` |
+| `--trtt-cyan` | `#67E8F9` |
+| `--trtt-diamond` | `#FFD700` |
+
+Define typography scale, spacing, breakpoints, radii, shadows, content width, image ratios, buttons, cards, forms, focus rings, dark/light behavior, and reduced-motion behavior in code—not separately improvised on each site.
+
+### Blogger and static-site theme bridge
+
+- Blogger theme source target: `public/trtt-voyage-diamond/theme.xml`.
+- Blogger loader/bridge target: `public/trtt-theme/blogger-loader.xml`.
+- Keep the Blogger XML valid for Blogger's template format; validate XML and test in a preview blog before publishing.
+- Compile shared CSS/JS/SVG assets into static, versioned files that Blogger can load. Do not assume Blogger can consume a modern npm workspace at runtime.
+- Keep the canonical theme source and generated assets version-aligned; record the source commit and asset version.
+- Preserve existing Blogger post URLs, labels, feeds, canonical metadata, structured data, sitemap behavior, and Search Console continuity.
+- Never replace live DNS, theme, or publishing configuration without a reviewed migration and Owner authorization.
+
+## 24. REPOSITORY BLUEPRINT — HOW TO ORGANIZE THE FLEET
+
+Every repository gets a role, owner, lifecycle, and a minimal structure appropriate to its actual technology. Do not force one template onto every project.
+
+| Repository class | Required structure |
+|---|---|
+| OS / platform | `apps/`, `packages/`, `services/`, `infra/`, `schemas/`, `tests/` |
+| Web application / SaaS | `src/`, `public/`, `tests/`, `config/`, `docs/` only where needed |
+| Publishing website | `theme/`, `assets/`, `content/` or CMS adapter, `scripts/`, `tests/` |
+| Blogger theme | `public/` XML, compiled assets, XML validation tests, preview instructions |
+| API / service | `src/`, `contracts/`, `migrations/`, `tests/`, health/readiness endpoints |
+| Reusable library | `src/`, `tests/`, package metadata, API compatibility and release version |
+| Automation / GitOps | `workflows/`, `scripts/`, `policies/`, fixtures, tests, runbooks |
+| Archive / reference | `README` only if needed, provenance/license record, immutable source reference |
+
+### Common repository rules
+
+- Keep source code, tests, configuration, and necessary machine-readable metadata. Avoid repeated marketing copy, duplicate instructions, empty folders, fake badges, decorative status claims, and documentation that merely repeats the code.
+- A README is a small entry point: purpose, current verified status, how to run/test, architecture link, and security/reporting link. Detailed specs belong in versioned files only when they help maintainers.
+- Use `src/` for maintained source; `dist/` or generated output only when required by the deployment contract. Never hand-edit generated files.
+- Keep secrets out of the repository. Commit safe examples such as `.env.example`, never real credentials.
+- Pin or constrain dependencies; automate updates; review lockfile changes; scan licenses and vulnerabilities.
+- Add unit, integration, accessibility, contract, and end-to-end tests according to risk. A test file is not proof until it runs.
+- Add CI for formatting, lint, type-check, tests, build, dependency/security checks, and artifact validation appropriate to the stack.
+- Use semantic versioning for shared packages and explicit compatibility windows for consumers.
+- Preserve git history, licenses, attribution, public URLs, and deployment contracts during restructuring.
+
+### 251-repository registry record
+
+Each verified repository record should include: canonical URL, owner, repository class, first-party/fork/external status, default branch, language/stack, purpose, last activity, access level, license/provenance, dependency/security review, CI state, deployment target, consumers, module candidate, lifecycle state, evidence timestamp, and related PRs.
+
+**No repository-wide rewrite.** First inventory, classify, map dependencies, choose the smallest valuable improvement, then make a repository-specific PR. The 251 count remains a target until a complete, deduplicated live inventory proves the actual number.
+
+## 25. REFERENCE ENGINEERING PRACTICES — LEARN, DO NOT CLONE
+
+Adopt public engineering principles associated with strong software organizations; do not copy proprietary code, private designs, trademarks, or internal systems.
+
+- **Google SRE:** service-level objectives, error budgets, incident response, monitoring, toil reduction, and blameless postmortems.
+- **GitHub:** reviewable pull requests, CODEOWNERS, branch discipline, Actions checks, release traceability, and clear contribution history.
+- **Stripe:** API consistency, idempotency, explicit error models, versioning, webhook verification, and developer-first integration tests.
+- **Vercel:** preview deployments, environment separation, fast feedback, edge-aware performance, and rollback discipline.
+- **Meta engineering:** component reuse, design systems, accessibility, performance measurement, and large-fleet change management.
+- **OpenAI product practice:** clear task-oriented interfaces, useful AI assistance, human oversight, evaluations, safety boundaries, and transparent limitations.
+
+These are design references, not claims of partnership, endorsement, or access to private engineering methods.
+
+## 26. LIVE STATUS — REAL DATA ONLY
+
+Every visual card, badge, chart, and SVG status indicator must be bound to a real source.
+
+| Dashboard item | Required evidence |
+|---|---|
+| Repository count | Complete paginated inventory + deduplication timestamp |
+| PR status | GitHub API state and exact PR URL |
+| CI status | Workflow run for the current head SHA |
+| Test status | Actual command, exit code, and report |
+| Website status | HTTP/health check plus check time |
+| Deployed version | Deployment provider's confirmed build/commit ID |
+| Menu/theme version | Loaded manifest version reported by each site |
+| Publishing status | CMS response and canonical published URL |
+| Analytics | Consent-compliant provider data with date range |
+
+Use `PASS`, `FAIL`, `NOT TESTED`, `NOT VERIFIED`, `BLOCKED`, `TODO`, and `VERSION DRIFT`. Show last-checked time and source link. Never animate a fake green light or present mock data as live.
+
+## 27. 2027 CONTRIBUTION QUALITY TARGET
+
+**Target: 100,000 meaningful GitHub contributions in 2027.** This is an ambition, not a promise or a reason to manufacture activity.
+
+Count only legitimate work: tested code, useful reviews, issue resolution, meaningful documentation that enables engineering, security fixes, releases, and maintainable automation. No empty commits, whitespace churn, bot spam, artificial PR splitting, or duplicate changes to inflate the graph.
+
+Measure outcomes beside activity: shipped capabilities, defect escape rate, test reliability, review quality, security findings resolved, deployment reliability, user value, and maintainability.
+
+## 28. IMPLEMENTATION ORDER — NO BIG-BANG REWRITE
+
+1. Verify the four publishing domains, repositories, deployment targets, and current themes.
+2. Inventory all accessible repositories and produce the truthful 251-target registry.
+3. Inspect current shared theme/menu assets and identify the canonical source before changing any site.
+4. Build and test the design-token package, SVG icon set, menu manifest, and per-site adapters.
+5. Validate Blogger XML and compiled asset bridge in preview; preserve SEO and URLs.
+6. Roll out the shared menu/theme to one selected site, verify, then expand site-by-site.
+7. Connect publishing workflow, approvals, analytics, and the OS-AI command center.
+8. Add real live-health dashboards only after each data source is verified.
+
+Each step gets its own scoped branch, tests, PR, read-back, and Owner review. The Owner merges. Production publishing and DNS/theme changes require explicit authorization.
+
+**Blueprint state:** planned. **Four-site integration:** NOT TESTED. **Shared menu:** NOT IMPLEMENTED. **Blogger theme bridge:** NOT IMPLEMENTED. **251-repository inventory:** NOT VERIFIED. **2027 contribution target:** aspirational.
