@@ -66,7 +66,7 @@ Never call proposed work implemented, a PR merged, a workflow deployed, or a fea
 ## 3. Repository Selection and Reuse
 
 - Inventory and blueprint first; select material based on quality, relevance, maintainability, security, and business value—not repository count.
-- The goal may be to identify up to **200 strong repository candidates/material sources**. This does not authorize changing every repository or assume ownership.
+- The 251-repository vision describes the target fleet, not a mandate to collect 251 external candidates or change every repository. Discover the actual accessible inventory first; assess each potential source independently and never assume ownership or permission.
 - Verify ownership, visibility, permissions, source history, license, provenance, dependencies, and security before reuse.
 - Treat forks and third-party projects as unapproved until license and reuse conditions are checked.
 - Adapt, refactor, test, document, and preserve required attribution; never copy blindly.
@@ -136,7 +136,7 @@ Check relevant PR and review comments before continuing. Do not overlook new Own
 
 - GitHub: https://github.com/TRTT-VOYAGE
 - Main Project: https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW
-- Live Demo: https://trtt-voyage.github.io/DR-DK-SAAS-NEW/
+- Previously referenced deployment URL (availability not verified here): https://trtt-voyage.github.io/DR-DK-SAAS-NEW/
 
 ---
 
