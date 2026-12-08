@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+  <title>TRTT Voyage — Engineering Standards</title>
+  <desc>Nine engineering standards for the DR-DK Sovereign AI OS: clear repository responsibility, maintainable code, meaningful tests, secure defaults, supply-chain review, accessible interfaces, reproducible delivery, honest implementation, and reviewable changes.</desc>
+  <rect x="0" y="0" width="1200" height="1040" rx="28" fill="#071D1B"/>
+  <rect x="24" y="24" width="1152" height="992" rx="22" fill="none" stroke="#D6A542" stroke-width="2"/>
+  <path d="M66 54 H1134" stroke="#0C5B46" stroke-width="5"/>
+  <text x="600" y="104" text-anchor="middle" fill="#FFD700" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">TRTT VOYAGE · THE RULES</text>
+  <text x="600" y="158" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="36" font-weight="700">ENGINEERING STANDARDS</text>
+  <text x="600" y="192" text-anchor="middle" fill="#C5D8CF" font-family="Arial,sans-serif" font-size="17">BUILD REAL · BUILD SECURE · VERIFY EVERYTHING</text>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="238" width="344" height="198" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <circle cx="94" cy="278" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="94" y="285" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">01</text>
+    <text x="128" y="285" fill="#FFD700" font-size="20" font-weight="700">CLEAR OWNERSHIP</text>
+    <text x="82" y="332" fill="#FFFFFF" font-size="16">One repository, one clear responsibility.</text>
+    <text x="82" y="360" fill="#C8D9D0" font-size="15">Shared capabilities belong in</text>
+    <text x="82" y="384" fill="#C8D9D0" font-size="15">versioned packages.</text>
+
+    <rect x="428" y="238" width="344" height="198" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <circle cx="466" cy="278" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="466" y="285" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">02</text>
+    <text x="500" y="285" fill="#FFD700" font-size="20" font-weight="700">MAINTAINABLE CODE</text>
+    <text x="454" y="332" fill="#FFFFFF" font-size="16">Real code with clear interfaces,</text>
+    <text x="454" y="360" fill="#C8D9D0" font-size="15">modular boundaries and long-term</text>
+    <text x="454" y="384" fill="#C8D9D0" font-size="15">maintainability.</text>
+
+    <rect x="800" y="238" width="344" height="198" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <circle cx="838" cy="278" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="838" y="285" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">03</text>
+    <text x="872" y="285" fill="#FFD700" font-size="20" font-weight="700">MEANINGFUL TESTS</text>
+    <text x="826" y="332" fill="#FFFFFF" font-size="16">Test core behavior, edge cases</text>
+    <text x="826" y="360" fill="#C8D9D0" font-size="15">and regressions. Report actual</text>
+    <text x="826" y="384" fill="#C8D9D0" font-size="15">execution results.</text>
+
+    <rect x="56" y="462" width="344" height="198" rx="18" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <circle cx="94" cy="502" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="94" y="509" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">04</text>
+    <text x="128" y="509" fill="#FFD700" font-size="20" font-weight="700">SECURE BY DEFAULT</text>
+    <text x="82" y="556" fill="#FFFFFF" font-size="16">Least privilege. Validate inputs.</text>
+    <text x="82" y="584" fill="#C8D9D0" font-size="15">Use safe errors and never commit</text>
+    <text x="82" y="608" fill="#C8D9D0" font-size="15">secrets.</text>
+
+    <rect x="428" y="462" width="344" height="198" rx="18" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <circle cx="466" cy="502" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="466" y="509" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">05</text>
+    <text x="500" y="509" fill="#FFD700" font-size="20" font-weight="700">SUPPLY-CHAIN REVIEW</text>
+    <text x="454" y="556" fill="#FFFFFF" font-size="16">Review dependencies, vulnerabilities,</text>
+    <text x="454" y="584" fill="#C8D9D0" font-size="15">licenses and provenance before</text>
+    <text x="454" y="608" fill="#C8D9D0" font-size="15">reusing any component.</text>
+
+    <rect x="800" y="462" width="344" height="198" rx="18" fill="#102D27" stroke="#4CD6A0" stroke-width="2"/>
+    <circle cx="838" cy="502" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="838" y="509" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">06</text>
+    <text x="872" y="509" fill="#FFD700" font-size="20" font-weight="700">ACCESSIBLE UX</text>
+    <text x="826" y="556" fill="#FFFFFF" font-size="16">Build accessible, responsive</text>
+    <text x="826" y="584" fill="#C8D9D0" font-size="15">interfaces with real loading, empty,</text>
+    <text x="826" y="608" fill="#C8D9D0" font-size="15">error and success states.</text>
+
+    <rect x="56" y="686" width="344" height="198" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <circle cx="94" cy="726" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="94" y="733" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">07</text>
+    <text x="128" y="733" fill="#FFD700" font-size="20" font-weight="700">REPRODUCIBLE DELIVERY</text>
+    <text x="82" y="780" fill="#FFFFFF" font-size="16">Document setup, build, test and</text>
+    <text x="82" y="808" fill="#C8D9D0" font-size="15">deployment so the process can</text>
+    <text x="82" y="832" fill="#C8D9D0" font-size="15">be repeated reliably.</text>
+
+    <rect x="428" y="686" width="344" height="198" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <circle cx="466" cy="726" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="466" y="733" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">08</text>
+    <text x="500" y="733" fill="#FFD700" font-size="20" font-weight="700">HONEST IMPLEMENTATION</text>
+    <text x="454" y="780" fill="#FFFFFF" font-size="16">No fake buttons, placeholder</text>
+    <text x="454" y="808" fill="#C8D9D0" font-size="15">integrations, dead code or</text>
+    <text x="454" y="832" fill="#C8D9D0" font-size="15">unsupported feature claims.</text>
+
+    <rect x="800" y="686" width="344" height="198" rx="18" fill="#102D27" stroke="#D6A542" stroke-width="2"/>
+    <circle cx="838" cy="726" r="20" fill="#0C5B46" stroke="#4CD6A0" stroke-width="2"/>
+    <text x="838" y="733" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">09</text>
+    <text x="872" y="733" fill="#FFD700" font-size="20" font-weight="700">REVIEWABLE CHANGES</text>
+    <text x="826" y="780" fill="#FFFFFF" font-size="16">Keep changes small. Preserve</text>
+    <text x="826" y="808" fill="#C8D9D0" font-size="15">working behavior and document</text>
+    <text x="826" y="832" fill="#C8D9D0" font-size="15">migration risks.</text>
+  </g>
+
+  <rect x="56" y="914" width="1088" height="66" rx="14" fill="#0C5B46" stroke="#D6A542" stroke-width="2"/>
+  <text x="600" y="954" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="20" font-weight="700">TRUTH BEFORE HYPE · EVIDENCE BEFORE CLAIMS · QUALITY BEFORE SPEED</text>
+  <text x="600" y="1000" text-anchor="middle" fill="#C8D9D0" font-family="Arial,sans-serif" font-size="13">DR-DK SOVEREIGN AI OS · TRTT VOYAGE · BROTHERHOOD · VISION · INNOVATION · TRUTH</text>
+</svg>

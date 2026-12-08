@@ -56,15 +56,22 @@ flowchart LR
 
 ## 🧱 Engineering Standards
 
-- One repository, one clear responsibility; shared capabilities belong in versioned packages.
-- Real, maintainable code with clear interfaces and modular boundaries.
-- Tests for core behavior, edge cases and regressions.
-- Secure defaults: least privilege, validated input, safe errors and no committed secrets.
-- Review dependencies, vulnerabilities, licenses and provenance before reuse.
-- Accessible, responsive interfaces with real loading, empty, error and success states.
-- Reproducible setup, build, test and deployment instructions.
-- No fake buttons, placeholder integrations, dead code or unsupported feature claims.
-- Small, reviewable changes; preserve working behavior and document migration risks.
+<img src="assets/standards/engineering-standards.svg" alt="TRTT Voyage Engineering Standards — nine standards for ownership, maintainable code, testing, security, supply-chain review, accessibility, reproducible delivery, honest implementation and reviewable changes" width="100%">
+
+<details>
+<summary>Read the nine standards as text</summary>
+
+1. **Clear ownership:** One repository, one clear responsibility; shared capabilities belong in versioned packages.
+2. **Maintainable code:** Real, maintainable code with clear interfaces and modular boundaries.
+3. **Meaningful tests:** Tests for core behavior, edge cases and regressions.
+4. **Secure by default:** Least privilege, validated input, safe errors and no committed secrets.
+5. **Supply-chain review:** Review dependencies, vulnerabilities, licenses and provenance before reuse.
+6. **Accessible UX:** Accessible, responsive interfaces with real loading, empty, error and success states.
+7. **Reproducible delivery:** Reproducible setup, build, test and deployment instructions.
+8. **Honest implementation:** No fake buttons, placeholder integrations, dead code or unsupported feature claims.
+9. **Reviewable changes:** Small, reviewable changes; preserve working behavior and document migration risks.
+
+</details>
 
 ### Repository classes
 
