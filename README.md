@@ -2,160 +2,141 @@
 
 # 👑💎 TRTT VOYAGE — THE RULES
 
-### ONE ECOSYSTEM · MANY REPOSITORIES · REAL SOFTWARE
+### DR-DK SOVEREIGN AI OS · THE GOVERNED REPOSITORY ECOSYSTEM
 
-**Truth First · Code First · GitHub First**
+**RISE FROM ASHES | FOUNDER**
+**WE ARE NOT A USER. WE ARE THE OS!**
 
-<img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage Diamond OS architecture" width="100%">
+<img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage Sovereign AI OS — emerald and gold architecture" width="100%">
 
-[Architecture](#-ecosystem-map) · [Repository Rules](#-repository-design) · [Engineering](#-code--engineering-standard) · [GitHub Flow](#-github-workflow) · [Platforms](#-platform-map) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
+[Vision & Architecture](#-the-vision) · [Six-Stage GitOps](#-six-stage-gitops) · [Repository Standard](#-repository-standard) · [Quality Gates](#-truth--quality-gates) · [Platform Map](#-platform-map) · [Master Blueprint](docs/MASTER-BLUEPRINT.md)
 
 </div>
 
 ---
 
-## 💎 Ecosystem Map
+## 💎 The Vision
 
 ```mermaid
 flowchart TB
-  OWNER["👑 Owner: Abu Taher"] --> OS["DR-DK Sovereign AI OS"]
-  OS --> GH["GitHub: Source of Truth"]
-  GH --> FLEET["Repository Fleet · 251 target"]
-  GH --> NEWS["TRTT Voyage Newsroom"]
-  GH --> APPS["SaaS · Apps · Free Tools"]
-  GH --> BIZ["CRM · ERP · EPM"]
-  NEWS --> BLOG["Blogger / Publishing"]
-  NEWS --> TG["Telegram News"]
-  APPS --> HOST["Vercel / Netlify"]
-  HOST --> EDGE["Cloudflare"]
-  BIZ --> DATA["Database / Auth / Billing"]
+  F["👑 FOUNDER · OWNER CONTROL"] --> OS["DR-DK SOVEREIGN AI OS"]
+  OS --> GOV["POLICY · GITOPS · AUDIT"]
+  GOV --> GH["GITHUB · SOURCE OF TRUTH"]
+  GH --> R["REPOSITORY FLEET · 251 TARGET"]
+  GH --> P["PRODUCTS · APPS · SAAS"]
+  GH --> N["NEWSROOM · PUBLISHING"]
+  P --> U["REAL USERS · VERIFIED VALUE"]
+  N --> D["BLOG · WEBSITE · TELEGRAM"]
 ```
 
-## 🧭 Repository Design
+**251 is the ecosystem target — not a claim that 251 repositories are active, audited, or production-ready.** Every repository must be discovered and verified before onboarding.
 
-<img src="assets/architecture/trtt-shared-navigation.svg" alt="Shared navigation architecture" width="100%">
+## ⚡ Six-Stage GitOps
 
-| Repository type | Must contain |
-|---|---|
-| OS / Command Center | orchestration, policies, integrations, evidence |
-| Application | source, tests, build, deployment config |
-| SaaS / API | app, API contract, auth, data, tests |
-| Website / Blog | design system, routes, content, SEO, accessibility |
-| Shared library | reusable code, versioning, examples, tests |
-| Archive / Godown | provenance, license, source link, status; no production secrets |
-
-**Rule:** one repository = one clear responsibility. Reuse shared packages; do not copy-paste entire applications. Keep ownership, dependencies, license and lifecycle documented.
-
-## 🧱 Code & Engineering Standard
-
-- Prefer readable, modular, typed code where the stack supports it.
-- Keep business logic separate from UI, adapters and infrastructure.
-- Add tests for behavior, edge cases and regressions.
-- Pin and audit dependencies; record license and provenance.
-- Never commit secrets, credentials, personal data or production exports.
-- Add accessibility, responsive behavior, error states and input validation.
-- Document setup, environment variables by name only, build, test and deploy commands.
-- No dead code, fake buttons, placeholder integrations or unverified feature claims.
-- Make small, reviewable changes; avoid destructive rewrites.
-
-## 🔁 GitHub Workflow
+| Stage | Responsibility | Required evidence |
+|---|---|---|
+| 01 · COMMAND | Founder task / scoped trigger | clear objective and scope |
+| 02 · GOVERN | The-Rules policy and permission check | approved scope |
+| 03 · BUILD | Isolated feature branch and real code | commit and diff |
+| 04 · VERIFY | Tests, security and quality gates | actual check results |
+| 05 · REVIEW | Pull Request and human review | reviewable PR |
+| 06 · SHIP | Owner merge, deployment and verification | merge SHA and deployment evidence |
 
 ```mermaid
 flowchart LR
-  A["Issue / Task"] --> B["Inspect repo + evidence"]
-  B --> C["Feature branch"]
-  C --> D["Code + tests"]
-  D --> E["Pull Request"]
-  E --> F["CI / Review"]
-  F -->|Pass| G["Owner review + merge"]
-  F -->|Fail| H["Fix / report blocker"]
-  H --> D
-  G --> I["Deploy if approved"]
-  I --> J["Smoke test + evidence"]
+  A["01 · COMMAND"] --> B["02 · POLICY CHECK"]
+  B --> C["03 · FEATURE BRANCH"]
+  C --> D["04 · TEST + SECURITY"]
+  D --> E["05 · PR + OWNER REVIEW"]
+  E -->|Owner approves and merges| F["06 · DEPLOY + VERIFY"]
+  D -->|Fail| X["BLOCK · FIX · RETEST"]
+  X --> D
 ```
 
-**Required PR evidence:** scope, changed files, risk, test commands and actual output, CI run, screenshots where useful, deployment proof when applicable, rollback notes for risky changes.
+**No automatic merge.** Automation may prepare, test, report and notify. The Owner retains merge authority.
 
-| Status | Meaning |
+## 🧭 Repository Standard
+
+| Repository class | Required contents |
 |---|---|
-| PLANNED | not implemented |
-| IMPLEMENTED | code exists |
-| TESTED | named tests passed |
-| PR OPEN | awaiting review |
-| MERGED | merge commit verified |
-| DEPLOYED | deployment record verified |
-| PRODUCTION VERIFIED | critical user journey tested |
+| OS / Command Center | policy, orchestration, integrations, audit evidence |
+| Product / SaaS | application code, API contracts, auth/data boundaries, tests |
+| Website / Publishing | design system, routes, content pipeline, SEO, accessibility |
+| Shared package | reusable modules, versioning, license, tests, examples |
+| Ideas / Archive | source URL, provenance, license, review status; never secrets |
 
-Never say PASS without evidence. Never merge or delete on behalf of the Owner.
+**One repository = one clear responsibility.** Reuse versioned packages; do not clone whole applications into every repository.
+
+## 🧱 Code Standard
+
+- Real, maintainable source code; modular boundaries and typed interfaces where supported.
+- Tests for core behavior, edge cases and regressions.
+- Secure defaults: least privilege, validated input, safe errors, no committed secrets.
+- Dependency pinning, vulnerability review, license and provenance checks.
+- Accessible, responsive UI with real loading, empty, error and success states.
+- Reproducible setup, build, test and deployment instructions.
+- No fake buttons, placeholder integrations, dead code or unsupported feature claims.
+- Small, reviewable changes; preserve working behavior and avoid destructive rewrites.
+
+## 🛡️ Truth & Quality Gates
+
+| Status | Evidence required |
+|---|---|
+| **PASS** | named check ran and passed; link or output recorded |
+| **FAIL** | check ran and failed; failure preserved |
+| **NOT TESTED** | no test execution evidence |
+| **TODO** | work not implemented |
+| **BLOCKED** | explicit blocker and next action |
+| **MERGED** | GitHub reports merged and merge commit is recorded |
+| **PRODUCTION VERIFIED** | deployed build and critical user journey tested |
+
+**Evidence before claims.** A green badge, open PR, successful build, or merged commit alone does not prove a production feature works.
 
 ## 🌐 Platform Map
 
-| Platform | Role |
+| Platform | Responsibility |
 |---|---|
-| GitHub | canonical source, PR, Actions, releases |
+| GitHub | canonical source, pull requests, Actions, releases |
 | GitLab | optional secondary Git / CI |
-| Vercel / Netlify | app and website hosting |
-| Cloudflare | DNS, CDN, WAF, edge |
-| Blogger | blog publishing |
+| Vercel / Netlify | application and website hosting |
+| Cloudflare | DNS, CDN, WAF and edge services |
+| Blogger | publishing destination / theme bridge |
 | Telegram | opt-in news distribution |
-| Supabase / database | data, auth and storage when selected |
-| Payment provider | checkout, billing and refunds after verification |
+| Database / Auth | selected data, identity and storage services |
+| Payments | checkout, billing and refunds after end-to-end verification |
 
-A platform is **NOT CONNECTED** until access, configuration, end-to-end test and evidence are verified. Select one primary host per application unless a documented architecture requires more.
+A platform is **NOT CONNECTED** until permissions, configuration, integration tests and evidence are verified. Prefer one primary host per application unless an architecture decision documents otherwise.
 
-## 📰 Newsroom & Publishing
+## 📰 Newsroom & Build Journey
 
-`REAL GITHUB EVENT → VERIFIED FACTS → DRAFT → REVIEW → OWNER APPROVAL → PUBLISH → DISTRIBUTE`
+**REAL EVENT → SOURCE CHECK → FACTUAL DRAFT → OWNER REVIEW → APPROVED PUBLISH → DISTRIBUTE**
 
-Coverage: GitHub/Open Source · OS-AI Build Diary · AI/Developer News · SaaS/CRM/ERP/EPM · Apps/Tools · Travel Guides · Founder Journal.
+Coverage lanes: Open Source & GitHub · AI / Developer News · SaaS / CRM / ERP / EPM · Apps & Tools · Travel Guides · Our Build Journey.
 
-**MY Diary is private by default.** Our Build Journey records factual engineering activity only. No private content is automatically published.
+**MY Diary is private by default.** Personal content is never published automatically. Build Journey entries describe verifiable engineering work, not imagined progress.
 
-## 🧩 Product Portfolio
+## 🎨 Visual System
 
-<details>
-<summary><strong>OS-AI & Developer Tools</strong></summary>
+**EMERALD GREEN · DIAMOND GOLD · DEEP NAVY · WHITE**
 
-Repository registry · GitOps orchestrator · PR/CI evidence monitor · dependency/license auditor · release notes.
+Use one shared identity across repositories: consistent logo, global navigation, design tokens, accessible contrast and responsive layouts. Keep README pages visual and concise; put detailed explanations, decisions and procedures in `/docs`.
 
-</details>
-<details>
-<summary><strong>Publishing & Media</strong></summary>
+## 👑 Owner Governance
 
-Newsroom · headless content pipeline · Blogger bridge · newsletter · SEO/media rights tools · diary.
-
-</details>
-<details>
-<summary><strong>Business SaaS</strong></summary>
-
-CRM · ERP · EPM · invoice/quotation · inventory · customer support · billing · analytics.
-
-</details>
-<details>
-<summary><strong>Free Tools & Travel</strong></summary>
-
-Calculators · converters · text/file utilities · itinerary builder · travel budget · destination guides.
-
-</details>
-
-## 🎨 Design System
-
-Dark royal base · diamond-gold accents · cyan interaction states · high contrast · responsive layouts · keyboard accessibility.
-
-Use shared tokens and components; do not independently invent a new menu, logo treatment or color system for every repository.
-
-## 🛡️ Non-Negotiable Rules
-
-**No fake PASS. No blind mass deletion. No secrets in Git. No unlicensed code. No unapproved publication. No AI merge. Evidence before claims.**
+- Owner: **ABU TAHER · TRTT VOYAGE**
+- AI may inspect, plan, code, test, document and prepare Pull Requests within granted access.
+- AI must not merge, delete branches, expose secrets, publish private diary content or claim unverified results.
+- Every change must include scope, changed files, risks, test evidence and rollback notes when relevant.
+- No blind fleet-wide edits. Audit first; onboard repositories in controlled waves.
 
 ---
 
 <div align="center">
 
-**RISE FROM ASHES | FOUNDER**
+**BROTHERHOOD · VISION · INNOVATION · TRUTH**
 
-**We are not a user. We are the OS!**
+**TRTT VOYAGE 🚢 · DIAMOND KING 👑💎**
 
-[Full Master Blueprint →](docs/MASTER-BLUEPRINT.md)
+[OPEN THE FULL MASTER BLUEPRINT →](docs/MASTER-BLUEPRINT.md)
 
 </div>
