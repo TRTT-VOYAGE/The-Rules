@@ -16,6 +16,8 @@
 
 <sub>Vision, not a completion claim. Every repository must be discovered, authorized, audited and verified before onboarding.</sub>
 
+<img src="Ashes%20king%202027%20github%20target.jpg" alt="Ashes King 2027 — TRTT Voyage GitHub vision and target" width="100%">
+
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
 [Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
