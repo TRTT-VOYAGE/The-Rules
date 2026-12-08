@@ -15,7 +15,26 @@
 ## 📊 Live README Work Ledger
 
 <!-- README-LIVE-METRICS:START -->
-> **Live metrics are being initialized.** The scheduled GitHub Actions workflow will publish PR, merge and timestamp data here after its first successful run.
+> **Last synchronized:** 09 Dec 2026, 00:00 CET · **Timezone:** Europe/Rome · **Date:** 2026-12-09
+
+| Repository-wide PRs | Count |
+|---|---:|
+| Total PRs (excluding this metrics automation) | 22 |
+| Open | 0 |
+| Merged | 21 |
+| Closed without merge | 1 |
+| Opened today | 0 |
+| Merged today | 0 |
+| Latest PR number | [#22](https://github.com/TRTT-VOYAGE/The-Rules/pull/22) |
+| Latest merge | [#22](https://github.com/TRTT-VOYAGE/The-Rules/pull/22) · 08 Dec 2026, 23:59 CET |
+
+### Today's PR & merge timeline
+
+| PR / work | Opened (Italy time) | Merged (Italy time) | Status |
+|---|---|---|---|
+| No PR activity recorded for this local date | — | — | — |
+
+<sub>Automatically generated from GitHub Pull Requests API. Times use Europe/Rome. PRs are counted once; a closed PR without a merge is not counted as merged. This dashboard is metadata, not a code-quality or production-readiness claim.</sub>
 <!-- README-LIVE-METRICS:END -->
 
 ## 💎 The Vision
@@ -182,6 +201,3 @@ The following repository links were checked against GitHub. Private repositories
 **TRTT VOYAGE 🚢 · RISE FROM ASHES | FOUNDER**
 
 </div>
-
-<!-- LIVE-PR-METRICS:START -->
-<!-- LIVE-PR-METRICS:END -->
