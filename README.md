@@ -1,3 +1,5 @@
+![TRTT VOYAGE — The Rules](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/TheRules.webp)
+
 <div align="center">
 
 <img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — The Rules: DR-DK Sovereign AI OS governance and execution blueprint" width="100%">
