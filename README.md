@@ -1,10 +1,10 @@
 # The Rules 👑 — TRTT Voyage
 
-**My Life. My Business. My Love.**  
-**Business will happen. No cheating.**  
+**My Life. My Business. My Love.**
+**Business will happen. No cheating.**
 **Truth • Code • Love — TRTT Voyage by Abu Taher**
 
-> **আমার Repo, আমার প্রমাণ, আমার ভালোবাসা!**  
+> **আমার Repo, আমার প্রমাণ, আমার ভালোবাসা!**
 > **No cheating. Only proof.**
 
 These Owner-authored principles guide work in TRTT Voyage projects and repositories the Owner is authorized to use.
@@ -113,10 +113,10 @@ Check relevant PR and review comments before continuing. Do not overlook new Own
 
 ## 👑 Owner and Project Identity
 
-**Owner:** Abu Taher — TRTT Voyage  
-**Project:** DR-DK SOVEREIGN AI OS 👑💎  
-**Principles:** BROTHERHOOD • VISION • INNOVATION • TRUTH  
-**Motto:** RISE FROM ASHES | Founder  
+**Owner:** Abu Taher — TRTT Voyage
+**Project:** DR-DK SOVEREIGN AI OS 👑💎
+**Principles:** BROTHERHOOD • VISION • INNOVATION • TRUTH
+**Motto:** RISE FROM ASHES | Founder
 **Identity:** We are not a user. We are the OS!
 
 ### Official project links
@@ -127,7 +127,7 @@ Check relevant PR and review comments before continuing. Do not overlook new Own
 
 ---
 
-**TRTT Voyage — Abu Taher**  
+**TRTT Voyage — Abu Taher**
 **আমার Repo, আমার প্রমাণ, আমার ভালোবাসা!**
 
 
@@ -135,9 +135,9 @@ Check relevant PR and review comments before continuing. Do not overlook new Own
 
 # 🦅 DR-DK SOVEREIGN AI OS — MASTER DREAM & EXECUTION BLUEPRINT
 
-> **RISE FROM ASHES | Founder — Abu Taher (Ashes King / Diamond King)**  
-> **WE ARE NOT A USER. WE ARE THE OS!**  
-> **TRTT VOYAGE 🚢 — BROTHERHOOD • VISION • INNOVATION • TRUTH**  
+> **RISE FROM ASHES | Founder — Abu Taher (Ashes King / Diamond King)**
+> **WE ARE NOT A USER. WE ARE THE OS!**
+> **TRTT VOYAGE 🚢 — BROTHERHOOD • VISION • INNOVATION • TRUTH**
 > `#Automated_GitOps_&_AI-Driven-Workflow` · `#Headless_AI-Powered_Content-Pipeline`
 
 This is the long-term destination and proposed system design. **It is a blueprint, not a claim that the systems are already built, connected, tested, deployed, or production-ready.** Implementation will happen later in small, reviewable, evidence-backed stages.
