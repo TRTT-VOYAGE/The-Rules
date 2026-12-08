@@ -146,6 +146,12 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 - **[Architecture SVG](assets/architecture/trtt-diamond-os.svg)** — visual system map.
 - **[Identity Banner SVG](assets/brand/trtt-voyage-the-rules-banner.svg)** — Founder identity, governance target and core mission.
 
+## 🗺️ 12-Repository Responsibility Map
+
+<img src="assets/architecture/trtt-12-repository-role-map.svg" alt="TRTT Voyage 12 Repository Responsibility Map — distinct roles, private boundaries and source-verification labels" width="100%">
+
+**Reading the map:** “README VERIFIED” means the repository README was readable and supports the stated role. “SOURCE CHECK PENDING” means the role is an intended label from the repository directory/name and still needs direct source inspection. The map describes responsibilities, not live service health or deployment status.
+
 ## 🚢 Our 12 TRTT Voyage Repositories
 
 The following repository links were checked against GitHub. Private repositories are marked **Owner access only**; their contents are not public.
