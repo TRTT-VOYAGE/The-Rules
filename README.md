@@ -177,18 +177,5 @@ The following repository links were checked against GitHub. Private repositories
 
 </div>
 
-## 📊 Live GitHub PR & Merge Metrics
-
-> **Automation status:** Pending first Owner merge of the tracker PR. Once enabled, GitHub Actions refreshes these values hourly and after PR closure / main-branch updates. Values below are not live until the workflow is merged and has completed successfully.
-
-| Metric | Status |
-|---|---|
-| Total PRs | **PENDING AUTOMATION** |
-| Open PRs | **PENDING AUTOMATION** |
-| Merged PRs | **PENDING AUTOMATION** |
-| Latest merge | **PENDING AUTOMATION** |
-| Last refreshed (Italy / UTC) | **PENDING AUTOMATION** |
-
 <!-- LIVE-PR-METRICS:START -->
 <!-- LIVE-PR-METRICS:END -->
-
