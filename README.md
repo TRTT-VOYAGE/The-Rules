@@ -12,6 +12,12 @@
 
 ---
 
+## 📊 Live README Work Ledger
+
+<!-- README-LIVE-METRICS:START -->
+> **Live metrics are being initialized.** The scheduled GitHub Actions workflow will publish PR, merge and timestamp data here after its first successful run.
+<!-- README-LIVE-METRICS:END -->
+
 ## 💎 The Vision
 
 Build one governed ecosystem where the Founder sets direction, the OS coordinates authorized work, GitHub preserves the source of truth, and every shipped result has evidence.
