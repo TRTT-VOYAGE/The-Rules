@@ -31,8 +31,15 @@ const stamp = value => new Intl.DateTimeFormat("en-GB", {
   timeZone: tz, day: "2-digit", month: "short", year: "numeric",
   hour: "2-digit", minute: "2-digit", hour12: false, timeZoneName: "short",
 }).format(new Date(value));
-const openedToday = prs.filter(pr => pr.created_at && new Intl.DateTimeFormat("en-CA", {timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(pr.created_at)) === today);
-const mergedToday = prs.filter(pr => pr.merged_at && new Intl.DateTimeFormat("en-CA", {timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(pr.merged_at)) === today);
+const dateKey = value => {
+  const dateParts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit",
+  }).formatToParts(new Date(value));
+  const get = type => dateParts.find(item => item.type === type)?.value;
+  return `${get("year")}-${get("month")}-${get("day")}`;
+};
+const openedToday = prs.filter(pr => pr.created_at && dateKey(pr.created_at) === today);
+const mergedToday = prs.filter(pr => pr.merged_at && dateKey(pr.merged_at) === today);
 const open = prs.filter(pr => pr.state === "open").length;
 const merged = prs.filter(pr => Boolean(pr.merged_at)).length;
 const closed = prs.filter(pr => pr.state === "closed" && !pr.merged_at).length;
