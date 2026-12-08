@@ -25,7 +25,7 @@ work like #Automated_GitOps_&_AI-Driven_Workflow
 #Headless_AI-Powered_Content_Pipeline system. every time first make reposite blueprint,find problem and fix it for 100% valid code.no fake code. its final. work like smart not studip dump
 
 Choose best 200 reposite and make best blueprint, zero bug,100% pure code, memoey 9 reposited wiki, rules, all my promot, write all new travel pay out and amazon link. fix redmi what i promot you last 50 days. Make work flow. Menu everything. Make what you want. I dont want to see only writing. I want to see visual like github. Other wise i will not marge.
-all means all. every pull and marge request i want too see all like live, not only writing never talk like dump. work like best ai agent. all time see marge comment whar i write in comment
+all means all. every pull and marge request i want too see all like live, not only writing never talk like dump. work like best ai agent. all time see marge comment whar i write in comment.Every time memory rules reposite and update memory
 ### 👑 MY PROOF:
 
 - GitHub: https://github.com/TRTT-VOYAGE
