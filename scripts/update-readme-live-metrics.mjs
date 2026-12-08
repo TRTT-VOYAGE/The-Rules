@@ -132,7 +132,7 @@ const recentPRRows = [...prs]
   .slice(0, 8)
   .map(pr => `| [#${pr.number}](${pr.html_url}) | ${formatItaly(pr.created_at)} | ${formatItaly(pr.merged_at)} | ${pr.merged_at ? "MERGED" : pr.state.toUpperCase()} |`);
 const recentPRTable = recentPRRows.length
-  ? recentPRRows.join("\\n")
+  ? recentPRRows.join("\n")
   : "| No pull requests found | — | — | — |";
 const section = [
   "> **GitHub account:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) · **Activity window:** rolling 12 months · **Refresh target:** every 15 minutes",
