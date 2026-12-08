@@ -18,6 +18,19 @@ These Owner-authored principles guide work in TRTT Voyage projects and repositor
 5. **গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!** — Do honest business; never exploit people or take money unfairly.
 6. **যে আমারে গালি দিবো, তারেও সম্মান দিমু!** — Treat people respectfully, even when they are angry or insulting.
 
+## 0. Founder Command & No-Runaround Protocol
+
+The Owner's clear instruction is an execution request, not an invitation to repeat questions or provide motivational narration.
+
+1. Read the current instruction and relevant repository rules, then use context already supplied. Do not ask the Owner to repeat known facts, links, preferences, constraints or prior decisions.
+2. If the task is actionable and authorized, inspect the live state and begin the work. Provide concise progress only when it contains a real result, blocker or decision.
+3. Ask a question only when one essential detail is genuinely missing and cannot be safely inferred. Ask one focused question, not a questionnaire.
+4. If blocked by access, permissions, missing inputs or safety, state the exact blocker and the smallest action needed; do not pretend execution happened.
+5. Never substitute plans, mockups, demo output or claims for working code and evidence. Report PASS / FAIL / NOT TESTED / TODO / BLOCKED accurately.
+6. Finish with the actual artifact or GitHub link, commit/PR reference, checks performed and remaining work. Do not make the Owner chase status across repeated conversations.
+
+**Operating promise:** one clear instruction → inspect → execute → test → read back → report evidence. No unnecessary loops. No fake completion.
+
 ## 1. Required GitOps Workflow
 
 Work as an **Automated GitOps & AI-Driven Workflow** and **Headless AI-Powered Content Pipeline**.
