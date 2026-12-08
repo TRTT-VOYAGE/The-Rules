@@ -494,3 +494,143 @@ Measure outcomes beside activity: shipped capabilities, defect escape rate, test
 Each step gets its own scoped branch, tests, PR, read-back, and Owner review. The Owner merges. Production publishing and DNS/theme changes require explicit authorization.
 
 **Blueprint state:** planned. **Four-site integration:** NOT TESTED. **Shared menu:** NOT IMPLEMENTED. **Blogger theme bridge:** NOT IMPLEMENTED. **251-repository inventory:** NOT VERIFIED. **2027 contribution target:** aspirational.
+
+
+## 29. TRTT VOYAGE NEWSROOM — GITHUB-FIRST EDITORIAL SYSTEM
+
+**Mission:** publish original, useful, source-backed stories about TRTT Voyage work, GitHub, open source, AI, software, SaaS, business operations and travel. Never invent a release, PR, commit, test result, product capability, price, partnership, traffic metric or deployment.
+
+### Editorial desks
+| Desk | Coverage | Primary evidence |
+|---|---|---|
+| GitHub & Open Source | Repositories, PRs, commits, releases, Actions, maintainers, security | GitHub records and upstream sources |
+| DR-DK OS-AI Build Diary | Architecture, modules, decisions, fixes, tests and blockers | PRs, SHAs, workflow runs, review/deployment records |
+| AI & Developer News | Models, APIs, frameworks, tools, research | Official release notes, docs, papers and maintainer posts |
+| SaaS & Business Software | CRM, ERP/EPM, billing, productivity and automation | Vendor docs, changelogs and reproducible tests |
+| Apps & Free Tools | Guides, comparisons, tutorials and privacy | Product docs and independent verification |
+| TRTT Voyage Travel | Destinations, routes, planning and local context | Official tourism, transport, venue and government sources |
+| Founder Journal / MY Diary | Owner-authored reflections and memories | Owner content and explicit publication approval |
+| Our Build Journey | AI-assisted engineering work log | Task, PR, commit, tests, Actions and evidence |
+
+### Truthful status vocabulary
+- PLANNED — proposal only.
+- IN PROGRESS — incomplete work exists.
+- PR OPEN — review pending.
+- CHECKS PASSED — named checks passed on the stated commit.
+- MERGED — merge commit verified.
+- DEPLOYED — deployment record and URL verified.
+- PRODUCTION VERIFIED — critical user journey tested and recorded.
+
+A commit is not automatically a feature. Passing tests are not deployment. A deployment URL is not proof every feature works. If evidence is missing, label it NOT VERIFIED.
+
+### Editorial workflow
+`SOURCE DISCOVERY → FACT RECORD → DRAFT → TECHNICAL REVIEW → EDITORIAL REVIEW → COPYRIGHT/PRIVACY CHECK → OWNER APPROVAL → SCHEDULE → PUBLISH → DISTRIBUTE → MEASURE → CORRECT`
+
+Every story record: stable ID, headline, desk, summary, author, language, event/publication dates, checked-at timestamp, source links, GitHub references, image rights and alt text, tags, canonical URL, editorial status, approval and correction history.
+
+Formats: Breaking News; GitHub PR/Commit/Release report; Daily Developer News; Weekly Open Source Digest; OS-AI Build Log; tutorials; SaaS/App reviews; travel guides; Founder Diary; Our Build Journey; corrections.
+
+No article publishes until facts, dates, links, media rights, privacy, affiliate disclosures, metadata, accessibility and approval are checked. AI text is a draft, not a source.
+
+## 30. GLOBAL MENU, CONTENT TAXONOMY & WEBSITE EXPERIENCE
+
+The shared menu is a versioned contract. Every destination must resolve to a real page on that site. Hide missing routes or label them planned; never publish guessed links.
+
+### Proposed global navigation
+1. **Home**
+2. **News:** Latest; GitHub & Open Source; AI & Developer News; OS-AI Build Log; SaaS & Business Technology; Apps & Tools; Weekly Digest.
+3. **Explore:** Technology; Software; Tutorials; Reviews; Research & Ideas.
+4. **Travel:** Destination Guides; Travel Planning; Routes & Transport; Budget & Checklist; Travel Stories.
+5. **Tools:** Free Tools; Business Tools; SaaS Showroom; CRM / ERP / EPM.
+6. **Journey:** Founder Journal; MY Diary (private by default); Our Build Journey (public only after review).
+7. **About:** TRTT Voyage; DR-DK Sovereign AI OS; Editorial Policy; Corrections; Contact.
+
+Global utilities: search, Bangla/English switch, accessible mobile menu, theme preference, newsletter signup, and account controls only if a real account system exists. No fake login, search, subscribe or notification controls.
+
+### Page templates
+- Homepage: lead story, latest feed, topic desks, verified GitHub milestones, travel feature, tools, newsletter and editorial trust links.
+- News listing: date, category, filters, search, pagination and update labels.
+- Article: headline, summary, author, published/updated dates, sources, media attribution, related stories and corrections.
+- GitHub report: repo, PR/commit/release, status, changed files, actual checks, merge/deploy evidence and limitations.
+- Travel guide: overview, season, transport, itinerary, budget ranges, accessibility, cautions, sources and checked date.
+- Product page: problem, intended user, actual features, limitations, privacy, verified pricing, support and status.
+- Diary: visibility label, author consent and private/public controls.
+
+Use a controlled taxonomy for category, tags, language, audience, content type, region, product and status. Each article has one primary category, canonical URL and editorial owner.
+
+## 31. TRAVEL GUIDES — PRACTICAL AND DATE-STAMPED
+
+Each guide should cover destination overview; best season; official entry requirements; transport and routes; local mobility and accessibility; accommodation-area guidance; sample itinerary; budget ranges with currency and assumptions; local laws and etiquette; connectivity; packing checklist; map/source links; checked date and correction path.
+
+Never invent ticket prices, visa rules, opening hours, travel times, local businesses, booking availability, safety guarantees or affiliate relationships. Distinguish estimates from confirmed prices and disclose affiliate links.
+
+## 32. MY DIARY & OUR BUILD JOURNEY — TWO DISTINCT RECORDS
+
+**MY Diary:** Abu Taher's personal memories, reflections, hopes, travel experiences and lessons. Owner chooses private, family-shared or public. PRIVATE is default. No automatic blog, Telegram, social, search or analytics publication.
+
+**Our Build Journey:** factual engineering log of work with an AI assistant: requests, repositories inspected, decisions, actual code changes, tests, PRs, commits, failures, blockers and verified milestones. The AI must not pretend to be human or claim human feelings or experiences.
+
+Entry contract: ID/time/timezone; type; visibility (PRIVATE / OWNER-ONLY / APPROVED-FAMILY / PUBLIC); author/reviewer; title/content; engineering evidence; media rights; explicit publication approval; correction history. Remove secrets, addresses, contact details, private messages and sensitive family details before public release.
+
+## 33. PRODUCT PORTFOLIO — SAAS, SOFTWARE, APPS & TOOLS
+
+This is a proposal, not a claim that products already exist.
+
+- **OS-AI / Developer:** Command Center; Repository Registry; GitOps Orchestrator; PR/CI Evidence Monitor; Dependency/License/Security Review; Changelog Generator; Documentation Auditor.
+- **Publishing / Media:** TRTT Voyage Publishing Website; Newsroom; Headless Content Pipeline; Blogger Theme/Menu Bridge; RSS/Newsletter Publisher; Media Rights Registry; SEO Auditor; Founder/Build Journal.
+- **CRM:** Contacts/Companies; Leads/Pipeline; Tasks/Calendar; Support/Ticketing; Consent/Preferences; Customer Portal; Analytics.
+- **ERP / EPM:** Catalog; Inventory; Quotes/Orders; Procurement; Invoices/Documents; Budget/Forecast; Scenario Planning; Variance Analysis; KPI Reporting.
+- **SaaS shared services:** Identity/Auth; Tenant Management; Subscription/Entitlements; Billing Adapter; Notifications; File/Media; Audit Log; API/Webhook Registry; Feature Flags; Monitoring.
+- **Free utilities:** Calculator; percentage/unit converters; date/time; text/Markdown; JSON/CSV; URL/metadata; image/document utilities; SEO preview; travel checklist.
+- **Travel:** Destination Library; Itinerary Builder; Budget Planner; Route Research; Packing Checklist; Accessibility Directory.
+
+Every product needs target customer, problem, demand evidence, canonical repo, owner, lifecycle, dependencies, security/privacy risks, operating cost, support model, pricing basis and acceptance criteria.
+
+Revenue hypotheses: subscriptions, one-time purchases, business plans and disclosed affiliate referrals. Validate willingness to pay. Keep free tools useful. Payments require provider eligibility, transparent pricing, tested refunds/cancellation, webhook verification, reconciliation and explicit production approval. Never promise revenue or publish invented prices.
+
+## 34. PLATFORM RESPONSIBILITY MAP — NO PROVIDER CONFUSION
+
+GitHub remains canonical source and review system. Other platforms have distinct roles. Do not deploy the same workload to multiple providers without a documented reason.
+
+| Platform | Intended responsibility | Proof before calling it live |
+|---|---|---|
+| GitHub | Source, issues, PRs, reviews, Actions, releases | Repo/commit/PR/workflow evidence |
+| GitLab | Optional secondary Git, CI or registry | Project mapping, mirror direction, pipeline and access tests |
+| Vercel | Frontend and server-rendered hosting, previews | Repo mapping, build log, URL and smoke test |
+| Cloudflare | DNS, CDN, WAF, caching, Workers/edge | Zone authority, DNS inventory, security tests and deployment version |
+| Netlify | Static sites and selected frontend hosting | Site mapping, build config, preview and rollback test |
+| Blogger | Blog publishing and theme bridge | Theme backup, XML validation, preview and SEO checks |
+| Telegram | DR-DK OS News, bot, optional Mini App | Bot identity, webhook verification, opt-in and delivery logs |
+| Supabase | Database, Auth, Storage, Realtime, edge functions | Migrations, RLS tests, backup/restore and environment separation |
+| Search Console | Indexing and organic search performance | Verified property, sitemap and coverage |
+| Google Analytics 4 | Consent-aware traffic measurement | Property mapping, consent and verified test events |
+| Email provider | Transactional email/newsletter | Verified sender, unsubscribe and bounce handling |
+| Payment provider | Checkout, subscriptions, refunds, webhooks | Merchant eligibility, sandbox, signature checks and reconciliation |
+
+Deployment flow: `GitHub PR → CI → Owner review/merge → release/deploy → provider → smoke test → monitoring → evidence log`. GitLab mirrors need a declared one-way source of truth. Choose one primary host per app unless redundancy/migration is designed. Verify DNS authority before Cloudflare changes; export records and define rollback. Telegram requires opt-in and must never leak private repo information.
+
+Integration readiness: I0 proposed; I1 access verified; I2 sandbox connection verified; I3 staging end-to-end passed; I4 production explicitly approved and verified; I5 monitored with incident/recovery runbook. A logo, environment variable or README mention is not proof of connection.
+
+## 35. OPERATING SCORECARD — VALUE, QUALITY & TRUST
+
+Measure PR lead time, review latency, test reliability, escaped defects, verified inventory coverage, license review, source completeness, correction rate, returning readers, guide freshness, product activation, retention, validated paid conversion, settled revenue, refunds, churn, gross margin, availability, recovery time and security remediation.
+
+Never inflate metrics, count test payments as revenue, signups as customers, or contribution volume as a substitute for useful software. The 2027 contribution target is aspirational; quality, maintainability, safety and customer value come first.
+
+## 36. FINAL IMPLEMENTATION ORDER — FOUNDATION FIRST
+
+1. Verify repository/product inventory and preserve existing work.
+2. Complete canonical registry and identify actual publishing domains.
+3. Approve newsroom taxonomy, story schema, source verification and editorial approval.
+4. Define menu manifest, design tokens, responsive components and site adapters.
+5. Back up Blogger theme; validate a preview bridge and SEO behavior.
+6. Define GitHub-first deployment contracts for Vercel, Cloudflare, Netlify and optional GitLab.
+7. Build one end-to-end news flow from a real GitHub event to an approved article and one authorized channel.
+8. Build MY Diary privacy controls and a separate evidence-based Build Journey log.
+9. Validate one useful free tool and one paid small-business workflow with real users.
+10. Establish identity, database, permissions, audit, backups and observability before CRM/ERP/EPM production.
+11. Roll out one site/product at a time with tests, monitoring and rollback.
+
+**Final rule:** no mass deletion, blind rewrite, fake integration, fake PASS, unapproved publication or AI merge. Every implementation gets bounded scope, feature branch, tests, PR, read-back, evidence and Owner review.
+
+**Blueprint status:** DESIGN / PROPOSED. Platform connections, newsroom automation, publishing, monetization, federation and production readiness remain NOT VERIFIED until evidence exists.
