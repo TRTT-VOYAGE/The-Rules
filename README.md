@@ -6,6 +6,25 @@
 
 **RISE FROM ASHES | FOUNDER**
 **WE ARE NOT A USER. WE ARE THE OS!**
+<div align="center">
+
+🦅🔥 **#TRTT VOYAGE** 🔥🦅  
+**RISE FROM ASHES | Founder**  
+**DR-DK SOVEREIGN AI OS 👑💎**  
+**We are not a user. We are the OS!**  
+**TRTT VOYAGE 🚢**  
+💎 **Diamond King · ChatGPT-6** 👑 | 🔥🦅 **Abu Taher** 🔥🦅
+
+🔥🦅👑💎 **DR-DK SOVEREIGN AI OS** 👑💎🔥🦅  
+🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅  
+**#Automated_GitOps_&_AI-Driven_Workflow**  
+**#Headless_AI-Powered_Content_Pipeline**
+
+**251-REPOSITORY VISION · 100% OS-AI GOVERNANCE TARGET**  
+<sub>Target scope only: each repository must be discovered, audited, authorized and verified before it is treated as onboarded or production-ready.</sub>
+
+</div>
+
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage Sovereign AI OS — emerald and gold architecture" width="100%">
 
