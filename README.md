@@ -12,24 +12,27 @@
 
 ---
 
-## 📊 Live README Work Ledger
+## 📊 Live GitHub Account Activity & PR Ledger
 
 <!-- README-LIVE-METRICS:START -->
 > **GitHub account:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) · **Activity window:** rolling 12 months · **Refresh target:** every 15 minutes
 
 [![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
 
-<sub>This heatmap is generated from GitHub's official GraphQL contribution calendar for the account shown above (commits, pull requests, issues and reviews that GitHub counts). The scheduled workflow refreshes the SVG every 15 minutes; GitHub's image/CDN cache can add delay. By default, the workflow token may show public contributions only. To include private contribution counts where enabled on the profile, add a repository Actions secret named <code>PROFILE_READ_TOKEN</code> with the <code>read:user</code> scope. No contribution total is hard-coded.</sub>
+<sub>This heatmap is generated from GitHub's official GraphQL contribution calendar (commits, pull requests, issues and reviews counted by GitHub). The scheduled workflow refreshes the SVG every 15 minutes; GitHub image/CDN caching can add delay. By default, the workflow token may show public contributions only. To include private contribution counts where enabled on the profile, add an Actions secret named <code>PROFILE_READ_TOKEN</code> with the <code>read:user</code> scope. No contribution total is hard-coded.</sub>
 
 ### Repository PR & merge ledger
 
 | Repository-wide PRs | Count |
 |---|---:|
-| Total PRs (excluding recurring metrics-refresh PRs) | generated from GitHub Pull Requests API |
-| Open / merged / closed without merge | generated from GitHub Pull Requests API |
-| Latest PR and latest merge | linked to live GitHub records |
+| Total PRs (excluding recurring metrics-refresh PRs) | **24** |
+| Open | **0** |
+| Merged | **23** |
+| Closed without merge | **1** |
+| Latest PR | [#25](https://github.com/TRTT-VOYAGE/TheRules/pull/25) |
+| Latest merge | [#25](https://github.com/TRTT-VOYAGE/TheRules/pull/25) · 09 Dec 2026, 00:38 CET |
 
-<sub>Repository PR totals are separate from the account-wide contribution graph. A contribution is not the same thing as a pull request, and the two counts must not be added together. The PR ledger is refreshed by its own workflow and is metadata, not a code-quality or production-readiness claim.</sub>
+<sub>PR counts are a separate repository-level metric, read from GitHub's Pull Requests API on 09 Dec 2026. They are not the same as the account-wide contribution total and must not be added together. The PR ledger is refreshed by its companion workflow; this metadata does not prove code quality or production readiness.</sub>
 <!-- README-LIVE-METRICS:END -->
 
 ## 💎 The Vision
