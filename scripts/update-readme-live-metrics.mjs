@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
-const [owner, repoName] = (process.env.GITHUB_REPOSITORY ?? "TRTT-VOYAGE/The-Rules").split("/");
+const [owner, repoName] = (process.env.GITHUB_REPOSITORY ?? "TRTT-VOYAGE/TheRules").split("/");
 const token = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN;
 if (!token) throw new Error("GITHUB_TOKEN is required");
 const timezone = "Europe/Rome";
@@ -107,24 +107,6 @@ history.snapshots.sort((a, b) => a.date_italy.localeCompare(b.date_italy));
 await mkdir("data/readme-metrics", { recursive: true });
 await writeFile(historyPath, `${JSON.stringify(history, null, 2)}\n`);
 
-const days = new Map();
-for (const pr of prs) {
-  if (pr.created_at) {
-    const date = localDate(pr.created_at);
-    const item = days.get(date) ?? { opened: 0, merged: 0 };
-    item.opened += 1;
-    days.set(date, item);
-  }
-  if (pr.merged_at) {
-    const date = localDate(pr.merged_at);
-    const item = days.get(date) ?? { opened: 0, merged: 0 };
-    item.merged += 1;
-    days.set(date, item);
-  }
-}
-const activityRows = [...days.entries()].sort((a, b) => b[0].localeCompare(a[0])).slice(0, 14)
-  .map(([date, counts]) => `| ${date} | ${counts.opened} | ${counts.merged} |`);
-const dailyRows = activityRows.length ? activityRows.join("\n") : "| No PR events recorded | 0 | 0 |";
 const latestPRText = latestPR ? `[#${latestPR.number}](${latestPR.html_url})` : "—";
 const latestMergeText = latestMerge ? `[#${latestMerge.number}](${latestMerge.html_url}) · ${formatItaly(latestMerge.merged_at)}` : "—";
 const recentPRRows = [...prs]
