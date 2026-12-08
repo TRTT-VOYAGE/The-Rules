@@ -5,7 +5,7 @@ on:
     - cron: "*/15 * * * *"
   workflow_dispatch:
   pull_request:
-    types: [opened, reopened, synchronize, closed]
+    types: [closed]
 
 permissions:
   contents: write
@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   update-ledger:
-    if: github.event_name != 'pull_request' || !startsWith(github.event.pull_request.head.ref, 'automation/readme-live-metrics')
+    if: github.event_name != 'pull_request' || (github.event.pull_request.merged == true && !startsWith(github.event.pull_request.head.ref, 'automation/readme-live-metrics'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
