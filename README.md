@@ -12,29 +12,27 @@
 
 ---
 
-## 📊 Live README Work Ledger
+## 📊 Live GitHub Account Activity & PR Ledger
 
 <!-- README-LIVE-METRICS:START -->
-> **Last synchronized:** 09 Dec 2026, 00:00 CET · **Timezone:** Europe/Rome · **Date:** 2026-12-09
+> **GitHub account:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) · **Activity window:** rolling 12 months · **Refresh target:** every 15 minutes
+
+[![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
+
+<sub>This heatmap is generated from GitHub's official GraphQL contribution calendar (commits, pull requests, issues and reviews counted by GitHub). The scheduled workflow refreshes the SVG every 15 minutes; GitHub image/CDN caching can add delay. By default, the workflow token may show public contributions only. To include private contribution counts where enabled on the profile, add an Actions secret named <code>PROFILE_READ_TOKEN</code> with the <code>read:user</code> scope. No contribution total is hard-coded.</sub>
+
+### Repository PR & merge ledger
 
 | Repository-wide PRs | Count |
 |---|---:|
-| Total PRs (excluding this metrics automation) | 22 |
-| Open | 0 |
-| Merged | 21 |
-| Closed without merge | 1 |
-| Opened today | 0 |
-| Merged today | 0 |
-| Latest PR number | [#22](https://github.com/TRTT-VOYAGE/The-Rules/pull/22) |
-| Latest merge | [#22](https://github.com/TRTT-VOYAGE/The-Rules/pull/22) · 08 Dec 2026, 23:59 CET |
+| Total PRs (excluding recurring metrics-refresh PRs) | **25** |
+| Open | **1** |
+| Merged | **23** |
+| Closed without merge | **1** |
+| Latest PR | [#26](https://github.com/TRTT-VOYAGE/TheRules/pull/26) |
+| Latest merge | [#25](https://github.com/TRTT-VOYAGE/TheRules/pull/25) · 09 Dec 2026, 00:38 CET |
 
-### Today's PR & merge timeline
-
-| PR / work | Opened (Italy time) | Merged (Italy time) | Status |
-|---|---|---|---|
-| No PR activity recorded for this local date | — | — | — |
-
-<sub>Automatically generated from GitHub Pull Requests API. Times use Europe/Rome. PRs are counted once; a closed PR without a merge is not counted as merged. This dashboard is metadata, not a code-quality or production-readiness claim.</sub>
+<sub>PR counts are a separate repository-level metric, read from GitHub's Pull Requests API on 09 Dec 2026 while PR #26 is open. They are not the same as the account-wide contribution total and must not be added together. The PR ledger is refreshed by its companion workflow; this metadata does not prove code quality or production readiness.</sub>
 <!-- README-LIVE-METRICS:END -->
 
 ## 💎 The Vision
