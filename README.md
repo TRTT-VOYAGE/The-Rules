@@ -15,26 +15,21 @@
 ## 📊 Live README Work Ledger
 
 <!-- README-LIVE-METRICS:START -->
-> **Last synchronized:** 09 Dec 2026, 00:00 CET · **Timezone:** Europe/Rome · **Date:** 2026-12-09
+> **GitHub account:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) · **Activity window:** rolling 12 months · **Refresh target:** every 15 minutes
+
+[![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
+
+<sub>This heatmap is generated from GitHub's official GraphQL contribution calendar for the account shown above (commits, pull requests, issues and reviews that GitHub counts). The scheduled workflow refreshes the SVG every 15 minutes; GitHub's image/CDN cache can add delay. By default, the workflow token may show public contributions only. To include private contribution counts where enabled on the profile, add a repository Actions secret named <code>PROFILE_READ_TOKEN</code> with the <code>read:user</code> scope. No contribution total is hard-coded.</sub>
+
+### Repository PR & merge ledger
 
 | Repository-wide PRs | Count |
 |---|---:|
-| Total PRs (excluding this metrics automation) | 22 |
-| Open | 0 |
-| Merged | 21 |
-| Closed without merge | 1 |
-| Opened today | 0 |
-| Merged today | 0 |
-| Latest PR number | [#22](https://github.com/TRTT-VOYAGE/The-Rules/pull/22) |
-| Latest merge | [#22](https://github.com/TRTT-VOYAGE/The-Rules/pull/22) · 08 Dec 2026, 23:59 CET |
+| Total PRs (excluding recurring metrics-refresh PRs) | generated from GitHub Pull Requests API |
+| Open / merged / closed without merge | generated from GitHub Pull Requests API |
+| Latest PR and latest merge | linked to live GitHub records |
 
-### Today's PR & merge timeline
-
-| PR / work | Opened (Italy time) | Merged (Italy time) | Status |
-|---|---|---|---|
-| No PR activity recorded for this local date | — | — | — |
-
-<sub>Automatically generated from GitHub Pull Requests API. Times use Europe/Rome. PRs are counted once; a closed PR without a merge is not counted as merged. This dashboard is metadata, not a code-quality or production-readiness claim.</sub>
+<sub>Repository PR totals are separate from the account-wide contribution graph. A contribution is not the same thing as a pull request, and the two counts must not be added together. The PR ledger is refreshed by its own workflow and is metadata, not a code-quality or production-readiness claim.</sub>
 <!-- README-LIVE-METRICS:END -->
 
 ## 💎 The Vision
