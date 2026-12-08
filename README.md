@@ -25,14 +25,14 @@
 
 | Repository-wide PRs | Count |
 |---|---:|
-| Total PRs (excluding recurring metrics-refresh PRs) | **24** |
-| Open | **0** |
+| Total PRs (excluding recurring metrics-refresh PRs) | **25** |
+| Open | **1** |
 | Merged | **23** |
 | Closed without merge | **1** |
-| Latest PR | [#25](https://github.com/TRTT-VOYAGE/TheRules/pull/25) |
+| Latest PR | [#26](https://github.com/TRTT-VOYAGE/TheRules/pull/26) |
 | Latest merge | [#25](https://github.com/TRTT-VOYAGE/TheRules/pull/25) · 09 Dec 2026, 00:38 CET |
 
-<sub>PR counts are a separate repository-level metric, read from GitHub's Pull Requests API on 09 Dec 2026. They are not the same as the account-wide contribution total and must not be added together. The PR ledger is refreshed by its companion workflow; this metadata does not prove code quality or production readiness.</sub>
+<sub>PR counts are a separate repository-level metric, read from GitHub's Pull Requests API on 09 Dec 2026 while PR #26 is open. They are not the same as the account-wide contribution total and must not be added together. The PR ledger is refreshed by its companion workflow; this metadata does not prove code quality or production readiness.</sub>
 <!-- README-LIVE-METRICS:END -->
 
 ## 💎 The Vision
