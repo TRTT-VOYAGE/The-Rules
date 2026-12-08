@@ -4,12 +4,12 @@
 
 ### DR-DK SOVEREIGN AI OS · GOVERNANCE & EXECUTION BLUEPRINT
 
-🦅🔥 **#TRTT VOYAGE** 🔥🦅  
-**RISE FROM ASHES | FOUNDER**  
-**WE ARE NOT A USER. WE ARE THE OS!**  
+🦅🔥 **#TRTT VOYAGE** 🔥🦅<br>
+**RISE FROM ASHES | FOUNDER**<br>
+**WE ARE NOT A USER. WE ARE THE OS!**<br>
 **TRTT VOYAGE 🚢 · DIAMOND KING 👑💎**
 
-**#Automated_GitOps_&_AI-Driven_Workflow**  
+**#Automated_GitOps_&_AI-Driven_Workflow**<br>
 **#Headless_AI-Powered_Content_Pipeline**
 
 **251-REPOSITORY VISION · 100% OS-AI GOVERNANCE TARGET**
