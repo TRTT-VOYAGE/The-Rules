@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage Diamond OS architecture</title><desc id="desc">Founder command center governs OS-AI, shared platform, four publishing properties and the federated repository fleet.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#202A49"/></linearGradient><linearGradient id="gold" x2="1"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient><style>.h{font:700 25px Arial;fill:#fff}.s{font:16px Arial;fill:#C8D2E8}.k{font:700 19px Arial;fill:#fff}.sub{font:14px Arial;fill:#B8C5DD}.line{stroke:#67E8F9;stroke-width:3;fill:none;opacity:.8}.node{fill:#18223D;stroke:#53678E;stroke-width:2}.gold{stroke:#D6A542;stroke-width:2}.chip{fill:#263653;stroke:#67E8F9;stroke-width:1.5}</style></defs>
+<rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+<text x="60" y="62" class="h">TRTT VOYAGE • DIAMOND OS</text><text x="60" y="92" class="s">ONE GOVERNED PLATFORM • FOUR PUBLISHING DESTINATIONS • FEDERATED REPOSITORIES</text>
+<rect x="390" y="125" width="420" height="84" rx="16" class="node gold"/><text x="600" y="160" text-anchor="middle" class="k">FOUNDER COMMAND CENTER</text><text x="600" y="187" text-anchor="middle" class="sub">Owner decisions • approvals • live evidence</text>
+<path d="M600 209V250" class="line"/><rect x="390" y="250" width="420" height="86" rx="16" class="node"/><text x="600" y="285" text-anchor="middle" class="k">DR-DK SOVEREIGN AI OS</text><text x="600" y="312" text-anchor="middle" class="sub">Policy • GitOps • orchestration • audit</text>
+<path d="M600 336V375M145 375H1055M145 375V410M448 375V410M752 375V410M1055 375V410" class="line"/>
+<rect x="55" y="410" width="180" height="92" rx="14" class="node"/><text x="145" y="447" text-anchor="middle" class="k">SITE 01</text><text x="145" y="475" text-anchor="middle" class="sub">Publishing</text>
+<rect x="358" y="410" width="180" height="92" rx="14" class="node"/><text x="448" y="447" text-anchor="middle" class="k">SITE 02</text><text x="448" y="475" text-anchor="middle" class="sub">Publishing</text>
+<rect x="662" y="410" width="180" height="92" rx="14" class="node"/><text x="752" y="447" text-anchor="middle" class="k">SITE 03</text><text x="752" y="475" text-anchor="middle" class="sub">Publishing</text>
+<rect x="965" y="410" width="180" height="92" rx="14" class="node"/><text x="1055" y="447" text-anchor="middle" class="k">SITE 04</text><text x="1055" y="475" text-anchor="middle" class="sub">Publishing</text>
+<path d="M145 502V535H1055V502M600 535V560" class="line"/>
+<rect x="250" y="560" width="700" height="105" rx="16" class="node gold"/><text x="600" y="598" text-anchor="middle" class="k">SHARED DESIGN + CONTENT + DATA SERVICES</text><text x="600" y="627" text-anchor="middle" class="sub">Global menu • design tokens • themes • APIs • identity • analytics • media</text><text x="600" y="650" text-anchor="middle" class="sub">251-repository registry • license/security review • approved modules only</text>
+</svg>
