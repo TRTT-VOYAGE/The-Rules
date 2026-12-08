@@ -1,70 +1,19 @@
-<div align="center">
+<img src="assets/standards/engineering-standards.svg" alt="TRTT Voyage Engineering Standards — nine standards for ownership, maintainable code, testing, security, supply-chain review, accessibility, reproducible delivery, honest implementation and reviewable changes" width="100%">
 
-<img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — The Rules: DR-DK Sovereign AI OS governance and execution blueprint" width="100%">
+<details>
+<summary>Read the nine standards as text</summary>
 
-<img src="Ashes%20king%202027%20github%20target.jpg" alt="Ashes King 2027 — TRTT Voyage GitHub vision and target" width="100%">
+1. **Clear ownership:** One repository, one clear responsibility; shared capabilities belong in versioned packages.
+2. **Maintainable code:** Real, maintainable code with clear interfaces and modular boundaries.
+3. **Meaningful tests:** Tests for core behavior, edge cases and regressions.
+4. **Secure by default:** Least privilege, validated input, safe errors and no committed secrets.
+5. **Supply-chain review:** Review dependencies, vulnerabilities, licenses and provenance before reuse.
+6. **Accessible UX:** Accessible, responsive interfaces with real loading, empty, error and success states.
+7. **Reproducible delivery:** Reproducible setup, build, test and deployment instructions.
+8. **Honest implementation:** No fake buttons, placeholder integrations, dead code or unsupported feature claims.
+9. **Reviewable changes:** Small, reviewable changes; preserve working behavior and document migration risks.
 
-<img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
-
-[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
-
-</div>
-
----
-
-## 💎 The Vision
-
-Build one governed ecosystem where the Founder sets direction, the OS coordinates authorized work, GitHub preserves the source of truth, and every shipped result has evidence.
-
-```mermaid
-flowchart TB
-  F["👑 FOUNDER · OWNER"] --> OS["DR-DK SOVEREIGN AI OS"]
-  OS --> GOV["RULES · POLICY · ORCHESTRATION"]
-  GOV --> GH["GITHUB · SOURCE OF TRUTH"]
-  GH --> R["REPOSITORY FLEET · 251 TARGET"]
-  GH --> P["PRODUCTS · APPS · SAAS"]
-  GH --> N["NEWSROOM · PUBLISHING"]
-  P --> U["REAL USERS · VERIFIED VALUE"]
-  N --> D["BLOG · WEBSITE · TELEGRAM"]
-```
-
-**251 is the target fleet size—not a verified count of active, audited or production-ready repositories.** Inventory and access must be checked before any repository is onboarded.
-
-## ⚡ The Six-Stage GitOps
-
-| Stage | What happens | Evidence |
-|---|---|---|
-| **01 · COMMAND** | Founder gives a clear objective and scope | Task and acceptance criteria |
-| **02 · GOVERN** | Check The-Rules, access and authorization | Approved scope |
-| **03 · BUILD** | Inspect, branch and implement real code | Branch, commit and diff |
-| **04 · VERIFY** | Run relevant tests and quality/security checks | Actual logs and results |
-| **05 · REVIEW** | Open a focused pull request | PR, review and check links |
-| **06 · SHIP** | Owner merges; deployment is then verified | Merge SHA and deployment evidence |
-
-```mermaid
-flowchart LR
-  A["01 · COMMAND"] --> B["02 · GOVERN"]
-  B --> C["03 · BUILD"]
-  C --> D["04 · VERIFY"]
-  D --> E["05 · PR + OWNER REVIEW"]
-  E -->|Owner approval and merge| F["06 · SHIP + VERIFY"]
-  D -->|Failure| X["BLOCK · FIX · RETEST"]
-  X --> D
-```
-
-**Owner control is mandatory:** AI may prepare and verify a PR, but it does not merge PRs or delete branches.
-
-## 🧱 Engineering Standards
-
-- One repository, one clear responsibility; shared capabilities belong in versioned packages.
-- Real, maintainable code with clear interfaces and modular boundaries.
-- Tests for core behavior, edge cases and regressions.
-- Secure defaults: least privilege, validated input, safe errors and no committed secrets.
-- Review dependencies, vulnerabilities, licenses and provenance before reuse.
-- Accessible, responsive interfaces with real loading, empty, error and success states.
-- Reproducible setup, build, test and deployment instructions.
-- No fake buttons, placeholder integrations, dead code or unsupported feature claims.
-- Small, reviewable changes; preserve working behavior and document migration risks.
+</details>
 
 ### Repository classes
 
