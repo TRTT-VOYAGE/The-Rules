@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 const [owner, repoName] = (process.env.GITHUB_REPOSITORY ?? "TRTT-VOYAGE/The-Rules").split("/");
 const token = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN;
@@ -104,6 +104,7 @@ if (existingIndex >= 0) {
   history.snapshots.push({ ...snapshot, first_captured_at_utc: nowIso });
 }
 history.snapshots.sort((a, b) => a.date_italy.localeCompare(b.date_italy));
+await mkdir("data/readme-metrics", { recursive: true });
 await writeFile(historyPath, `${JSON.stringify(history, null, 2)}\n`);
 
 const days = new Map();
@@ -159,8 +160,8 @@ const section = [
 ].join("\n");
 const readmePath = "README.md";
 const content = await readFile(readmePath, "utf8");
-const marker = /<!-- README-LIVE-METRICS:START -->[\\s\\S]*?<!-- README-LIVE-METRICS:END -->/;
+const marker = /<!-- README-LIVE-METRICS:START -->[\s\S]*?<!-- README-LIVE-METRICS:END -->/;
 if (!marker.test(content)) throw new Error("README live-metrics markers are missing");
-const next = content.replace(marker, `<!-- README-LIVE-METRICS:START -->\\n${section}\\n<!-- README-LIVE-METRICS:END -->`);
+const next = content.replace(marker, `<!-- README-LIVE-METRICS:START -->\n${section}\n<!-- README-LIVE-METRICS:END -->`);
 if (next !== content) await writeFile(readmePath, next);
 console.log(`Updated README and historical archive for ${today}; PRs=${prs.length}, openedToday=${openedToday.length}, mergedToday=${mergedToday.length}, snapshots=${history.snapshots.length}`);
