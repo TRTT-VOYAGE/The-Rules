@@ -1,5 +1,17 @@
 <div align="center">
 
+# ✨ THE RULES ✨
+
+### WE ARE NOT A USER. WE ARE THE OS! 👑
+
+**FOUNDER: ABU TAHER | DIAMOND KING**
+
+**✨ RISE FROM ASHES ✨**
+
+</div>
+
+<div align="center">
+
 <img src="TheRules.webp" alt="The Rules — TRTT Voyage" width="100%">
 
 <img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — The Rules: DR-DK Sovereign AI OS governance and execution blueprint" width="100%">
@@ -29,6 +41,55 @@
 > **Technical boundary:** A GitHub URL does not retrain model weights or permanently install instructions. The agent must independently retrieve and read the Rules at the start of each new task/work session when authorized access is available. TheRules remains subject to higher-priority system, safety, privacy and platform constraints.
 
 
+
+## ♟️ DR-DK ORCHESTRATION — CHECKMATE GOVERNANCE
+
+**ABU TAHER — THE CONDUCTOR · OWNER · BOSS** 👑
+
+Orchestration means coordinating independent roles so that planning, implementation, verification and delivery move together under one clear authority. The Conductor sets direction and controls the hand-offs; each participant performs only its assigned role.
+
+| Role | Responsibility | Authority boundary |
+|---|---|---|
+| **ABU TAHER — Conductor / Owner** | Sets direction, approves plans and test designs, reviews PRs, and decides merge and production release. | **Final authority.** |
+| **Meta — Planner + Checker** | Proposes plans, challenges assumptions, and checks implementation evidence. | Does not code, merge, deploy, or overrule the Owner. |
+| **ChatGPT — Coder + PR Preparer** | Implements the approved scope, runs available checks, prepares commits and PRs, and reports evidence. | Does not merge or deploy. |
+| **GitHub — Source of Truth** | Hosts repository history, pull requests, reviews and CI results. | A green check is evidence for that check—not proof of production behavior. |
+| **Vercel — Hosting Platform** | Hosts a site only when the project is configured and deployment is separately authorized. | No automatic production authority. |
+
+### The orchestra and chess metaphors
+
+The Conductor does not play every instrument; the Conductor coordinates the musicians. In the same way, the Owner coordinates the Planner/Checker, Coder/PR Preparer and delivery platforms so their work follows one approved score.
+
+In the chess metaphor, the Owner is the King, the Planner/Checker is the strategic adviser, and the Coder/PR Preparer is the executing piece. These are explanatory metaphors—not claims that an AI has independent authority or guaranteed capability.
+
+### Mandatory hand-off sequence
+
+1. Owner request and repository inspection.
+2. Plan and acceptance criteria.
+3. **Owner approval.**
+4. Test design and risk review.
+5. **Owner approval.**
+6. Scoped implementation on a feature branch.
+7. QA, diff inspection and evidence read-back.
+8. Pull Request for Owner review.
+9. **Owner decides whether to merge.**
+10. Production deployment only after separate, explicit Owner authorization.
+
+No AI role may bypass an approval gate, merge a PR, or initiate production deployment on its own. Claims must be backed by inspectable code, test output, workflow runs or live verification.
+
+### Truth-first status labels
+
+The sparkle is visual branding, not a status override. Use the format examples below only when the named checks actually pass:
+
+- `✨ PASS — Code Standard` — only after the defined code-standard checks pass.
+- `✨ PASS — Truth Gates` — only after the required evidence and truth checks pass.
+- `✨ PASS — Green Merge Only` — only when all required merge-eligibility checks are green; this does **not** mean the PR has been merged.
+
+Otherwise report the real state: **FAIL**, **NOT TESTED**, **NOT VERIFIED**, **BLOCKED** or **TODO**. Never publish decorative PASS badges as if they were live system results.
+
+**Privacy boundary:** This page documents only the public role model and approval workflow. Private CHECKMATE procedures, prompts and internal operating details are intentionally not published.
+
+---
 
 ## 👑 TheRules Wiki — Core Constitution & Operating Rules
 
