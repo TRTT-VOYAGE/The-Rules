@@ -33,24 +33,58 @@
 ## 📊 Live GitHub Account Activity & PR Ledger
 
 <!-- README-LIVE-METRICS:START -->
-> **GitHub account:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) · **Activity window:** rolling 12 months · **Refresh target:** every 15 minutes
+<div align="center">
+
+### 💎 TRTT VOYAGE · GITHUB INTELLIGENCE
+
+**ACCOUNT WORKSPACE · TENANT 001 · TRTT-VOYAGE**
+
+[Open GitHub Workspace](https://github.com/TRTT-VOYAGE) · [Contribution Source](https://github.com/TRTT-VOYAGE) · [PR Operations](https://github.com/TRTT-VOYAGE/TheRules/pulls)
+
+</div>
+
+| CONTRIBUTION INTELLIGENCE | PR OPERATIONS | DATA FRESHNESS |
+|:---:|:---:|:---:|
+| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **09 Dec 2026, 08:28 CET**<br>Europe/Rome · auto-refresh |
+
+### 📈 Account activity · rolling 12 months
 
 [![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
 
-<sub>This heatmap is generated from GitHub's official GraphQL contribution calendar (commits, pull requests, issues and reviews counted by GitHub). The scheduled workflow refreshes the SVG every 15 minutes; GitHub image/CDN caching can add delay. By default, the workflow token may show public contributions only. To include private contribution counts where enabled on the profile, add an Actions secret named <code>PROFILE_READ_TOKEN</code> with the <code>read:user</code> scope. No contribution total is hard-coded.</sub>
+<sub>Official GitHub GraphQL contribution calendar. GitHub determines which commits, pull requests, issues and reviews count. Refresh target: every 15 minutes; GitHub image/CDN caching may delay display. The default workflow token may show public contributions only. Private contribution counts require the optional <code>PROFILE_READ_TOKEN</code> secret with <code>read:user</code> scope and the account's profile visibility setting. No contribution total is hard-coded.</sub>
 
-### Repository PR & merge ledger
+### 🔀 Repository PR & merge operations
 
-| Repository-wide PRs | Count |
-|---|---:|
-| Total PRs (excluding recurring metrics-refresh PRs) | **25** |
-| Open | **1** |
-| Merged | **23** |
-| Closed without merge | **1** |
-| Latest PR | [#26](https://github.com/TRTT-VOYAGE/TheRules/pull/26) |
-| Latest merge | [#25](https://github.com/TRTT-VOYAGE/TheRules/pull/25) · 09 Dec 2026, 00:38 CET |
+| TOTAL PRs | OPEN | MERGED | CLOSED · NOT MERGED |
+|---:|---:|---:|---:|
+| **34** | **0** | **33** | **1** |
 
-<sub>PR counts are a separate repository-level metric, read from GitHub's Pull Requests API on 09 Dec 2026 while PR #26 is open. They are not the same as the account-wide contribution total and must not be added together. The PR ledger is refreshed by its companion workflow; this metadata does not prove code quality or production readiness.</sub>
+| LATEST PR | LATEST MERGE | TODAY · OPENED | TODAY · MERGED |
+|:---|:---|---:|---:|
+| [#34](https://github.com/TRTT-VOYAGE/TheRules/pull/34) | [#34](https://github.com/TRTT-VOYAGE/TheRules/pull/34) · 09 Dec 2026, 08:01 CET | **12** | **12** |
+
+### 🧾 Recent PR activity · Italy time
+
+| PR | OPENED | MERGED | STATE |
+|:---|:---|:---|:---:|
+| [#34](https://github.com/TRTT-VOYAGE/TheRules/pull/34) | 09 Dec 2026, 07:46 CET | 09 Dec 2026, 08:01 CET | MERGED |
+| [#33](https://github.com/TRTT-VOYAGE/TheRules/pull/33) | 09 Dec 2026, 01:39 CET | 09 Dec 2026, 01:40 CET | MERGED |
+| [#32](https://github.com/TRTT-VOYAGE/TheRules/pull/32) | 09 Dec 2026, 01:35 CET | 09 Dec 2026, 01:37 CET | MERGED |
+| [#31](https://github.com/TRTT-VOYAGE/TheRules/pull/31) | 09 Dec 2026, 01:30 CET | 09 Dec 2026, 01:31 CET | MERGED |
+| [#30](https://github.com/TRTT-VOYAGE/TheRules/pull/30) | 09 Dec 2026, 01:25 CET | 09 Dec 2026, 01:27 CET | MERGED |
+| [#29](https://github.com/TRTT-VOYAGE/TheRules/pull/29) | 09 Dec 2026, 01:20 CET | 09 Dec 2026, 01:20 CET | MERGED |
+| [#28](https://github.com/TRTT-VOYAGE/TheRules/pull/28) | 09 Dec 2026, 00:59 CET | 09 Dec 2026, 01:03 CET | MERGED |
+| [#27](https://github.com/TRTT-VOYAGE/TheRules/pull/27) | 09 Dec 2026, 00:58 CET | 09 Dec 2026, 01:09 CET | MERGED |
+
+**History:** [Machine-readable PR history](data/readme-metrics/history.json) · [Refresh workflow](.github/workflows/readme-live-metrics.yml) · refresh target: 15 minutes
+
+### 🧩 SaaS tenant architecture · expansion-ready
+
+`Tenant 001: TRTT-VOYAGE` is the first workspace represented by this ledger. The presentation and data contract keep account activity separate from repository PR metrics, retain source links and timestamps, and can be extended to tenant-scoped GitHub connections later.
+
+`Future expansion: GitHub OAuth → tenant/workspace identity → scoped encrypted credentials → tenant-isolated metrics/cache → scheduled refresh → dashboard/API`
+
+<sub><strong>Scope truth:</strong> This is a live, single-account GitHub README dashboard with an expansion-ready SaaS presentation—not a deployed multi-user SaaS application. OAuth onboarding, tenant database isolation, subscriptions and billing are NOT IMPLEMENTED here. Repository PR totals are not account-wide contribution totals; do not combine them. Metrics are metadata, not proof of code quality or production readiness.</sub>
 <!-- README-LIVE-METRICS:END -->
 
 ## 🌐 Live TRTT-VOYAGE GitHub Account Dashboard
