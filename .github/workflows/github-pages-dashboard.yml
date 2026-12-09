@@ -1,0 +1,77 @@
+name: Build and Deploy Live GitHub Pages Dashboard
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "scripts/build-pages-dashboard.mjs"
+      - ".github/workflows/github-pages-dashboard.yml"
+  pull_request:
+    paths:
+      - "site/**"
+      - "scripts/build-pages-dashboard.mjs"
+      - ".github/workflows/github-pages-dashboard.yml"
+permissions:
+  contents: read
+concurrency:
+  group: github-pages-live-dashboard
+  cancel-in-progress: false
+jobs:
+  build:
+    permissions:
+      contents: read
+      pages: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 1
+      - name: Validate JavaScript
+        run: |
+          node --check scripts/build-pages-dashboard.mjs
+          node --check site/assets/dashboard.js
+      - name: Generate fresh GitHub account and PR data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
+          GITHUB_ACCOUNT_LOGIN: TRTT-VOYAGE
+          GITHUB_REPOSITORY: TRTT-VOYAGE/TheRules
+          OUTPUT_FILE: site/data/dashboard.json
+        run: node scripts/build-pages-dashboard.mjs
+      - name: Validate generated data contract
+        run: |
+          node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            const data = JSON.parse(readFileSync("site/data/dashboard.json", "utf8"));
+            if (data.schemaVersion !== 1) throw new Error("Unsupported schema version");
+            if (data.account.login !== "TRTT-VOYAGE") throw new Error("Unexpected account");
+            if (!Array.isArray(data.contributions.days) || !data.contributions.days.length) throw new Error("Contribution calendar is empty");
+            if (!Array.isArray(data.pullRequests.recent)) throw new Error("PR list is invalid");
+            console.log("PASS: dashboard data schema and required collections validated.");
+          '
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: site
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

@@ -106,6 +106,8 @@ flowchart TB
 
 ### Workspace links
 
+**[OPEN THE GITHUB PAGES DASHBOARD](https://trtt-voyage.github.io/TheRules/)** · [Dashboard source](site/index.html) · [Pages deployment workflow](.github/workflows/github-pages-dashboard.yml)
+
 [GitHub account](https://github.com/TRTT-VOYAGE) · [Contribution SVG](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg) · [Contribution workflow](.github/workflows/github-profile-contributions.yml) · [PR ledger workflow](.github/workflows/readme-live-metrics.yml) · [Account dashboard workflow](.github/workflows/account-dashboard.yml)
 
 ---
