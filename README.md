@@ -30,6 +30,86 @@
 
 ---
 
+## 🧩 GitHub Activity Ledger — SaaS Workspace
+
+<div align="center">
+
+### **TRTT VOYAGE · TENANT 001**
+
+**GitHub Activity Intelligence · Contribution Analytics · Pull Request Operations**
+
+<sub>A tenant-aware activity dashboard blueprint, starting with the TRTT-VOYAGE account.</sub>
+
+</div>
+
+| Workspace | Tenant 001 |
+|---|---|
+| **Tenant name** | TRTT VOYAGE |
+| **Connected identity** | [@TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) |
+| **Service** | GitHub Account Activity & PR Ledger |
+| **Reporting window** | Rolling 12 months |
+| **Refresh policy** | Target: every 15 minutes; unchanged data does not need a new artifact commit |
+| **Current delivery** | GitHub Actions + generated SVG + README ledger |
+| **Expansion model** | Tenant-isolated configuration; future accounts can be onboarded without changing the core reporting contract |
+
+<div align="center">
+
+| **ACTIVITY** | **PULL REQUESTS** | **DATA REFRESH** | **TENANT MODEL** |
+|:---:|:---:|:---:|:---:|
+| Contribution calendar | Open · merged · closed | 15-minute schedule target | Multi-tenant-ready design |
+| Official GitHub GraphQL | GitHub PR records | Cached generated artifacts | Tenant-scoped identity |
+
+</div>
+
+### Product experience
+
+The workspace combines two independent data views:
+
+- **Account activity:** GitHub's official contribution calendar for commits, pull requests, issues and reviews, displayed as a rolling 12-month heatmap.
+- **Repository PR ledger:** Repository-level pull-request totals and recent PR/merge references. These figures are not account-wide contribution totals.
+
+### SaaS architecture
+
+```mermaid
+flowchart TB
+  TEN["Tenant Registry"] --> T1["Tenant 001 · TRTT VOYAGE"]
+  TEN -. future onboarding .-> TN["Tenant N · Separate GitHub identity"]
+  T1 --> CFG["Tenant-scoped configuration"]
+  TN --> CFG
+  CFG --> GH["GitHub GraphQL + REST APIs"]
+  GH --> CACHE["Scheduled refresh · 15-minute target"]
+  CACHE --> VALID["Normalize · validate · compare"]
+  VALID --> STORE["Generated SVG + PR ledger history"]
+  STORE --> UI["Tenant dashboard · README / SVG"]
+  VALID -->|No change| SKIP["Skip artifact commit"]
+```
+
+**Tenant isolation rule:** each tenant must have its own GitHub identity, configuration, authorization boundary and reporting scope. Never combine one tenant's private data, credentials or metrics with another tenant's workspace.
+
+### Data lifecycle & trust boundaries
+
+1. Resolve the tenant identity and permitted GitHub access.
+2. Fetch contribution-calendar and repository PR data from their documented GitHub APIs.
+3. Normalize the response and validate required fields before publishing.
+4. Refresh generated artifacts on the scheduled cadence; skip commits when output is unchanged.
+5. Keep account-wide contribution totals separate from repository-specific PR totals.
+6. Record the data window, generation time and source limitations alongside displayed metrics.
+
+### Privacy, access & scaling
+
+- Default GitHub Actions token access may expose public contribution data only.
+- Private contribution counts are optional and require the Owner to configure `PROFILE_READ_TOKEN` with the minimum `read:user` scope, where GitHub permits it.
+- Never put access tokens, tenant secrets or private account data in README files, SVGs, logs or committed configuration.
+- A future tenant onboarding flow must use explicit authorization, tenant-scoped secrets, retention rules and deletion/export controls.
+- The 15-minute interval is a refresh target, not a guarantee of instantaneous display; GitHub API limits and image/CDN caches can delay updates.
+- This README describes the first tenant and an expansion-ready architecture. It does **not** claim that public multi-tenant signup, billing, customer authentication or a hosted SaaS control plane is already implemented.
+
+### Workspace links
+
+[GitHub account](https://github.com/TRTT-VOYAGE) · [Contribution SVG](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg) · [Contribution workflow](.github/workflows/github-profile-contributions.yml) · [PR ledger workflow](.github/workflows/readme-live-metrics.yml) · [Account dashboard workflow](.github/workflows/account-dashboard.yml)
+
+---
+
 ## 📊 Live GitHub Account Activity & PR Ledger
 
 <!-- README-LIVE-METRICS:START -->
