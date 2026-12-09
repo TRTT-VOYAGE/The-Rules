@@ -20,7 +20,7 @@
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
-[Orchestration](#-dr-dk-orchestration--checkmate-governance) · [Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Anthropic Skills](#-anthropic-official-agent-skills) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
+[Orchestration](#-dr-dk-orchestration--checkmate-governance) · [Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Anthropic Skills](#-anthropic-official-agent-skills) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Human-First Engineering](docs/HUMAN-FIRST-ENGINEERING.md) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 
 </div>
 
