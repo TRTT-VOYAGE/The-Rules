@@ -1,0 +1,70 @@
+name: Refresh Live GitHub Account Dashboard
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate-account-dashboard.mjs"
+      - ".github/workflows/account-dashboard.yml"
+  pull_request:
+    paths:
+      - "scripts/generate-account-dashboard.mjs"
+      - ".github/workflows/account-dashboard.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-account-dashboard
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Validate dashboard generator
+        run: node --check scripts/generate-account-dashboard.mjs
+
+  refresh:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Validate dashboard generator
+        run: node --check scripts/generate-account-dashboard.mjs
+      - name: Generate dashboard from GitHub public account data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_ACCOUNT_LOGIN: TRTT-VOYAGE
+          OUTPUT_FILE: /tmp/account-dashboard.svg
+        run: node scripts/generate-account-dashboard.mjs
+      - name: Publish SVG to dedicated live-dashboard branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin live-dashboard >/dev/null 2>&1; then
+            git fetch origin live-dashboard
+            git switch --force-create live-dashboard origin/live-dashboard
+          else
+            git switch --create live-dashboard
+          fi
+          mkdir -p assets/dashboard
+          cp /tmp/account-dashboard.svg assets/dashboard/account-dashboard.svg
+          git add assets/dashboard/account-dashboard.svg
+          if git diff --cached --quiet; then
+            echo "Dashboard unchanged; no commit needed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh live GitHub account dashboard"
+          git push origin live-dashboard
