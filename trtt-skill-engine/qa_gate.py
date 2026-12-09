@@ -38,7 +38,7 @@ def evaluate(record: dict[str, Any]) -> dict[str, Any]:
             errors.append(f"duplicate check id: {check_id}")
         else:
             ids.add(check_id)
-        if status not in STATUSES:
+        if not isinstance(status, str) or status not in STATUSES:
             errors.append(f"{prefix}.status must be one of {sorted(STATUSES)}")
         else:
             statuses.append(status)
