@@ -1,12 +1,12 @@
 const DATA_URL="./data/dashboard.json";
 const number=value=>new Intl.NumberFormat("en-US").format(Number(value)||0);
-const dateTime=value=>value?new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",dateStyle:"medium",timeStyle:"short"}).format(new Date(value))+" CET":"—";
+const dateTime=value=>value?new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",dateStyle:"medium",timeStyle:"short",timeZoneName:"short"}).format(new Date(value)):"—";
 const byId=id=>document.getElementById(id);
 const setText=(id,value)=>{byId(id).textContent=value;};
 const link=(url,label)=>{const a=document.createElement("a");a.href=url;a.textContent=label;a.target="_blank";a.rel="noopener noreferrer";return a;};
 function renderCalendar(days){
- const target=byId("calendar");target.replaceChildren();
- for(const day of days){const count=Number(day.contributionCount)||0;const level=count===0?0:Math.min(4,Math.max(1,Math.ceil(count/Math.max(1,...days.map(item=>Number(item.contributionCount)||0))*4)));const cell=document.createElement("span");cell.className="day";cell.dataset.level=String(level);cell.dataset.tip=count+" contributions · "+day.date;cell.setAttribute("aria-label",cell.dataset.tip);target.append(cell);}
+ const target=byId("calendar");target.replaceChildren();const max=Math.max(1,...days.map(item=>Number(item.contributionCount)||0));
+ for(const day of days){const count=Number(day.contributionCount)||0;const level=count===0?0:Math.min(4,Math.max(1,Math.ceil(count/max*4)));const cell=document.createElement("span");cell.className="day";cell.dataset.level=String(level);cell.dataset.tip=count+" contributions · "+day.date;cell.setAttribute("aria-label",cell.dataset.tip);target.append(cell);}
  target.setAttribute("aria-label","Contribution calendar with "+days.length+" days");
 }
 function renderRepositories(items,id,recent=false){
