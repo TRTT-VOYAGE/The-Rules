@@ -8,8 +8,7 @@ const layout = readFileSync("app/layout.tsx", "utf8");
 for (const phrase of [
   "THE RULES",
   "WE ARE NOT A USER. WE ARE THE OS!",
-  "DR-DK SOVEREIGN AI OS",
-  "RISE FROM ASHES",
+  "DR-DK SOVEREIGN AI OS | RISE FROM ASHES",
   "FOUNDER: ABU TAHER"
 ]) {
   assert.ok(page.includes(phrase), `Missing required Hero copy: ${phrase}`);
