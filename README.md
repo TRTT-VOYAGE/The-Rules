@@ -15,6 +15,17 @@
 </div>
 
 > **Truth before hype. Human leads. AI assists. GitHub proves.**
+
+### Canonical brand copy
+
+**✨ THE RULES ✨**
+
+### WE ARE NOT A USER. WE ARE THE OS!
+
+**FOUNDER: ABU TAHER | DIAMOND KING**
+
+**✨ RISE FROM ASHES ✨**
+
 >
 > TheRules is the governing standard and public knowledge portal for the TRTT Voyage ecosystem. It defines how projects are designed, built, reviewed, secured and released. It is not a claim that every linked product or integration is already live.
 
