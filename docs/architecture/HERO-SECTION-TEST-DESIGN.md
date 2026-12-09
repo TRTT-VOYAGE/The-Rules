@@ -1,9 +1,9 @@
 # TheRules Next.js Hero Section — Test Design & Implementation Record
 
-**Owner / OS / CEO:** ABU TAHER  
-**Agent:** Diamond King Agent  
-**Branch:** `nextjs-migration`  
-**Scope:** Hero Section ONLY  
+**Owner / OS / CEO:** ABU TAHER
+**Agent:** Diamond King Agent
+**Branch:** `nextjs-migration`
+**Scope:** Hero Section ONLY
 **Status:** IMPLEMENTED ON BRANCH — QA pending
 
 ## 1. Owner-approved constraints
