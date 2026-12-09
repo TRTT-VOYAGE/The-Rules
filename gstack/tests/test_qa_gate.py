@@ -23,8 +23,7 @@ class EvaluateGateTests(unittest.TestCase):
         self.assertEqual(evaluate(record())[0], "PASS")
 
     def test_pass_without_evidence_fails_closed(self):
-        status, _ = evaluate(record(evidence=""))
-        self.assertEqual(status, "FAIL")
+        self.assertEqual(evaluate(record(evidence=""))[0], "FAIL")
 
     def test_failed_check_fails_gate(self):
         self.assertEqual(evaluate(record("FAIL", "Assertion failed"))[0], "FAIL")
@@ -43,6 +42,19 @@ class EvaluateGateTests(unittest.TestCase):
     def test_duplicate_check_ids_fail(self):
         data = record()
         data["checks"].append(dict(data["checks"][0]))
+        self.assertEqual(evaluate(data)[0], "FAIL")
+
+    def test_non_string_status_fails_closed(self):
+        self.assertEqual(evaluate(record(["PASS"], "Malformed status"))[0], "FAIL")
+
+    def test_empty_description_fails_closed(self):
+        data = record()
+        data["checks"][0]["description"] = " "
+        self.assertEqual(evaluate(data)[0], "FAIL")
+
+    def test_boolean_schema_version_is_rejected(self):
+        data = record()
+        data["schema_version"] = True
         self.assertEqual(evaluate(data)[0], "FAIL")
 
 
