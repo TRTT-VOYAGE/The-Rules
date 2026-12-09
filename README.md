@@ -20,6 +20,7 @@
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
+[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [Anthropic Skills](#-anthropic-official-agent-skills) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 [Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 [Orchestration](#-dr-dk-orchestration--checkmate-governance) · [Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Anthropic Skills](#-anthropic-official-agent-skills) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Human-First Engineering](docs/HUMAN-FIRST-ENGINEERING.md) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 
@@ -1093,3 +1094,14 @@ If you use or extend TheRules in a public GitHub project:
 **Important boundary:** GitHub technically allows a fork owner to edit files
 in their own fork. This license states the conditions for permitted reuse; it
 cannot technically lock a fork or guarantee automatic GitHub enforcement.
+
+
+## 🧠 Anthropic Official Agent Skills
+
+TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://github.com/anthropics/skills) as separate specialist workflows. The current upstream marketplace manifest defines five plugin groups and 19 individual Skills covering documents, design, web testing, skill authoring, MCP, Claude API and communications.
+
+- **Installation and official plugin commands:** [Anthropic Official Skills — TRTT Voyage Integration](docs/skills/anthropic-official-skills.md)
+- **TRTT GSTACK seven-role routing:** [Official Skill Routing Map](docs/skills/TRTT-GSTACK-SKILL-ROUTING.md)
+- **Claude Code setup entry point:** [`.claude/README.md`](.claude/README.md)
+
+**Important:** this repository documents and routes the official Skills; it does not install plugins into the Owner's Claude Code or activate Anthropic Skills inside ChatGPT. CEO remains ABU TAHER; GSTACK remains a Worker. Plugin runtime activation is **OWNER ACTION REQUIRED / NOT PERFORMED**.
