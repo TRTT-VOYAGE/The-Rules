@@ -1,8 +1,6 @@
 # TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel
 
-**Owner / CEO: ABU TAHER**  
-**Constitution: [THE RULES](https://github.com/TRTT-VOYAGE/TheRules)**  
-**QA authority: evidence-based PASS / FAIL gate**
+**Owner / CEO: ABU TAHER** · **Constitution: [THE RULES](https://github.com/TRTT-VOYAGE/TheRules)** · **QA: evidence-based PASS / FAIL gate**
 
 TRTT GSTACK is an original, owner-governed execution framework for TRTT Voyage. It takes broad inspiration from the general idea of using structured AI roles and repeatable engineering workflows. It does **not** copy another project's source code, prompts, command names, skill definitions, or internal architecture.
 
