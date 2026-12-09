@@ -1,7 +1,7 @@
 # TheRules SaaS-Style Master Portal — Blueprint v1
 
-**Repository:** TRTT-VOYAGE/TheRules  
-**Owner:** Abu Taher  
+**Repository:** TRTT-VOYAGE/TheRules
+**Owner:** Abu Taher
 **Status:** Implemented in this PR as a static public portal; Owner review and merge required.
 
 ## Product intent
