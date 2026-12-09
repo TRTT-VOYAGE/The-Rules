@@ -1,4 +1,4 @@
-/* TRTT Voyage Royal Diamond design tokens — loaded after dashboard.css. */
+/* TRTT Voyage Family Diamond tokens — loaded after dashboard.css. */
 :root {
   color-scheme: dark;
   --color-canvas: #0b0e1c;
@@ -11,6 +11,17 @@
   --color-accent: #e98baf;
   --color-action: #67e8f9;
   --color-success: #67d9a1;
+
+  /* Family Diamond identity colors. */
+  --color-ashes-sky-blue: #87ceeb;
+  --color-diamond-royal-purple: #7851a9;
+  --color-peace-white: #ffffff;
+  --color-kathali-rose-pink: #e8a0bf;
+  --color-piyaji-rose: #c98aa7;
+  --color-diamond-rose: #e98baf;
+  --color-rosewood: #b77991;
+  --color-crown-gold: #ffd700;
+
   --font-body: "DM Sans", sans-serif;
   --font-display: "Space Grotesk", sans-serif;
   --space-1: 4px;
