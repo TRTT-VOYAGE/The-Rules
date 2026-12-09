@@ -65,13 +65,7 @@ td a,
 .compact > a,
 .truth-strip > a { text-underline-offset: 3px; }
 
-.topbar nav a:focus-visible,
-.brand:focus-visible,
-.repo-item a:focus-visible,
-.recent-item a:focus-visible,
-td a:focus-visible,
-.compact > a:focus-visible,
-.truth-strip > a:focus-visible,
+a:focus-visible,
 button:focus-visible {
   outline: none;
   box-shadow: var(--focus-ring);
@@ -81,8 +75,7 @@ button:focus-visible {
 button { min-width: 44px; min-height: 44px; }
 .refresh-button { padding-inline: var(--space-4); }
 .metric-card,
-.panel,
-.identity-card { border-radius: var(--radius-card); }
+.panel { border-radius: var(--radius-card); }
 .metric-card,
 .panel { border-color: var(--color-border); }
 .metric-card { transition: border-color var(--motion-normal) ease, transform var(--motion-normal) ease; }
