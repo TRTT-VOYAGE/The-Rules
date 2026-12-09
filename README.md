@@ -256,6 +256,10 @@ No deceptive pricing, hidden charges, fake reviews, misleading affiliate promoti
 
 ### 10. 🧪 Evidence & Quality Reporting
 
+![TRTT Voyage Engineering Quality Gates — inspect, scope, implement, test, review, verify and report with evidence](assets/quality/trtt-voyage-engineering-quality-gates.svg)
+
+**Quality principle:** No claim without inspectable evidence. A passing workflow is one signal—not proof of complete functionality, security or production readiness.
+
 Significant updates must provide evidence for:
 
 | Area | Required evidence |
