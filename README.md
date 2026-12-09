@@ -10,6 +10,62 @@
 
 </div>
 
+## 🕸️ All Files In This Repo — সব ফাইল একসাথে!
+
+> **GitHub is the factory, Human is the craftsman!**  
+> **AI is my tool, not my master!**
+
+### 📁 Folders
+
+- [`.agents/skills`](.agents/skills)
+- [`.claude`](.claude)
+- [`.github`](.github)
+- [`app`](app)
+- [`ashes-diamond`](ashes-diamond)
+- [`assets`](assets)
+- [`docs`](docs)
+- [`gstack`](gstack)
+- [`public`](public)
+- [`scripts`](scripts)
+- [`site`](site)
+- [`trtt-skill-engine`](trtt-skill-engine)
+
+### 📄 Main Files
+
+- [`AGENTS.md`](AGENTS.md)
+- [`Ashes king 2027 github target.jpg`](<Ashes king 2027 github target.jpg>)
+- [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- [`LICENSE`](LICENSE)
+- [`README.md`](README.md)
+- [`SECURITY.md`](SECURITY.md)
+- [`TRTT-VOYAGE-GITHUB-USAGE-POLICY.md`](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md)
+- [`TheRules.webp`](TheRules.webp)
+- [`next-env.d.ts`](next-env.d.ts)
+- [`next.config.mjs`](next.config.mjs)
+- [`package.json`](package.json)
+- [`tsconfig.json`](tsconfig.json)
+
+---
+
+### 📰 Read The Story
+
+👉 [Humans Understand AI, AI Does Not Drive Humans!](https://trttvoyage.com/2026/12/humans-understand-ai-ai-does-not-drive-humans-github-is-everything-human-is-the-craftsman.html)
+
+### 🕸️ My Other 10 Factories
+
+- [SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
+- [TRTT-Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
+- [SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
+- [COMMAND-CENTER](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
+- [JOURNEY](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
+- [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)
+- [Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)
+- [ALL-BACK-UP — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)
+- [VAULT — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)
+- [IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
+
+---
+
 <div align="center">
 
 <img src="TheRules.webp" alt="The Rules — TRTT Voyage" width="100%">
