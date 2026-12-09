@@ -6,10 +6,11 @@ const css = readFileSync("app/globals.css", "utf8");
 const layout = readFileSync("app/layout.tsx", "utf8");
 
 for (const phrase of [
-  "THE RULES",
-  "WE ARE NOT A USER. WE ARE THE OS!",
+  "✨ THE RULES ✨",
+  "✨ WE ARE NOT A USER. WE ARE THE OS! ✨",
+  "ABU TAHER — THE CONDUCTOR",
   "DR-DK SOVEREIGN AI OS | RISE FROM ASHES",
-  "FOUNDER: ABU TAHER"
+  "FOUNDER: ABU TAHER | DIAMOND KING"
 ]) {
   assert.ok(page.includes(phrase), `Missing required Hero copy: ${phrase}`);
 }
