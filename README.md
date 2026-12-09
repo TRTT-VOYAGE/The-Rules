@@ -140,6 +140,7 @@ Never commit API keys, passwords, private tokens or credentials. Use approved se
 
 
 ### 9. ❤️ Ethical Business & User Respect
+
 No deceptive pricing, hidden charges, fake reviews, misleading affiliate promotion or exploitation of poor/vulnerable people. Explain data collection honestly, respect privacy and consent, make support and limitations understandable, and treat criticism respectfully. A successful business must not depend on cheating people.
 
 ### 10. 🧪 Evidence & Quality Reporting
@@ -259,6 +260,7 @@ flowchart TB
 - A future tenant onboarding flow must use explicit authorization, tenant-scoped secrets, retention rules and deletion/export controls.
 - The 15-minute interval is a refresh target, not a guarantee of instantaneous display; GitHub API limits and image/CDN caches can delay updates.
 - This README describes the first tenant and an expansion-ready architecture. It does **not** claim that public multi-tenant signup, billing, customer authentication or a hosted SaaS control plane is already implemented.
+
 ### Workspace links
 
 **[OPEN THE GITHUB PAGES DASHBOARD](https://trtt-voyage.github.io/TheRules/)** · [Dashboard source](site/index.html) · [Pages deployment workflow](.github/workflows/github-pages-dashboard.yml)
@@ -377,7 +379,8 @@ flowchart TB
 Build one governed ecosystem where the Founder sets direction, the OS coordinates authorized work, GitHub preserves the source of truth, and every shipped result has evidence.
 
 ```mermaid
-flowchart TB  F["👑 FOUNDER · OWNER"] --> OS["DR-DK SOVEREIGN AI OS"]
+flowchart TB
+  F["👑 FOUNDER · OWNER"] --> OS["DR-DK SOVEREIGN AI OS"]
   OS --> GOV["RULES · POLICY · ORCHESTRATION"]
   GOV --> GH["GITHUB · SOURCE OF TRUTH"]
   GH --> R["REPOSITORY INVENTORY · 251 RECORDED"]
@@ -496,6 +499,7 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 - Never expose secrets, publish private diary content, or claim unverified results.
 - Every change records scope, changed files, risks, test evidence and rollback notes when relevant.
 - No blind fleet-wide edits. Audit first; onboard repositories in controlled waves.
+
 </details>
 
 ## 📚 Read the full rules
@@ -615,7 +619,8 @@ This directory is generated from the repository inventory snapshot dated **08 De
 92. [TRTT-VOYAGE/framework](https://github.com/TRTT-VOYAGE/framework) · Public
 93. [TRTT-VOYAGE/free-nextjs-admin-dashboard](https://github.com/TRTT-VOYAGE/free-nextjs-admin-dashboard) · Public
 94. [TRTT-VOYAGE/free-programming-books](https://github.com/TRTT-VOYAGE/free-programming-books) · Public
-95. [TRTT-VOYAGE/free-programming-books-zh_CN](https://github.com/TRTT-VOYAGE/free-programming-books-zh_CN) · Public96. [TRTT-VOYAGE/freeCodeCamp](https://github.com/TRTT-VOYAGE/freeCodeCamp) · Public
+95. [TRTT-VOYAGE/free-programming-books-zh_CN](https://github.com/TRTT-VOYAGE/free-programming-books-zh_CN) · Public
+96. [TRTT-VOYAGE/freeCodeCamp](https://github.com/TRTT-VOYAGE/freeCodeCamp) · Public
 97. [TRTT-VOYAGE/freeradius-server](https://github.com/TRTT-VOYAGE/freeradius-server) · Public
 98. [TRTT-VOYAGE/gatherpress](https://github.com/TRTT-VOYAGE/gatherpress) · Public
 99. [TRTT-VOYAGE/generative-ai-for-beginners](https://github.com/TRTT-VOYAGE/generative-ai-for-beginners) · Public
@@ -734,7 +739,8 @@ This directory is generated from the repository inventory snapshot dated **08 De
 212. [TRTT-VOYAGE/swot](https://github.com/TRTT-VOYAGE/swot) · Public
 213. [TRTT-VOYAGE/system-design-primer](https://github.com/TRTT-VOYAGE/system-design-primer) · Public
 214. [TRTT-VOYAGE/system-prompts-and-models-of-ai-tools](https://github.com/TRTT-VOYAGE/system-prompts-and-models-of-ai-tools) · Public
-215. [TRTT-VOYAGE/t3code](https://github.com/TRTT-VOYAGE/t3code) · Public216. [TRTT-VOYAGE/tailwind-nextjs-starter-blog](https://github.com/TRTT-VOYAGE/tailwind-nextjs-starter-blog) · Public
+215. [TRTT-VOYAGE/t3code](https://github.com/TRTT-VOYAGE/t3code) · Public
+216. [TRTT-VOYAGE/tailwind-nextjs-starter-blog](https://github.com/TRTT-VOYAGE/tailwind-nextjs-starter-blog) · Public
 217. [TRTT-VOYAGE/tailwindcss](https://github.com/TRTT-VOYAGE/tailwindcss) · Public
 218. [TRTT-VOYAGE/tauri](https://github.com/TRTT-VOYAGE/tauri) · Public
 219. [TRTT-VOYAGE/tenancy](https://github.com/TRTT-VOYAGE/tenancy) · Public
