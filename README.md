@@ -62,7 +62,7 @@
 - [Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)
 - [ALL-BACK-UP — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)
 - [VAULT — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)
-- [IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
+- [IDEAS-GODOWN — Private](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
 
 ---
 
