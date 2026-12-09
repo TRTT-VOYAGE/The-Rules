@@ -1,0 +1,130 @@
+/* TRTT Voyage Royal Diamond design tokens — loaded after dashboard.css. */
+:root {
+  color-scheme: dark;
+  --color-canvas: #0b0e1c;
+  --color-surface: #141a31;
+  --color-surface-raised: #1b2444;
+  --color-border: #303a60;
+  --color-text: #f7f8ff;
+  --color-text-muted: #aab4d1;
+  --color-brand: #d6a542;
+  --color-accent: #e98baf;
+  --color-action: #67e8f9;
+  --color-success: #67d9a1;
+  --font-body: "DM Sans", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-control: 10px;
+  --radius-card: 16px;
+  --content-width: 1240px;
+  --focus-ring: 0 0 0 3px #67e8f966;
+  --motion-fast: 140ms;
+  --motion-normal: 200ms;
+
+  /* Backward-compatible aliases used by the existing Vanilla stylesheet. */
+  --bg: var(--color-canvas);
+  --panel: var(--color-surface);
+  --line: var(--color-border);
+  --muted: var(--color-text-muted);
+  --text: var(--color-text);
+  --cyan: var(--color-action);
+  --gold: var(--color-brand);
+  --pink: var(--color-accent);
+  --green: var(--color-success);
+  font-family: var(--font-body);
+}
+
+body { font-family: var(--font-body); }
+.shell { max-width: var(--content-width); }
+.brand strong,
+.hero-rules-copy h1,
+.section-heading h2,
+.metric-card strong,
+.repo-summary strong,
+.pr-stats strong { font-family: var(--font-display); }
+
+.topbar nav a,
+.brand,
+.repo-item a,
+.recent-item a,
+td a,
+.compact > a,
+.truth-strip > a { transition: color var(--motion-fast) ease; }
+
+.topbar nav a,
+.repo-item a,
+.recent-item a,
+td a,
+.compact > a,
+.truth-strip > a { text-underline-offset: 3px; }
+
+a:focus-visible,
+button:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-control);
+}
+
+button { min-width: 44px; min-height: 44px; }
+.refresh-button { padding-inline: var(--space-4); }
+.metric-card,
+.panel { border-radius: var(--radius-card); }
+.metric-card,
+.panel { border-color: var(--color-border); }
+.metric-card { transition: border-color var(--motion-normal) ease, transform var(--motion-normal) ease; }
+.metric-card:hover { border-color: #67e8f966; transform: translateY(-2px); }
+.panel { background: linear-gradient(145deg, #161d35, #111729); }
+.repo-item a:hover,
+.recent-item a:hover,
+td a:hover,
+.compact > a:hover,
+.truth-strip > a:hover { text-decoration: underline; }
+
+.brand small,
+.metric-label,
+.metric-card small,
+.total-pill span,
+.calendar-legend,
+.source-note,
+.repo-summary span,
+.subheading,
+.language-row,
+.pr-stats span,
+th,
+td,
+.state,
+footer { font-size: 11px; }
+
+.metric-label,
+.total-pill span,
+.repo-summary span,
+.subheading,
+.pr-stats span,
+th { letter-spacing: 0.08em; }
+
+@media (max-width: 560px) {
+  .shell { padding-inline: 14px; }
+  .metric-card { min-width: 0; }
+  .repo-item,
+  .recent-item { flex-wrap: wrap; }
+  .repo-item span,
+  .recent-item span { white-space: normal; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
