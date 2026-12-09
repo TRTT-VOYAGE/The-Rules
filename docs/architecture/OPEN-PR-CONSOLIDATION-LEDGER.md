@@ -1,10 +1,10 @@
 # Open PR Consolidation Ledger — TheRules
 
-**Owner:** ABU TAHER  
-**Source repository:** `TRTT-VOYAGE/TheRules`  
-**Target:** `main` (Owner merge only)  
-**Consolidation branch:** `consolidation/open-prs-47-65`  
-**Source snapshot:** 2026-12-09  
+**Owner:** ABU TAHER
+**Source repository:** `TRTT-VOYAGE/TheRules`
+**Target:** `main` (Owner merge only)
+**Consolidation branch:** `consolidation/open-prs-47-65`
+**Source snapshot:** 2026-12-09
 **Status:** Consolidated candidate for Owner review; new-branch CI pending.
 
 ## Purpose

@@ -1,9 +1,9 @@
 # Public Repository Directory — Plan Only
 
-**Owner:** Abu Taher / TRTT Voyage  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** PLAN ONLY · NOT IMPLEMENTED  
-**Inventory source:** Private Vault snapshot generated 2026-12-08  
+**Owner:** Abu Taher / TRTT Voyage
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Status:** PLAN ONLY · NOT IMPLEMENTED
+**Inventory source:** Private Vault snapshot generated 2026-12-08
 **Approval flow:** Owner approves plan → test design and checks → Owner approves tests → implementation → QA/read-back → Owner review and merge.
 
 ## 1. Verified inventory snapshot

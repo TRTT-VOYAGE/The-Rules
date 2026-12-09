@@ -1,8 +1,8 @@
 # Umami Analytics Integration — Plan
 
-**Status:** PLAN APPROVED · IMPLEMENTATION NOT STARTED  
-**Repository:** TRTT-VOYAGE/TheRules  
-**Target:** Existing Vanilla HTML + CSS + JavaScript website  
+**Status:** PLAN APPROVED · IMPLEMENTATION NOT STARTED
+**Repository:** TRTT-VOYAGE/TheRules
+**Target:** Existing Vanilla HTML + CSS + JavaScript website
 **Decision:** Optional, privacy-conscious Umami analytics. No framework migration.
 
 ## Scope

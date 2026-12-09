@@ -1,8 +1,8 @@
 # TRTT Voyage Platform Map — Plan Only
 
-**Owner:** Abu Taher / TRTT Voyage  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** PLAN ONLY · NOT IMPLEMENTED · NOT A LIVE-CONNECTION AUDIT  
+**Owner:** Abu Taher / TRTT Voyage
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Status:** PLAN ONLY · NOT IMPLEMENTED · NOT A LIVE-CONNECTION AUDIT
 **Approval sequence:** Owner approves this plan → test design and acceptance checks → Owner approves tests → implementation → QA/read-back → Owner review and merge.
 
 ## 1. Purpose

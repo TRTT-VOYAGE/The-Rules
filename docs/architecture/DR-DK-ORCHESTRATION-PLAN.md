@@ -1,8 +1,8 @@
 # DR-DK Orchestration — Public README Plan
 
-**Owner / Conductor / BOSS:** ABU TAHER  
-**Repository:** TRTT-VOYAGE/TheRules  
-**Branch:** `docs/dr-dk-orchestration-plan`  
+**Owner / Conductor / BOSS:** ABU TAHER
+**Repository:** TRTT-VOYAGE/TheRules
+**Branch:** `docs/dr-dk-orchestration-plan`
 **Status:** PLAN ONLY — implementation not authorized
 
 ## 1. Purpose

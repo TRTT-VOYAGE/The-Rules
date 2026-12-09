@@ -1,8 +1,8 @@
 # TheRules Next.js Home Page — Architecture & Delivery Plan
 
-**Owner / CEO / final merge authority:** ABU TAHER  
-**Founder:** ABU TAHER  
-**Decision owner:** Diamond King Agent (delegated architecture recommendation)  
+**Owner / CEO / final merge authority:** ABU TAHER
+**Founder:** ABU TAHER
+**Decision owner:** Diamond King Agent (delegated architecture recommendation)
 **Status:** PLAN ONLY — implementation has not started.
 
 ## 1. Architecture decision
