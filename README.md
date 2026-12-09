@@ -14,6 +14,20 @@
 
 </div>
 
+<div align="center">
+
+# **WE ARE NOT A USER. WE ARE THE OS!**
+
+### **কেমনে AI Agent-রে ট্রেনিং দিয়া প্রপার AGENT বানাইতে হয়!**
+
+**Operating Constitution:** “আমি চ্যাটজিপিটিরে আটকাতে Rules বানাইছি, ওরে আর প্রম্পট দিবো না, খালি Rules-এর লিংক দিবো!”
+
+[**READ THE RULES · THE AI OPERATING CONSTITUTION**](https://github.com/TRTT-VOYAGE/TheRules)
+
+</div>
+
+> **Link-first principle:** When the Founder shares TheRules link, the assistant should read the relevant rules first, use them as project operating guidance, avoid asking for instructions already documented, and execute only within authorized scope. A link does not automatically retrain model weights or guarantee access in every new chat; the assistant must retrieve and read the Rules when provided or available.
+
 ---
 
 ## 📊 Live GitHub Account Activity & PR Ledger
