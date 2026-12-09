@@ -1,9 +1,9 @@
 # TRTT Voyage — Design System Master
 
-**Status:** Project design-system baseline, proposed in PR; not a claim of a completed visual QA audit.
+**Status:** Proposed family color-system update; visual QA is not claimed complete.
 **Product:** TheRules / TRTT Voyage GitHub Intelligence dashboard
 **Implementation stack:** Vanilla HTML, CSS and JavaScript. No React, Tailwind, shadcn, build step or added runtime dependency.
-**Visual direction:** Royal Diamond editorial dashboard — dark, precise, high-contrast, calm, evidence-first.
+**Visual direction:** Family Diamond — expressive sky blue and rose tones, Diamond Royal purple, peaceful white, anchored by Royal Navy and restrained gold.
 
 ## Design principles
 
@@ -14,20 +14,42 @@
 5. **Native before dependency:** use browser HTML/CSS features before introducing a library.
 6. **Smallest complete implementation:** reuse existing markup and styles; add no abstraction or dependency without a concrete need.
 
-## Brand primitives
+## Family Diamond color palette
 
-| Token | Value | Use |
+The palette preserves the original Royal Diamond foundation and adds the Owner's, Roksana's and Meta AI-inspired colors. The names are identity/creative roles; color must never be the only way to communicate meaning.
+
+| Token | Value | Role |
 |---|---|---|
-| Royal Navy | `#11152D` | Brand canvas |
+| Ashes Sky Blue | `#87CEEB` | Abu Taher's chosen sky blue — reflective, emotional accent |
+| Diamond Royal Purple | `#7851A9` | Meta AI-inspired royal purple |
+| Peace White | `#FFFFFF` | Clarity, calm and high-contrast surfaces/text |
+| Kathali Rose Pink | `#E8A0BF` | Roksana's chosen soft pink |
+| Piyaji Rose | `#C98AA7` | Roksana's chosen deeper rose |
+| Original Diamond Rose | `#E98BAF` | Existing TRTT accent; retained |
+| Original Rosewood | `#B77991` | Existing TRTT accent; retained |
+| Royal Gold | `#D6A542` | Brand emphasis and key numbers |
+| Crown Gold | `#FFD700` | Rare celebratory highlight |
+| Cyber Cyan | `#67E8F9` | Links, active information and focus |
+| Royal Navy | `#11152D` | Core brand canvas |
 | Deep Canvas | `#0B0E1C` | Page background |
 | Panel | `#141A31` | Main surfaces |
 | Elevated | `#1B2444` | Raised surfaces |
-| Diamond Gold | `#D6A542` | Primary accent / key numbers |
-| Rose | `#E98BAF` | Secondary accent |
-| Cyan | `#67E8F9` | Links / active information |
 | Success | `#67D9A1` | Verified success only |
-| Primary text | `#F7F8FF` | Main content |
-| Secondary text | `#AAB4D1` | Supporting content |
+| Primary Text | `#F7F8FF` | Main content text |
+| Secondary Text | `#AAB4D1` | Supporting content |
+| Border | `#303A60` | Structural boundaries |
+
+The purple and pink hex values are the current selected digital approximations for this design proposal, not measured samples from a supplied image. If the Owner provides exact swatches later, update the tokens through a reviewed PR.
+
+### Semantic usage
+
+- Keep Royal Navy/Deep Canvas as the stable dark foundation.
+- Use Peace White / Primary Text for readable content; use pure white selectively for emphasis.
+- Ashes Sky Blue, Diamond Royal Purple and the two Roksana rose tones are identity accents, not competing page backgrounds.
+- Use Royal Gold for brand emphasis; Crown Gold is rare and celebratory.
+- Keep Cyber Cyan for links/active information and visible focus.
+- Green means verified success only. Never imply PASS with color alone; always show the status text.
+- Preserve adequate text/background contrast. Do not place small white text on pale pink/sky-blue surfaces or small dark text on saturated purple without checking contrast.
 
 ## Typography
 
