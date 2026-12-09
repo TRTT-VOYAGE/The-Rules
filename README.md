@@ -887,6 +887,11 @@ This directory is generated from the repository inventory snapshot dated **08 De
 
 ## 🛡️ Free Use, Mandatory Attribution & Original Project Preservation
 
+![TRTT Voyage Free Use, Attribution & Original-Materials Preservation License — visual summary](assets/legal/trtt-voyage-free-use-license.svg)
+
+> **Legal source of truth:** This SVG is a visual summary for quick reading, not a substitute for the complete [LICENSE](LICENSE). The LICENSE file controls; third-party materials remain under their respective licenses.
+
+
 **TheRules is free to use — no payment or license fee is required.**
 
 This repository is shared under the custom **TRTT Voyage Free Use, Attribution
