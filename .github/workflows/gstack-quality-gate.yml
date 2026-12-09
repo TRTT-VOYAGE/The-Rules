@@ -1,0 +1,31 @@
+name: GSTACK Quality Gate
+
+on:
+  pull_request:
+    paths:
+      - "gstack/**"
+      - ".github/workflows/gstack-quality-gate.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "gstack/**"
+      - ".github/workflows/gstack-quality-gate.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gstack-quality-gate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qa-gate-tests:
+    name: GSTACK QA Gate Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Run standard-library tests
+        run: python -m unittest discover -s gstack/tests -v
