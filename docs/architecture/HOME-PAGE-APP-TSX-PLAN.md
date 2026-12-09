@@ -1,12 +1,51 @@
-# Home Page `app/page.tsx` — Plan Only
+# TheRules Next.js Home Page — Architecture & Delivery Plan
 
-**Owner:** ABU TAHER  
+**Owner / CEO / final merge authority:** ABU TAHER  
 **Founder:** ABU TAHER  
-**Status:** PLAN ONLY — no application code or dependencies added.
+**Decision owner:** Diamond King Agent (delegated architecture recommendation)  
+**Status:** PLAN ONLY — implementation has not started.
 
-## 1. Requested outcome
+## 1. Architecture decision
 
-Prepare a Home page at `app/page.tsx` with the supplied content:
+I recommend making **Next.js + TypeScript the canonical direction for the TheRules website and future web SaaS**, rather than starting a second disconnected website.
+
+Why:
+- One TypeScript ecosystem can support website UI, server-rendered pages, API routes and SaaS dashboards.
+- Next.js provides routing, server rendering and metadata/SEO capabilities.
+- Shared TypeScript packages can later be reused by web, mobile and desktop applications.
+- This is a practical balance between development speed and maintainability.
+
+This decision supersedes the earlier Vanilla-only direction for the *future target architecture*, but does not authorize a risky one-shot deletion of the existing site.
+
+## 2. Target technology map
+
+| Area | Chosen technology | Responsibility |
+|---|---|---|
+| Website | Next.js App Router + TypeScript | TheRules public website |
+| UI styling | Tailwind CSS | Consistent responsive design |
+| Web SaaS | Next.js + TypeScript | Dashboard, CRM/ERP and web app |
+| Server runtime/API | Node.js + TypeScript | Server-side logic and APIs |
+| Database | Supabase PostgreSQL | Relational application data |
+| Authentication | Supabase Auth | User identity and sessions |
+| Mobile | React Native (Expo where useful) | Android/iOS applications |
+| Desktop | Electron | Windows/macOS/Linux desktop shell |
+| Hosting | Vercel | Website and supported web workloads |
+| DNS/security | Cloudflare | DNS and edge security |
+| GitOps | GitHub Actions | CI, checks and deployment workflows |
+
+Python or Rust may be introduced only for a proven AI/data or performance need; they are not default requirements. Firebase is not added because Supabase is already the selected backend platform.
+
+## 3. Migration strategy
+
+1. Build the new Next.js Home page in `app/page.tsx` with the supplied content.
+2. Keep the existing Vanilla site files intact during the initial implementation.
+3. Reuse the approved Royal Diamond visual language and verify the exact `hero-rules.jpg` asset before referencing it.
+4. Add only the minimum framework dependencies needed by the approved implementation; pin compatible versions rather than using unbounded `latest`.
+5. Add route, build, accessibility, responsive and asset checks.
+6. Compare the new page against the current site and document any routes/features that must be preserved.
+7. Do not remove or replace the existing Vanilla entry point until migration coverage is proven and the owner approves the cutover PR.
+
+## 4. Requested Home page content
 
 - Hero image: `/hero-rules.jpg`, alt text `THE RULES`
 - Heading: `THE RULES`
@@ -16,52 +55,37 @@ Prepare a Home page at `app/page.tsx` with the supplied content:
 - Truth & Quality Gates: `PASS = প্রমাণ আছে | FAIL = Merge নাই | NOT TESTED = Merge নাই`
 - Platform Map: `GitHub = Source of Truth | Vercel = Hosting | Cloudflare = DNS`
 
-## 2. Architecture decision required
+## 5. Test design proposal — not yet approved or executed
 
-The requested `app/page.tsx` is a Next.js App Router React/TypeScript page. The current TheRules site is Vanilla HTML + CSS + JavaScript, and the owner previously prohibited migrating it to React.
+- Dependency and lockfile reproducibility check.
+- Production build succeeds.
+- Home route responds successfully and renders all required copy.
+- Hero asset returns successfully and has correct alt text.
+- Responsive checks at mobile, tablet and desktop viewports.
+- Keyboard navigation, semantic landmarks, heading order and basic accessibility checks.
+- No fake buttons, dead links, placeholder content or unused dependencies.
+- Existing Vanilla assets/routes remain available during the migration phase.
+- Verify Vercel deployment compatibility and document free-tier limits; do not promise unlimited free hosting.
 
-This request explicitly asks for a TSX page, but it does not yet settle whether:
-- Next.js/React should replace the existing Vanilla site architecture; or
-- this page belongs to a separate Next.js application while the existing Vanilla site remains intact.
+**Test status:** NOT RUN. Test design requires owner review before execution/implementation under TheRules approval gates.
 
-**Owner decision required before implementation.** Do not add `package.json`, Next.js, React, TypeScript, Tailwind, or build tooling as part of this plan-only change.
+## 6. Approval gates
 
-## 3. Proposed implementation after approval
+- [ ] Owner reviews and approves this architecture/migration plan.
+- [ ] Owner reviews and approves the detailed test design.
+- [ ] Implement tests and run them with recorded evidence.
+- [ ] Implement the Home page and minimal project configuration on this feature branch.
+- [ ] Open/update implementation PR with diff, test evidence and migration impact.
+- [ ] Owner reviews and merges. AI does not merge or delete branches.
 
-If the owner approves a Next.js application:
-1. Add the minimum required App Router structure.
-2. Implement the supplied Home page content without adding fake controls or placeholder interactions.
-3. Confirm the exact approved `hero-rules.jpg` asset exists at the public path; do not fabricate or silently substitute it.
-4. Keep visual styling consistent with the Royal Diamond design language while keeping the page accessible and responsive.
-5. Keep existing Vanilla files untouched unless the owner explicitly approves migration/replacement.
+## 7. Truth ledger
 
-## 4. Test design — pending owner approval
+- Architecture recommendation: documented.
+- `app/page.tsx`: NOT IMPLEMENTED.
+- `package.json` / dependencies: NOT ADDED.
+- Hero asset existence: NOT VERIFIED.
+- Build/tests/browser checks: NOT RUN.
+- Vercel deployment: NOT DONE / NOT CLAIMED.
+- Existing Vanilla site: unchanged by this PR.
 
-Proposed checks:
-- Build succeeds with the approved framework/dependency manifest.
-- Home route renders all four requested sections and exact copy.
-- Hero image resolves and has the correct alt text.
-- Responsive layout and keyboard/accessibility smoke checks pass.
-- No fake buttons, placeholder links, dead code, or unrelated framework migration.
-- Existing Vanilla site remains unchanged unless migration is separately approved.
-
-No tests have been run because this is a plan-only PR.
-
-## 5. Acceptance gates
-
-- [ ] Owner approves the architecture choice (Next.js app vs separate app alongside Vanilla).
-- [ ] Owner approves the test design.
-- [ ] Tests are implemented and executed with evidence.
-- [ ] Home page code is implemented on a feature branch.
-- [ ] PR diff and checks are reviewed by the owner.
-
-## 6. Truth status
-
-- Plan document: included in this PR.
-- Home page implementation: NOT DONE.
-- Dependencies/package manifest: NOT ADDED.
-- Hero asset availability: NOT VERIFIED.
-- Build/browser tests: NOT RUN.
-- Deployment/live status: NOT CLAIMED.
-
-**Owner authority:** ABU TAHER is the CEO/BOSS and final approval/merge authority. AI agents are workers only.
+**Non-negotiable:** ABU TAHER remains CEO/BOSS and final approval/merge authority. Diamond King Agent is an execution worker and must report PASS only with evidence.
