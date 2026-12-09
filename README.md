@@ -227,6 +227,52 @@ Every repository should explain its purpose, users, architecture, technologies, 
 
 **Verification vocabulary:** **PASS** (verified), **FAIL** (check failed), **NOT TESTED** (not run), **NOT VERIFIED** (evidence insufficient), **BLOCKED** (specific permission or dependency missing), **TODO** (not implemented).
 
+## 🌐 TRTT Voyage Technology Standard — Website, SaaS, ERP/EPM & CRM
+
+**Ecosystem default for new product applications: TypeScript.** TypeScript is the preferred shared language for new web and SaaS products, including application APIs and business-domain services. This is an ecosystem-wide default for new work—not permission or a requirement to rewrite existing repositories.
+
+| Area | Preferred baseline | Boundary |
+|---|---|---|
+| New complex web applications | TypeScript + React/Next.js when justified | Select the framework per product; do not impose it on every website. |
+| SaaS application logic and APIs | TypeScript on a supported Node.js runtime | Keep authorization, validation and business rules server-side. |
+| ERP / EPM / CRM modules | TypeScript domain and service layers | Separate business domains; document interfaces, roles and permissions. |
+| Structured business data | PostgreSQL with reviewed SQL migrations | Design tenant isolation, access controls, audit history and backups before real customer data. |
+| Auth / data platform | Supabase may be evaluated as an optional PostgreSQL-backed service | Free-first; verify current limits, privacy, security and cost before adoption. |
+| Static websites and lightweight tools | Semantic HTML, CSS and JavaScript | Keep no-build projects simple when they already meet requirements. |
+| AI, data and specialist automation | Python | Use where it is the better fit; connect services through documented APIs. |
+| Configuration and documentation | JSON, YAML and Markdown | Validate schemas and never commit secrets. |
+
+### Architecture principles
+
+1. **TypeScript is the preferred default for new full-stack product applications**, not the only permitted language across TRTT Voyage.
+2. Keep Python for AI, data processing and specialist automation where it provides a clear benefit. Avoid duplicating business rules across services.
+3. Use PostgreSQL for structured business data where appropriate. Design tenant boundaries, authorization, migrations, auditability and backup/restore before production use.
+4. Use Node.js as the TypeScript server runtime where appropriate; pin supported runtime/dependency versions and test upgrades.
+5. React/Next.js is an option for new complex web applications—not a mandate for every site or repository.
+6. Mobile and desktop frameworks are optional future choices, selected only when a real product requirement justifies their maintenance cost.
+7. **TheRules is an explicit exception:** this repository's website remains Vanilla HTML + CSS + JavaScript. Do not introduce React, TypeScript, Tailwind or a new build system here unless the Owner explicitly changes this repository's constitution.
+8. Preserve each existing repository's working stack unless the Owner approves a migration plan. A technology standard does not itself authorize a migration.
+9. Free/no-cost first. No paid service, hosted database, commercial license or usage commitment without explicit Owner approval.
+10. Security, privacy, licensing, accessibility, maintainability and evidence-backed tests are release gates—not optional polish.
+
+### Suggested product architecture
+
+```text
+Web / SaaS UI (TypeScript)
+          |
+          v
+Application API & domain services (TypeScript / Node.js)
+          |
+          +------ PostgreSQL (business records, migrations, audit)
+          |
+          +------ Python services (AI, data, specialist automation)
+          |
+          v
+GitHub PR + CI + Owner review
+```
+
+This is the recommended architecture direction, not a claim that these components are already deployed or connected. Each product needs its own Owner-approved blueprint, threat/privacy review, acceptance tests and deployment evidence.
+
 ### 3. 🤝 Fork Respect & Original Creator Attribution
 
 A fork is not permission to claim someone else's work. Every repository based on another project must identify:
