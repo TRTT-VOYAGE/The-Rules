@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
 <title id="title">TRTT-VOYAGE live GitHub account dashboard</title>
-<desc id="desc">Live public repository metrics retrieved from GitHub REST API for TRTT-VOYAGE. Private repository data is intentionally excluded. Captured 2026-12-09T07:01:22.066Z.</desc>
+<desc id="desc">Live public repository metrics retrieved from GitHub REST API for TRTT-VOYAGE. Private repository data is intentionally excluded. Captured 2026-12-09T22:22:47.329Z.</desc>
 <rect width="1100" height="430" rx="20" fill="#11152d"/>
 <text x="32" y="38" font-size="22" font-weight="700" fill="#ffffff">TRTT VOYAGE · GITHUB ACCOUNT DASHBOARD</text>
 <text x="32" y="60" font-size="11" fill="#b9c3e6">LIVE PUBLIC DATA · SOURCE: GITHUB REST API · REFRESH TARGET: 15 MINUTES</text>
@@ -13,7 +13,7 @@
 
   <rect x="286" y="82" width="238" height="90" rx="14" fill="#1b2140" stroke="#424b72"/>
   <text x="304" y="109" font-size="12" fill="#c6cbe0">PUBLIC STARS</text>
-  <text x="304" y="141" font-size="27" font-weight="700" fill="#ffffff">1</text>
+  <text x="304" y="141" font-size="27" font-weight="700" fill="#ffffff">2</text>
   <text x="304" y="160" font-size="10" fill="#aeb7d8">Across listed public repositories</text>
 
   <rect x="540" y="82" width="238" height="90" rx="14" fill="#1b2140" stroke="#424b72"/>
@@ -23,7 +23,7 @@
 
   <rect x="794" y="82" width="238" height="90" rx="14" fill="#1b2140" stroke="#424b72"/>
   <text x="812" y="109" font-size="12" fill="#c6cbe0">FOLLOWERS</text>
-  <text x="812" y="141" font-size="27" font-weight="700" fill="#ffffff">6</text>
+  <text x="812" y="141" font-size="27" font-weight="700" fill="#ffffff">7</text>
   <text x="812" y="160" font-size="10" fill="#aeb7d8">GitHub public profile</text>
 <text x="32" y="218" font-size="14" font-weight="700" fill="#ffffff">LANGUAGE MIX</text>
 <text x="42" y="247" font-size="11" fill="#e8eaf5">HTML</text>
@@ -47,28 +47,28 @@
     <rect x="142" y="325" width="25" height="8" rx="4" fill="#67e8f9"/>
     <text x="302" y="335" font-size="10" fill="#b9c3e6">1</text>
 <text x="390" y="218" font-size="14" font-weight="700" fill="#ffffff">TOP PUBLIC REPOSITORIES · BY STARS</text>
-<a href="https://github.com/TRTT-VOYAGE/TheRules"><text x="390" y="244" font-size="11" fill="#67e8f9">TheRules</text></a>
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS"><text x="390" y="244" font-size="11" fill="#67e8f9">DR-DK-SOVEREIGN-AI-OS</text></a>
     <text x="390" y="257" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-09</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="390" y="268" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
-    <text x="390" y="281" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
-<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER"><text x="390" y="292" font-size="11" fill="#67e8f9">ABU-TAHER</text></a>
+<a href="https://github.com/TRTT-VOYAGE/TheRules"><text x="390" y="268" font-size="11" fill="#67e8f9">TheRules</text></a>
+    <text x="390" y="281" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-09</text>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="390" y="292" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
     <text x="390" y="305" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
-<a href="https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub"><text x="390" y="316" font-size="11" fill="#67e8f9">Private-Algorithm-Free-Utility-Hub</text></a>
+<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER"><text x="390" y="316" font-size="11" fill="#67e8f9">ABU-TAHER</text></a>
     <text x="390" y="329" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
-<a href="https://github.com/TRTT-VOYAGE/prompt-eng-interactive-tutorial"><text x="390" y="340" font-size="11" fill="#67e8f9">prompt-eng-interactive-tutorial</text></a>
-    <text x="390" y="353" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-07</text>
+<a href="https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub"><text x="390" y="340" font-size="11" fill="#67e8f9">Private-Algorithm-Free-Utility-Hub</text></a>
+    <text x="390" y="353" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
 <text x="760" y="218" font-size="14" font-weight="700" fill="#ffffff">RECENTLY UPDATED</text>
-<a href="https://github.com/TRTT-VOYAGE/TheRules"><text x="760" y="244" font-size="11" fill="#67e8f9">TheRules</text></a>
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS"><text x="760" y="244" font-size="11" fill="#67e8f9">DR-DK-SOVEREIGN-AI-OS</text></a>
     <text x="760" y="257" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-09</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="760" y="268" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
-    <text x="760" y="281" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
-<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER"><text x="760" y="292" font-size="11" fill="#67e8f9">ABU-TAHER</text></a>
+<a href="https://github.com/TRTT-VOYAGE/TheRules"><text x="760" y="268" font-size="11" fill="#67e8f9">TheRules</text></a>
+    <text x="760" y="281" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-09</text>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="760" y="292" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
     <text x="760" y="305" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
-<a href="https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub"><text x="760" y="316" font-size="11" fill="#67e8f9">Private-Algorithm-Free-Utility-Hub</text></a>
+<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER"><text x="760" y="316" font-size="11" fill="#67e8f9">ABU-TAHER</text></a>
     <text x="760" y="329" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
-<a href="https://github.com/TRTT-VOYAGE/prompt-eng-interactive-tutorial"><text x="760" y="340" font-size="11" fill="#67e8f9">prompt-eng-interactive-tutorial</text></a>
-    <text x="760" y="353" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-07</text>
+<a href="https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub"><text x="760" y="340" font-size="11" fill="#67e8f9">Private-Algorithm-Free-Utility-Hub</text></a>
+    <text x="760" y="353" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-08</text>
 <line x1="32" y1="390" x2="1068" y2="390" stroke="#424b72"/>
-<text x="32" y="410" font-size="10" fill="#b9c3e6">Captured: 2026-12-09T07:01:22.066Z · Public repositories only; private repos and private activity are not included.</text>
+<text x="32" y="410" font-size="10" fill="#b9c3e6">Captured: 2026-12-09T22:22:47.329Z · Public repositories only; private repos and private activity are not included.</text>
 <text x="1068" y="410" text-anchor="end" font-size="10" fill="#b9c3e6">TRTT VOYAGE · THE RULES</text>
 </svg>
