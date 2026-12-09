@@ -6,14 +6,15 @@ export default function HomePage() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="eyebrow">DR-DK SOVEREIGN AI OS | RISE FROM ASHES</p>
-          <h1 id="hero-title">THE RULES</h1>
-          <p className="motto">WE ARE NOT A USER. WE ARE THE OS!</p>
+          <h1 id="hero-title">✨ THE RULES ✨</h1>
+          <p className="motto">✨ WE ARE NOT A USER. WE ARE THE OS! ✨</p>
           <div className="rule-mark" aria-hidden="true">
             <span />
             <span />
             <span />
           </div>
-          <p className="founder">FOUNDER: ABU TAHER</p>
+          <p className="founder">FOUNDER: ABU TAHER | DIAMOND KING</p>
+          <p className="conductor-line">ABU TAHER — THE CONDUCTOR</p>
         </div>
 
         <div className="hero-art">
