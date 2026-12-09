@@ -8,7 +8,7 @@
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
-[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
+[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 
 </div>
 
@@ -209,6 +209,34 @@ Each Skill should be independently documented, versioned and tested. A Skill is 
 
 **Current status:** Architecture documented; reusable Skills and end-to-end orchestration are **NOT IMPLEMENTED / NOT VERIFIED** until separately built and tested in the chosen execution environment.
 
+
+
+## 👑 TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel
+
+**CEO: ABU TAHER · CONSTITUTION: THE RULES · QA: PASS / FAIL GATE**
+
+GSTACK is TRTT Voyage's original owner-governed AI execution framework. It is inspired only by the broad concept of structured AI roles and repeatable engineering workflows; it does not copy another project's source, prompts, command names or internal design.
+
+- **CEO — ABU TAHER:** final project authority, scope decisions and merge/release approval.
+- **THE RULES:** mandatory constitution for truth, evidence, respect, licensing, privacy, free-first and least privilege.
+- **QA — PASS / FAIL Gate:** checks actual test evidence and blocks unsupported PASS claims. QA cannot merge or deploy.
+
+**Execution:** Intake → CEO Brief → Rules Check → Build → QA Gate → Owner Review → Release Verify.
+
+[**Open the GSTACK implementation and usage guide →**](gstack/README.md)
+
+### Current implementation status
+
+| Component | Status |
+|---|---|
+| CEO / THE RULES / QA role charters | **IMPLEMENTED IN FEATURE BRANCH** |
+| Evidence-based QA validator | **IMPLEMENTED IN FEATURE BRANCH** |
+| Standard-library unit tests | **IMPLEMENTED IN FEATURE BRANCH** |
+| Focused GitHub Actions workflow | **IMPLEMENTED IN FEATURE BRANCH · CI NOT YET VERIFIED** |
+| Autonomous agent runtime / external integrations | **NOT IMPLEMENTED** |
+| Default-branch activation | **WAITING FOR OWNER MERGE** |
+
+GSTACK does not override TheRules, grant permissions, authorize paid services, merge PRs or deploy production. A documentation file or green unit test alone is not proof of end-to-end operation.
 
 ### Supabase Cloud Memory — Operational Reference
 
