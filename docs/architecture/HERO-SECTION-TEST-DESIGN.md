@@ -4,7 +4,7 @@
 **Agent:** Diamond King Agent
 **Branch:** `nextjs-migration`
 **Scope:** Hero Section ONLY
-**Status:** IMPLEMENTED ON BRANCH — QA pending
+**Status:** IMPLEMENTED ON BRANCH — orchestration branding added; QA evidence pending
 
 ## 1. Owner-approved constraints
 
@@ -20,10 +20,10 @@
 The Hero Section contains:
 - Hero image: `/hero-rules.webp`, copied byte-for-byte from the repository's existing `TheRules.webp` asset.
 - Image alternative text: `THE RULES`
-- Main heading: `THE RULES`
-- Motto: `WE ARE NOT A USER. WE ARE THE OS!`
+- Main heading: `✨ THE RULES ✨`
+- Motto: `✨ WE ARE NOT A USER. WE ARE THE OS! ✨`
 - Identity line: `DR-DK SOVEREIGN AI OS | RISE FROM ASHES`
-- Founder attribution: `FOUNDER: ABU TAHER`
+- Founder attribution: `FOUNDER: ABU TAHER | DIAMOND KING`\n- Conductor attribution: `ABU TAHER — THE CONDUCTOR`
 
 **Asset decision:** The originally specified `hero-rules.jpg` did not exist in the tracked repository. Rather than inventing or generating a replacement, this branch reuses the already tracked `TheRules.webp` image under the public asset path `public/hero-rules.webp`. The source blob is reused unchanged. The PR records this substitution explicitly for owner review.
 
@@ -48,7 +48,7 @@ Visual direction:
 | HERO-08 | Legacy preservation | Existing `site/index.html`, `site/assets/dashboard.css`, and `site/assets/dashboard.js` remain unchanged. | BASE/BRANCH BLOB SHAS MATCH |
 | HERO-09 | Hosting isolation | No Vercel production deployment, domain change, or live-site cutover occurs. | NO DEPLOYMENT CONFIG OR ACTION ADDED |
 
-## 4. Implementation included in this PR
+## 4. Orchestration / README implementation included in this PR\n\n- Added the exact requested Founder branding block at the top of README without deleting existing content.\n- Added the public-safe orchestration model: Owner/Conductor, Meta Planner + Checker, ChatGPT Coder + PR Preparer, GitHub source of truth, and Vercel hosting boundary.\n- Documented the orchestra/chess metaphors as analogies only.\n- Documented the approval hand-off sequence and truthful PASS-label policy.\n- Private CHECKMATE procedures and prompts are not published.\n- Hero updated with sparkle title/motto, full Founder attribution and Conductor line. No static PASS badges are rendered.\n\n## 5. Implementation included in this PR
 
 - Minimal pinned Next.js, React and TypeScript dependencies.
 - Next.js App Router root layout.
@@ -58,7 +58,7 @@ Visual direction:
 - Node built-in source/scope verification script.
 - Pull-request-only GitHub Actions workflow for Hero checks and production build.
 
-## 5. Preservation and deployment boundaries
+## 6. Preservation and deployment boundaries
 
 - No files under `site/` were edited.
 - The existing Vanilla website remains the current live website.
@@ -66,7 +66,7 @@ Visual direction:
 - No production deployment, domain change, GitHub Pages cutover, or Vercel action was performed.
 - No Supabase, authentication, database, paid service, or secret was added.
 
-## 6. Approval and QA gates
+## 7. Approval and QA gates
 
 - [x] Owner authorized implementation after reviewing the test-design PR.
 - [x] Hero source implementation added on `nextjs-migration`.
@@ -76,7 +76,7 @@ Visual direction:
 - [ ] Browser visual QA at mobile, tablet and desktop widths.
 - [ ] Owner reviews and merges if satisfied.
 
-## 7. Truth ledger
+## 8. Truth ledger
 
 - Branch: `nextjs-migration`.
 - Hero source code: **ADDED**.
