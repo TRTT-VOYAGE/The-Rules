@@ -1,15 +1,89 @@
 <div align="center">
 
-# ✨ THE RULES ✨
+# THE RULES · TRTT VOYAGE
 
 ### WE ARE NOT A USER. WE ARE THE OS! 👑
 
-**FOUNDER: ABU TAHER | DIAMOND KING**
+**THE CONSTITUTION · MASTER PORTAL · ENGINEERING STANDARD**
 
-**✨ RISE FROM ASHES ✨**
+**FOUNDER / HUMAN OWNER: ABU TAHER · DIAMOND KING**
+
+*RISE FROM ASHES*
+
+[Open the Portal](https://trtt-voyage.github.io/TheRules/) · [GitHub Source](https://github.com/TRTT-VOYAGE/TheRules) · [Owner Rules](docs/OWNER-MEMORY-AND-GITHUB-RULES.md)
 
 </div>
 
+> **Truth before hype. Human leads. AI assists. GitHub proves.**
+>
+> TheRules is the governing standard and public knowledge portal for the TRTT Voyage ecosystem. It defines how projects are designed, built, reviewed, secured and released. It is not a claim that every linked product or integration is already live.
+
+## Explore TheRules
+
+| Portal area | Purpose | Open |
+|---|---|---|
+| **Constitution & Owner Governance** | Human authority, AI worker boundaries, approvals and evidence rules | [Read the rules](docs/OWNER-MEMORY-AND-GITHUB-RULES.md) |
+| **Sovereign AI & GitOps** | Orchestration principles, feature branches, PRs and owner-controlled merges | [OS-AI](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) |
+| **Security Center** | Privacy, secrets, safe automation and responsible disclosure | [Security policy](SECURITY.md) |
+| **Engineering Standard** | Vanilla site rules, design tokens, accessibility and quality gates | [Design system](docs/design-system/MASTER.md) |
+| **Project Network** | Official TRTT Voyage repositories and product boundaries | [Project directory](#official-project-network) |
+| **Knowledge Center** | Master blueprint, human-first principles and reusable knowledge | [Master Blueprint](docs/MASTER-BLUEPRINT.md) |
+
+## Master Portal
+
+The public GitHub Pages experience brings the constitution, project directory, standards and a GitHub-sourced account dashboard into one responsive interface.
+
+- **Discover:** browse the six core portal areas and search the visible portal cards.
+- **Understand:** read the operating model, product boundaries and engineering standards.
+- **Verify:** inspect the contribution calendar, repository footprint and PR ledger with source-linked data.
+- **Navigate:** move to the official repositories and documentation without treating a link as proof of deployment or product readiness.
+
+## Product & Platform Map
+
+| Layer | Canonical role |
+|---|---|
+| TheRules | Constitution, governance, design and engineering standards |
+| DR-DK SOVEREIGN AI OS | Master orchestration and GitOps execution |
+| TRTTVOYAGE | Main website and ecosystem entry point |
+| DR-DK-SAAS-NEW | SaaS product portfolio |
+| TRTT Voyage Publishing Website | Publishing and editorial platform |
+| DK-IDEAS-GODOWN | Owner-controlled ideas and research warehouse |
+
+## Technology & Experience Standards
+
+- TheRules Pages site stays **Vanilla HTML, CSS and JavaScript**. No React migration, Tailwind, shadcn, framework or build-system addition is authorized here.
+- New SaaS products may use the ecosystem's approved TypeScript + Node.js + PostgreSQL direction, while existing repositories retain their current stack unless the Owner approves a change.
+- The shared visual language uses the Royal Diamond / Family Diamond tokens, Space Grotesk display typography and DM Sans body typography.
+- Interfaces are mobile-first, keyboard-accessible, responsive, reduced-motion aware and explicit about loading, stale data and errors.
+- Free/no-cost first. No new paid service, dependency or external data processor without separate Owner approval.
+
+## Ten-Language Standard
+
+English (en) is the canonical source language. The planned launch set is English, Bengali (bn), Italian (it), Arabic (ar, RTL), Hindi (hi), Spanish (es), French (fr), German (de), Simplified Chinese (zh-CN) and Japanese (ja). Language readiness is a standard—not proof that every page has been translated or published. Never show an unavailable translation as complete.
+
+## Delivery & Truth Gates
+
+1. INTAKE → BLUEPRINT → INSPECT → PLAN.
+2. Owner authorizes scoped implementation.
+3. AI works on a feature branch, tests and prepares one focused PR.
+4. Read back the changed files and inspect the complete diff.
+5. Abu Taher reviews and merges. AI does not self-approve or merge.
+6. Verify post-merge behavior before claiming deployment or live status.
+
+Use only evidence-backed labels: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER**. The trigger freeze remains **T-0 through T-99**.
+
+## Current Product Boundary
+
+The portal is a static GitHub Pages experience with a GitHub account intelligence dashboard. It is **not** a multi-tenant SaaS product: customer OAuth onboarding, tenant isolation, billing, subscriptions and private customer workspaces are not implemented by this change.
+
+---
+
+## Full Constitution, Founder Directory & Knowledge Archive
+
+The sections below preserve the existing README material and links. The portal introduction above improves discovery; it does not replace the detailed standards, policies, project references or owner-published information below.
+
+<details>
+<summary><strong>Open the complete existing TRTT Voyage documentation and archive</strong></summary>
 
 ## 🌍 TRTT VOYAGE — Official Founder & Launch Hub
 
@@ -1333,3 +1407,6 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 - **Claude Code setup entry point:** [`.claude/README.md`](.claude/README.md)
 
 **Important:** this repository documents and routes the official Skills; it does not install plugins into the Owner's Claude Code or activate Anthropic Skills inside ChatGPT. CEO remains ABU TAHER; GSTACK remains a Worker. Plugin runtime activation is **OWNER ACTION REQUIRED / NOT PERFORMED**.
+
+
+</details>
