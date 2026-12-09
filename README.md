@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="TheRules.webp" alt="The Rules — TRTT Voyage" width="100%">
+
 <img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — The Rules: DR-DK Sovereign AI OS governance and execution blueprint" width="100%">
 
 <img src="Ashes%20king%202027%20github%20target.jpg" alt="Ashes King 2027 — TRTT Voyage GitHub vision and target" width="100%">
