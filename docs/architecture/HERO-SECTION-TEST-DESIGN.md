@@ -4,7 +4,7 @@
 **Agent:** Diamond King Agent
 **Branch:** `nextjs-migration`
 **Scope:** Hero Section ONLY
-**Status:** IMPLEMENTED ON BRANCH — orchestration branding added; QA evidence pending
+**Status:** IMPLEMENTED ON BRANCH — automated CI PASS; browser visual QA not tested
 
 ## 1. Owner-approved constraints
 
@@ -39,15 +39,15 @@ Visual direction:
 
 | ID | Test | Expected result | Status |
 |---|---|---|---|
-| HERO-01 | Production build | Next.js production build completes successfully. | NOT RUN — awaiting GitHub Actions |
+| HERO-01 | Production build | Next.js production build completes successfully. | PASS — Next.js Hero QA run #13 |
 | HERO-02 | Route render | Home route returns successfully and renders the Hero section. | NOT RUN — build/preview evidence pending |
-| HERO-03 | Copy integrity | All required text strings match exactly. | AUTOMATED CHECK ADDED |
-| HERO-04 | Image asset | `/hero-rules.webp` exists and has alt text `THE RULES`. | SOURCE CHECK ADDED; browser load NOT TESTED |
+| HERO-03 | Copy integrity | All required text strings match exactly. | PASS — Next.js Hero QA run #13 |
+| HERO-04 | Image asset | `/hero-rules.webp` exists and has alt text `THE RULES`. | PASS — source/asset check; browser visual load NOT TESTED |
 | HERO-05 | Responsive layout | No horizontal overflow or clipped essential text at mobile, tablet and desktop widths. | NOT TESTED — visual browser QA pending |
-| HERO-06 | Accessibility | One clear H1, semantic main/section structure, meaningful image alt and readable contrast. | SOURCE CHECK ADDED; automated accessibility audit NOT RUN |
-| HERO-07 | Scope guard | No Code Standard, Truth Gates, Platform Map, unrelated pages, or fake controls are added. | AUTOMATED CHECK ADDED |
-| HERO-08 | Legacy preservation | Existing `site/index.html`, `site/assets/dashboard.css`, and `site/assets/dashboard.js` remain unchanged. | BASE/BRANCH BLOB SHAS MATCH |
-| HERO-09 | Hosting isolation | No Vercel production deployment, domain change, or live-site cutover occurs. | NO DEPLOYMENT CONFIG OR ACTION ADDED |
+| HERO-06 | Accessibility | One clear H1, semantic main/section structure, meaningful image alt and readable contrast. | SOURCE STRUCTURE PASS; automated accessibility audit and browser contrast review NOT TESTED |
+| HERO-07 | Scope guard | No Code Standard, Truth Gates, Platform Map, unrelated pages, or fake controls are added. | PASS — Next.js Hero QA run #13 |
+| HERO-08 | Legacy preservation | Existing `site/index.html`, `site/assets/dashboard.css`, and `site/assets/dashboard.js` remain unchanged. | PASS — all three branch blob SHAs match `main` |
+| HERO-09 | Hosting isolation | No Vercel production deployment, domain change, or live-site cutover occurs. | PASS — no deployment/cutover action taken |
 
 ## 4. Orchestration / README implementation included in this PR\n\n- Added the exact requested Founder branding block at the top of README without deleting existing content.\n- Added the public-safe orchestration model: Owner/Conductor, Meta Planner + Checker, ChatGPT Coder + PR Preparer, GitHub source of truth, and Vercel hosting boundary.\n- Documented the orchestra/chess metaphors as analogies only.\n- Documented the approval hand-off sequence and truthful PASS-label policy.\n- Private CHECKMATE procedures and prompts are not published.\n- Hero updated with sparkle title/motto, full Founder attribution and Conductor line. No static PASS badges are rendered.\n\n## 5. Implementation included in this PR
 
@@ -87,4 +87,24 @@ Visual direction:
 - GitHub Actions: **PENDING RUN RESULT**.
 - Browser responsive/accessibility QA: **NOT TESTED**.
 - Existing Vanilla site: **NOT MODIFIED**.
+- Production deployment/cutover: **NOT DONE**.
+
+
+## 9. Orchestration and README acceptance evidence
+
+| ID | Check | Result |
+|---|---|---|
+| ORCH-01 | Exact Founder branding block at README top | PASS — source assertions in Next.js Hero QA run #13 |
+| ORCH-02 | Owner / Meta / ChatGPT / GitHub / Vercel role boundaries | PASS — required README copy assertions in run #13 |
+| ORCH-03 | Private CHECKMATE procedures and prompts excluded | PASS — manual public-content review; only high-level roles and metaphors are published |
+| ORCH-04 | README states Owner approval and merge authority | PASS — source assertion and content review |
+| ORCH-05 | Hero has exact sparkle heading/motto, Founder and Conductor attribution | PASS — source assertions in run #13 |
+| ORCH-06 | Hero contains no static PASS labels | PASS — explicit negative assertion in run #13 |
+| ORCH-07 | Existing README content preserved additively | PASS — only additive README insertion/navigation update |
+
+## 10. Latest CI evidence
+
+- Repository Quality run #163: **SUCCESS** — https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48360205085
+- Next.js Hero QA run #13: **SUCCESS** — https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48360204999
+- Browser visual responsive QA: **NOT TESTED**.
 - Production deployment/cutover: **NOT DONE**.
