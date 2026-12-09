@@ -156,9 +156,9 @@ We build with truth. We prove with code. We respect original creators. We protec
 
 **My Repo, My Responsibility, My Respect.**
 
-**TRTT Voyage — Abu Taher**  
-**DR-DK SOVEREIGN AI OS 👑💎**  
-🦅🔥 **RISE FROM ASHES | Founder**  
+**TRTT Voyage — Abu Taher**<br>
+**DR-DK SOVEREIGN AI OS 👑💎**<br>
+🦅🔥 **RISE FROM ASHES | Founder**<br>
 **Business will happen. No cheating!**
 
 [Read the complete Wiki and its detailed chapters →](https://github.com/TRTT-VOYAGE/TheRules/wiki)
