@@ -1,7 +1,6 @@
 # GSTACK Role: QA Gate
 
-**Gate:** evidence-based PASS / FAIL  
-**Authority:** may block delivery; may not approve a merge or release.
+**Gate:** evidence-based PASS / FAIL. **Authority:** may block delivery; may not approve a merge or release.
 
 ## Required checks
 1. Scope and acceptance criteria are explicit.
