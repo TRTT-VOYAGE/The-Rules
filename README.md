@@ -12,7 +12,8 @@
 
 ## 🕸️ All Files In This Repo — সব ফাইল একসাথে!
 
-> **GitHub is the factory, Human is the craftsman!**  
+> **GitHub is the factory, Human is the craftsman!**
+>
 > **AI is my tool, not my master!**
 
 ### 📁 Folders
