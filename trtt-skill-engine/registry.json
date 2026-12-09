@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "fallback": [
+    "technical-architect",
+    "the-rules-guardian"
+  ],
+  "roles": [
+    {
+      "id": "technical-architect",
+      "label": "Technical Architect",
+      "skill": "skills/technical-architect/SKILL.md",
+      "keywords": [
+        "architecture",
+        "design",
+        "system",
+        "schema",
+        "api",
+        "database",
+        "structure",
+        "blueprint",
+        "integration"
+      ]
+    },
+    {
+      "id": "engineering-lead",
+      "label": "Engineering Lead",
+      "skill": "skills/engineering-lead/SKILL.md",
+      "keywords": [
+        "implement",
+        "build",
+        "code",
+        "feature",
+        "refactor",
+        "bug",
+        "fix",
+        "develop",
+        "function"
+      ]
+    },
+    {
+      "id": "qa-engineer",
+      "label": "QA Engineer",
+      "skill": "skills/qa-engineer/SKILL.md",
+      "keywords": [
+        "test",
+        "testing",
+        "qa",
+        "verify",
+        "validation",
+        "regression",
+        "pass",
+        "fail",
+        "evidence"
+      ]
+    },
+    {
+      "id": "security-reviewer",
+      "label": "Security Reviewer",
+      "skill": "skills/security-reviewer/SKILL.md",
+      "keywords": [
+        "security",
+        "privacy",
+        "secret",
+        "password",
+        "auth",
+        "permission",
+        "rls",
+        "vulnerability",
+        "threat"
+      ]
+    },
+    {
+      "id": "gitops-engineer",
+      "label": "GitOps Engineer",
+      "skill": "skills/gitops-engineer/SKILL.md",
+      "keywords": [
+        "github",
+        "git",
+        "branch",
+        "commit",
+        "pull request",
+        "pr",
+        "workflow",
+        "ci",
+        "deploy",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "product-strategist",
+      "label": "Product Strategist",
+      "skill": "skills/product-strategist/SKILL.md",
+      "keywords": [
+        "product",
+        "roadmap",
+        "priority",
+        "user",
+        "revenue",
+        "market",
+        "mvp",
+        "strategy",
+        "requirement"
+      ]
+    },
+    {
+      "id": "the-rules-guardian",
+      "label": "TheRules Guardian",
+      "skill": "skills/the-rules-guardian/SKILL.md",
+      "keywords": [
+        "rules",
+        "truth",
+        "license",
+        "attribution",
+        "owner",
+        "approval",
+        "policy",
+        "free",
+        "ethics",
+        "governance"
+      ]
+    }
+  ]
+}
