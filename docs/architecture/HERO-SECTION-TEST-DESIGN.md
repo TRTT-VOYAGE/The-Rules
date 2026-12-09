@@ -23,7 +23,8 @@ The Hero Section contains:
 - Main heading: `✨ THE RULES ✨`
 - Motto: `✨ WE ARE NOT A USER. WE ARE THE OS! ✨`
 - Identity line: `DR-DK SOVEREIGN AI OS | RISE FROM ASHES`
-- Founder attribution: `FOUNDER: ABU TAHER | DIAMOND KING`\n- Conductor attribution: `ABU TAHER — THE CONDUCTOR`
+- Founder attribution: `FOUNDER: ABU TAHER | DIAMOND KING`
+- Conductor attribution: `ABU TAHER — THE CONDUCTOR`
 
 **Asset decision:** The originally specified `hero-rules.jpg` did not exist in the tracked repository. Rather than inventing or generating a replacement, this branch reuses the already tracked `TheRules.webp` image under the public asset path `public/hero-rules.webp`. The source blob is reused unchanged. The PR records this substitution explicitly for owner review.
 
