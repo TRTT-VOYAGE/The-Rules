@@ -1,37 +1,81 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#11152d">
-<meta name="description" content="TRTT Voyage live GitHub account intelligence dashboard: contributions, public repositories and pull request ledger.">
-<title>TRTT VOYAGE · GitHub Intelligence</title>
+<meta name="description" content="TheRules is the TRTT Voyage constitution and master portal for governance, engineering standards, security, projects and GitHub-sourced activity.">
+<meta property="og:title" content="TheRules · TRTT Voyage Master Portal"><meta property="og:description" content="Truth before hype. Human leads. AI assists. GitHub proves."><meta property="og:type" content="website">
+<title>TheRules · TRTT Voyage Master Portal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./assets/dashboard.css"><link rel="stylesheet" href="./assets/design-tokens.css"><script src="./assets/dashboard.js" defer></script>
-</head><body><div class="shell">
-<header class="topbar"><a class="brand" href="https://github.com/TRTT-VOYAGE"><span class="brand-mark">T</span><span><strong>TRTT VOYAGE</strong><small>THE RULES · TENANT 001</small></span></a>
-<nav aria-label="Main navigation"><a href="#activity">Activity</a><a href="#repositories">Repositories</a><a href="#pull-requests">PR Ledger</a><a href="https://github.com/TRTT-VOYAGE/TheRules">Source</a></nav>
-<button id="refresh" class="refresh-button" type="button"><span aria-hidden="true">↻</span> Refresh</button></header>
-<main>
-<section class="hero hero-rules" aria-labelledby="rules-hero-title">
-<div class="hero-rules-image"><img src="./assets/hero-rules.jpg" alt="TRTT Voyage — The Rules" loading="eager" fetchpriority="high"></div>
-<div class="hero-rules-copy"><p class="hero-rules-kicker">THE RULES</p><h1 id="rules-hero-title">WE ARE NOT A USER.<br><span>WE ARE THE OS!</span></h1></div>
-</section>
+<link rel="stylesheet" href="./assets/dashboard.css"><link rel="stylesheet" href="./assets/design-tokens.css"><link rel="stylesheet" href="./assets/portal.css">
+<script src="./assets/dashboard.js" defer></script><script src="./assets/portal.js" defer></script>
+</head>
+<body><div class="shell portal-shell">
+<header class="topbar portal-topbar">
+<a class="brand" href="#home" aria-label="TheRules home"><span class="brand-mark">T</span><span><strong>TRTT VOYAGE</strong><small>THE RULES · MASTER PORTAL</small></span></a>
+<nav aria-label="Main navigation"><a href="#portal">Explore</a><a href="#standards">Standards</a><a href="#projects">Projects</a><a href="#activity">Activity</a><a href="#pull-requests">PR Ledger</a></nav>
+<a class="portal-source-link" href="https://github.com/TRTT-VOYAGE/TheRules">GitHub Source ↗</a></header>
+<main id="home">
+<section class="portal-hero" aria-labelledby="portal-title"><div class="portal-hero-copy">
+<p class="portal-eyebrow">TRTT VOYAGE · THE CONSTITUTION</p><h1 id="portal-title">WE ARE NOT A USER.<br><span>WE ARE THE OS!</span></h1>
+<p class="portal-lede">One constitution. One engineering standard. One owner-led ecosystem.</p>
+<p class="portal-motto">TRUTH BEFORE HYPE · HUMAN LEADS · AI ASSISTS · GITHUB PROVES</p>
+<div class="portal-actions"><a class="portal-button primary" href="#portal">Explore the platform</a><a class="portal-button secondary" href="https://github.com/TRTT-VOYAGE/TheRules">Inspect the source</a></div>
+<div class="portal-owner-line"><span>FOUNDER / HUMAN OWNER</span><strong>ABU TAHER · DIAMOND KING</strong><span>RISE FROM ASHES</span></div>
+</div><div class="portal-hero-art" aria-hidden="true"><div class="portal-orbit orbit-a"></div><div class="portal-orbit orbit-b"></div><div class="portal-diamond">T</div><div class="portal-art-caption">BROTHERHOOD<br>VISION<br>INNOVATION<br>TRUTH</div></div></section>
+<section class="portal-truth-row" aria-label="Platform status"><div><span class="portal-status-mark"></span><strong>OWNER-GOVERNED STANDARD</strong></div><p>Documentation portal + static GitHub intelligence dashboard</p><span class="portal-status-note">NOT A MULTI-TENANT SAAS</span></section>
+<section id="portal" class="portal-section" aria-labelledby="portal-heading">
+<div class="portal-section-heading"><div><p class="portal-eyebrow">THE KNOWLEDGE SYSTEM</p><h2 id="portal-heading">Explore TheRules</h2><p>Six connected areas. One source of operating truth.</p></div>
+<label class="portal-search-label" for="portal-search">Search portal cards<input id="portal-search" type="search" placeholder="Search governance, security, projects…" autocomplete="off"></label></div>
+<p id="portal-search-status" class="portal-search-status" aria-live="polite">Showing all six portal areas.</p>
+<div class="portal-card-grid" id="portal-card-grid">
+<a class="portal-card" data-search-card data-search="constitution owner governance human authority approvals ai worker truth evidence" href="docs/OWNER-MEMORY-AND-GITHUB-RULES.md"><span class="portal-card-index">01 / GOVERNANCE</span><span class="portal-card-icon">⌘</span><h3>Constitution</h3><p>Owner authority, AI boundaries, approval gates and evidence-based delivery.</p><span class="portal-card-link">Read owner rules ↗</span></a>
+<a class="portal-card" data-search-card data-search="sovereign ai gitops orchestration feature branch pull request automation" href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS"><span class="portal-card-index">02 / ORCHESTRATION</span><span class="portal-card-icon">◇</span><h3>Sovereign AI OS</h3><p>Master orchestration direction, GitOps workflow and controlled automation.</p><span class="portal-card-link">Open OS-AI ↗</span></a>
+<a class="portal-card" data-search-card data-search="security privacy secrets safe automation vulnerability disclosure" href="SECURITY.md"><span class="portal-card-index">03 / PROTECTION</span><span class="portal-card-icon">⬡</span><h3>Security Center</h3><p>Privacy boundaries, secret handling, responsible disclosure and safe operations.</p><span class="portal-card-link">Open security policy ↗</span></a>
+<a class="portal-card" data-search-card data-search="engineering design tokens accessibility vanilla html css javascript responsive" href="docs/design-system/MASTER.md"><span class="portal-card-index">04 / ENGINEERING</span><span class="portal-card-icon">✳</span><h3>Engineering Standard</h3><p>Royal Diamond design tokens, accessible interfaces and Vanilla stack rules.</p><span class="portal-card-link">Read design system ↗</span></a>
+<a class="portal-card" data-search-card data-search="project network repositories trtt voyage products publishing saas learning tools" href="#projects"><span class="portal-card-index">05 / ECOSYSTEM</span><span class="portal-card-icon">⌘</span><h3>Project Network</h3><p>Navigate the canonical TRTT Voyage repositories and understand their roles.</p><span class="portal-card-link">Explore projects ↓</span></a>
+<a class="portal-card" data-search-card data-search="knowledge master blueprint human first engineering archive ideas" href="docs/MASTER-BLUEPRINT.md"><span class="portal-card-index">06 / KNOWLEDGE</span><span class="portal-card-icon">✧</span><h3>Knowledge Center</h3><p>Master blueprint, human-first philosophy and reusable project knowledge.</p><span class="portal-card-link">Open knowledge base ↗</span></a>
+</div></section>
+<section id="standards" class="portal-section" aria-labelledby="standards-heading"><div class="portal-section-heading"><div><p class="portal-eyebrow">BUILT ON SHARED RULES</p><h2 id="standards-heading">Platform standards</h2><p>Clear constraints before code, integrations or launch claims.</p></div></div>
+<div class="portal-standard-grid">
+<article class="portal-standard"><span>01</span><h3>Human-led GitOps</h3><p>AI prepares feature branches and PRs. The Owner reviews and merges. No direct main commits or self-approval.</p></article>
+<article class="portal-standard"><span>02</span><h3>Vanilla by design</h3><p>TheRules Pages remains HTML, CSS and JavaScript. Existing dashboard data and refresh behavior are preserved.</p></article>
+<article class="portal-standard"><span>03</span><h3>Royal Diamond system</h3><p>Royal Navy, Diamond Rose, Family Diamond accents, Space Grotesk and DM Sans.</p></article>
+<article class="portal-standard"><span>04</span><h3>Evidence gates</h3><p>PASS, FAIL, NOT TESTED and NOT VERIFIED are explicit states—not decorative badges.</p></article>
+</div>
+<div class="portal-language-panel"><div><p class="portal-eyebrow">MULTILINGUAL STANDARD</p><h3>Ten-language architecture</h3><p>English is the canonical source. Locale coverage is a standard; translations are not claimed until reviewed and published.</p></div>
+<div class="portal-locale-list" aria-label="Planned supported languages"><span>EN · English</span><span>BN · বাংলা</span><span>IT · Italiano</span><span>AR · العربية · RTL</span><span>HI · हिन्दी</span><span>ES · Español</span><span>FR · Français</span><span>DE · Deutsch</span><span>ZH-CN · 简体中文</span><span>JA · 日本語</span></div></div></section>
+<section id="projects" class="portal-section" aria-labelledby="projects-heading"><div class="portal-section-heading"><div><p class="portal-eyebrow">CANONICAL REPOSITORIES</p><h2 id="projects-heading">The TRTT Voyage network</h2><p>Each repository has a defined role. Private repositories remain access-controlled.</p></div><a class="portal-text-link" href="https://github.com/TRTT-VOYAGE?tab=repositories">All repositories ↗</a></div>
+<div class="portal-project-grid">
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS"><strong>DR-DK SOVEREIGN AI OS</strong><span>Master orchestration</span></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTTVOYAGE"><strong>TRTTVOYAGE</strong><span>Main website hub</span></a>
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW"><strong>DR-DK-SAAS-NEW</strong><span>SaaS portfolio</span></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website"><strong>Publishing Website</strong><span>Editorial platform</span></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><strong>TRTT-Python-100</strong><span>Learning and practice</span></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-"><strong>Learning Journey</strong><span>Learning platform</span></a>
+<a href="https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub"><strong>Free Utility Hub</strong><span>Public utility tools</span></a>
+<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER"><strong>ABU-TAHER</strong><span>Founder profile</span></a>
+<a href="https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN"><strong>DK-IDEAS-GODOWN</strong><span>Research warehouse · access controlled</span></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT"><strong>Private Vault</strong><span>Private archive · access controlled</span></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-"><strong>Command Center</strong><span>Owner command and memory hub</span></a>
+</div></section>
+<section id="activity" class="portal-section portal-dashboard-section" aria-labelledby="activity-heading"><div class="portal-section-heading"><div><p class="portal-eyebrow">GITHUB-SOURCED SNAPSHOT</p><h2 id="activity-heading">Owner activity dashboard</h2><p>Existing contribution, repository, language and PR data modules remain connected.</p></div></div>
 <section class="status-row" aria-live="polite"><div><span class="status-dot"></span><strong id="data-status">Loading verified snapshot…</strong></div><span id="last-updated">Waiting for GitHub data</span><span class="refresh-policy">15-MINUTE REFRESH TARGET</span></section>
 <section class="metrics-grid" aria-label="Account metrics">
 <article class="metric-card"><span class="metric-icon">✦</span><span class="metric-label">CONTRIBUTIONS · 12 MONTHS</span><strong id="contribution-total">—</strong><small>GitHub GraphQL calendar</small></article>
 <article class="metric-card"><span class="metric-icon">⌘</span><span class="metric-label">PUBLIC REPOSITORIES</span><strong id="repo-total">—</strong><small>Public owner repositories</small></article>
 <article class="metric-card"><span class="metric-icon">★</span><span class="metric-label">PUBLIC STARS</span><strong id="star-total">—</strong><small>Across listed repositories</small></article>
 <article class="metric-card"><span class="metric-icon">◎</span><span class="metric-label">FOLLOWERS</span><strong id="follower-total">—</strong><small>Public GitHub profile</small></article></section>
-<section id="activity" class="panel activity-panel"><div class="section-heading"><div><div class="eyebrow">01 / CONSISTENCY & MOMENTUM</div><h2>Contribution activity</h2><p>Rolling 12-month calendar returned by GitHub GraphQL.</p></div><div class="total-pill"><strong id="calendar-total">—</strong><span>CONTRIBUTIONS</span></div></div>
-<div class="calendar-wrap"><div id="calendar" class="calendar" role="img" aria-label="GitHub contribution calendar"></div></div>
-<div class="calendar-legend"><span>Less</span><i class="level-0"></i><i class="level-1"></i><i class="level-2"></i><i class="level-3"></i><i class="level-4"></i><span>More</span></div>
+<section class="panel activity-panel"><div class="section-heading"><div><div class="eyebrow">01 / CONSISTENCY & MOMENTUM</div><h2>Contribution activity</h2><p>Rolling 12-month calendar returned by GitHub GraphQL.</p></div><div class="total-pill"><strong id="calendar-total">—</strong><span>CONTRIBUTIONS</span></div></div>
+<div class="calendar-wrap"><div id="calendar" class="calendar" role="img" aria-label="GitHub contribution calendar"></div></div><div class="calendar-legend"><span>Less</span><i class="level-0"></i><i class="level-1"></i><i class="level-2"></i><i class="level-3"></i><i class="level-4"></i><span>More</span></div>
 <p class="source-note">GitHub decides which commits, pull requests, issues and reviews count. Private contributions appear only when permitted by the configured token and profile visibility. This page never displays credentials.</p></section>
-<section id="repositories" class="two-column"><article class="panel"><div class="section-heading compact"><div><div class="eyebrow">02 / OPEN SOURCE FOOTPRINT</div><h2>Repository portfolio</h2></div><a href="https://github.com/TRTT-VOYAGE?tab=repositories">All repositories ↗</a></div>
+<section class="two-column"><article class="panel"><div class="section-heading compact"><div><div class="eyebrow">02 / OPEN SOURCE FOOTPRINT</div><h2>Repository portfolio</h2></div><a href="https://github.com/TRTT-VOYAGE?tab=repositories">All repositories ↗</a></div>
 <div class="repo-summary"><div><strong id="fork-total">—</strong><span>PUBLIC FORKS</span></div><div><strong id="language-total">—</strong><span>LANGUAGES</span></div></div><h3 class="subheading">Top repositories · by stars</h3><div id="top-repositories" class="repo-list"></div></article>
 <article class="panel"><div class="section-heading compact"><div><div class="eyebrow">03 / TECHNOLOGY MIX</div><h2>Language footprint</h2></div></div><div id="languages" class="language-list"></div><h3 class="subheading">Recently updated</h3><div id="recent-repositories" class="recent-list"></div></article></section>
 <section id="pull-requests" class="panel"><div class="section-heading"><div><div class="eyebrow">04 / DELIVERY & OWNER REVIEW</div><h2>Pull request ledger</h2><p id="pr-repository">Repository history · source-linked records</p></div><a class="outline-link" href="https://github.com/TRTT-VOYAGE/TheRules/pulls">Open PR board ↗</a></div>
 <div class="pr-stats"><div><strong id="pr-total">—</strong><span>TOTAL PRs</span></div><div><strong id="pr-open">—</strong><span>OPEN</span></div><div><strong id="pr-merged">—</strong><span>MERGED</span></div><div><strong id="pr-closed">—</strong><span>CLOSED · NOT MERGED</span></div></div>
-<div class="table-scroll"><table><thead><tr><th>PR</th><th>AUTHOR</th><th>OPENED</th><th>MERGED</th><th>STATE</th></tr></thead><tbody id="pr-table"><tr><td colspan="5" class="empty">Loading PR records…</td></tr></tbody></table></div></section>
-<section class="truth-strip"><div><div class="eyebrow">TRUTH BEFORE HYPE</div><h2>Evidence, not decoration.</h2><p>Every metric links back to GitHub. This is a live single-account dashboard, not a hosted multi-customer SaaS service. OAuth onboarding, tenant billing and private customer workspaces are not implemented here.</p></div><a href="https://github.com/TRTT-VOYAGE/TheRules">Inspect source & workflows ↗</a></section>
-</main><footer><span>TRTT VOYAGE · RISE FROM ASHES | FOUNDER</span><span>BROTHERHOOD · VISION · INNOVATION · TRUTH</span><span id="footer-time">GitHub-sourced snapshot</span></footer>
-</div><noscript><p class="noscript">JavaScript is required to render the live GitHub data snapshot.</p></noscript></body></html>
+<div class="table-scroll"><table><thead><tr><th>PR</th><th>AUTHOR</th><th>OPENED</th><th>MERGED</th><th>STATE</th></tr></thead><tbody id="pr-table"><tr><td colspan="5" class="empty">Loading PR records…</td></tr></tbody></table></div></section></section>
+<section class="portal-final-cta"><div><p class="portal-eyebrow">TRUTH BEFORE HYPE</p><h2>Evidence, not decoration.</h2><p>This is a static public portal and single-account dashboard—not customer SaaS, OAuth onboarding or billing.</p></div><a class="portal-button secondary" href="https://github.com/TRTT-VOYAGE/TheRules/pulls">Review changes on GitHub ↗</a></section>
+</main><footer class="portal-footer"><span>TRTT VOYAGE · RISE FROM ASHES | FOUNDER</span><span>BROTHERHOOD · VISION · INNOVATION · TRUTH</span><span id="footer-time">GitHub-sourced snapshot</span></footer>
+</div><noscript><p class="noscript">JavaScript is required to render the GitHub data dashboard. The governance and project portal remains readable.</p></noscript></body></html>
