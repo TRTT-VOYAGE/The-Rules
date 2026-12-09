@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">DR-DK Sovereign Cloud Memory — Supabase Architecture</title>
+  <desc id="desc">Royal diamond themed operational architecture showing owner browser, Supabase Auth, owner-cloud-memory Edge Function, private PostgreSQL memory schema, service-role-only RPC wrappers, version history and audit events, plus verified and unverified evidence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#20284B"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE7A3"/><stop offset="1" stop-color="#D6A542"/></linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5B6CE"/><stop offset="1" stop-color="#B77991"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#050816" flood-opacity=".45"/></filter>
+    <style>
+      .h{font:700 34px Arial,sans-serif;fill:#fff;letter-spacing:1px}.sub{font:16px Arial,sans-serif;fill:#C9D3F2}
+      .k{font:700 17px Arial,sans-serif;fill:#fff}.b{font:14px Arial,sans-serif;fill:#DCE4FF}.small{font:12px Arial,sans-serif;fill:#B9C4E8}
+      .gold{fill:#FFD978}.line{stroke:#67E8F9;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .node{fill:#1A2142;stroke:#59658F;stroke-width:1.5}.pill{fill:#263253;stroke:#D6A542;stroke-width:1}
+    </style>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <path d="M0 130H1200" stroke="#D6A542" stroke-opacity=".55"/>
+  <g transform="translate(48 35)">
+    <path d="M22 0 44 22 22 44 0 22Z" fill="none" stroke="url(#gold)" stroke-width="4"/>
+    <path d="M22 9 35 22 22 35 9 22Z" fill="none" stroke="#67E8F9" stroke-width="1.5"/>
+  </g>
+  <text x="112" y="67" class="h">DR-DK SOVEREIGN CLOUD MEMORY</text>
+  <text x="112" y="96" class="sub">OWNER-CONTROLLED MEMORY VAULT  •  SUPABASE OPERATIONAL ARCHITECTURE</text>
+  <text x="112" y="119" class="small">EU CENTRAL / FRANKFURT  •  PROJECT: iqmnjkjswzwovuastvet</text>
+
+  <g filter="url(#shadow)">
+    <rect x="55" y="170" width="230" height="126" rx="16" class="node"/>
+    <rect x="330" y="170" width="230" height="126" rx="16" class="node"/>
+    <rect x="605" y="170" width="250" height="126" rx="16" class="node"/>
+    <rect x="900" y="170" width="245" height="126" rx="16" class="node"/>
+  </g>
+  <g>
+    <text x="82" y="207" class="k gold">01 · OWNER CONSOLE</text>
+    <text x="82" y="235" class="b">GitHub Pages web app</text>
+    <text x="82" y="258" class="b">Public publishable key only</text>
+    <text x="82" y="279" class="small">Owner signs in with Supabase Auth</text>
+
+    <text x="357" y="207" class="k gold">02 · AUTHENTICATION</text>
+    <text x="357" y="235" class="b">Supabase Auth</text>
+    <text x="357" y="258" class="b">JWT validated by function</text>
+    <text x="357" y="279" class="small">Owner allowlist enforced</text>
+
+    <text x="632" y="207" class="k gold">03 · EDGE FUNCTION</text>
+    <text x="632" y="235" class="b">owner-cloud-memory · v5</text>
+    <text x="632" y="258" class="b">ACTIVE · server-side checks</text>
+    <text x="632" y="279" class="small">Service-role secret stays server-side</text>
+
+    <text x="927" y="207" class="k gold">04 · PRIVATE DATABASE</text>
+    <text x="927" y="235" class="b">PostgreSQL · schema: memory</text>
+    <text x="927" y="258" class="b">RLS enabled · zero public policies</text>
+    <text x="927" y="279" class="small">No direct anon / authenticated access</text>
+  </g>
+  <path d="M285 233H330 M560 233H605 M855 233H900" class="line"/>
+  <path d="M319 226 330 233 319 240 M594 226 605 233 594 240 M889 226 900 233 889 240" fill="none" stroke="#67E8F9" stroke-width="2.5"/>
+
+  <rect x="605" y="337" width="540" height="118" rx="16" fill="#171E3B" stroke="#D6A542" stroke-width="1.5"/>
+  <text x="635" y="372" class="k gold">SERVICE-ROLE-ONLY RPC BOUNDARY</text>
+  <text x="635" y="402" class="b">SECURITY INVOKER wrappers · fixed search_path</text>
+  <text x="635" y="428" class="b">EXECUTE revoked from PUBLIC / anon / authenticated</text>
+  <path d="M1022 296V337" class="line"/>
+  <path d="M1015 326 1022 337 1029 326" fill="none" stroke="#67E8F9" stroke-width="2.5"/>
+
+  <g filter="url(#shadow)">
+    <rect x="55" y="337" width="490" height="118" rx="16" class="node"/>
+  </g>
+  <text x="85" y="372" class="k gold">PRIVATE MEMORY DATA MODEL</text>
+  <text x="85" y="402" class="b">owner_allowlist  •  records  •  record_versions</text>
+  <text x="85" y="428" class="b">audit_events  •  owner-scoped operations</text>
+  <path d="M605 396H545" class="line"/>
+  <path d="M556 389 545 396 556 403" fill="none" stroke="#67E8F9" stroke-width="2.5"/>
+
+  <text x="55" y="510" class="k">EVIDENCE &amp; CURRENT VERIFICATION</text>
+  <g>
+    <rect x="55" y="532" width="350" height="74" rx="12" fill="#123B3A" stroke="#48D6B0"/>
+    <text x="78" y="561" class="k" fill="#9AF3D7">PASS · BACKEND</text>
+    <text x="78" y="586" class="b">RPC smoke tests · write / read / archive / audit</text>
+    <rect x="425" y="532" width="350" height="74" rx="12" fill="#123B3A" stroke="#48D6B0"/>
+    <text x="448" y="561" class="k" fill="#9AF3D7">PASS · ACCESS BOUNDARY</text>
+    <text x="448" y="586" class="b">anon/authenticated direct DB access denied</text>
+    <rect x="795" y="532" width="350" height="74" rx="12" fill="#49351B" stroke="#D6A542"/>
+    <text x="818" y="561" class="k" fill="#FFE3A0">NOT VERIFIED · BROWSER E2E</text>
+    <text x="818" y="586" class="b">Authenticated browser write + read-back pending</text>
+  </g>
+  <text x="55" y="655" class="small">SECURITY RULE: Never expose service-role credentials. Never grant public database access.</text>
+  <text x="55" y="682" class="small">STATUS IS EVIDENCE-BASED · Backend checks do not prove browser end-to-end success.</text>
+  <text x="55" y="724" class="k gold">WE ARE NOT A USER. WE ARE THE OS!</text>
+  <text x="1145" y="724" text-anchor="end" class="small">TRTT VOYAGE · DIAMOND EDITION</text>
+</svg>
