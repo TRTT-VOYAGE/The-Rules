@@ -941,7 +941,7 @@ If you use or extend TheRules in a public GitHub project:
 in their own fork. This license states the conditions for permitted reuse; it
 cannot technically lock a fork or guarantee automatic GitHub enforcement.
 
- 
+
 ## 🧠 Anthropic Official Agent Skills
 
 TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://github.com/anthropics/skills) as separate specialist workflows. The current upstream marketplace manifest defines five plugin groups and 19 individual Skills covering documents, design, web testing, skill authoring, MCP, Claude API and communications.
