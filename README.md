@@ -51,6 +51,25 @@ This section is the public-facing launch directory for TRTT Voyage. It collects 
 
 **TheRules website stack exception:** TheRules itself remains Vanilla HTML + CSS + JavaScript. This multilingual standard does not authorize React, TypeScript, Tailwind, a new build system or a framework migration for TheRules. Implement language support using the existing stack unless Abu Taher explicitly changes this rule.
 
+### 🕸️ GitHub SEO Spider Web — Official SEO Audit Standard
+
+**Approved module:** [DR-DK SOVEREIGN AI OS — GitHub SEO Spider Web Blueprint v1](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/docs/GITHUB-SEO-SPIDER-WEB-BLUEPRINT-V1.md)
+
+GitHub SEO Spider Web is the proposed, Owner-approved SEO crawler and evidence-reporting module for explicitly authorized public TRTT Voyage websites. Its first release is **read-only**: discover public URLs, respect robots.txt and crawl limits, inspect technical SEO and multilingual signals, and produce reproducible findings. It does not publish content, modify a live website, deploy, or guarantee search rankings.
+
+**Initial audit scope:** HTTP status and redirects, sitemap/robots consistency, titles and descriptions, headings, canonical and indexability, internal links, image alt text, structured-data syntax, and the ten-language URL / hreflang / canonical / Arabic RTL checks defined above.
+
+**Safety and governance requirements**
+- Crawl only an explicitly approved public host; respect robots.txt, site terms, rate limits and conservative crawl budgets.
+- Block private, loopback, link-local and cloud metadata network destinations; validate redirects and DNS results to prevent SSRF and DNS-rebinding abuse.
+- Do not log credentials, session tokens or unnecessary personal data. Treat crawled page content as untrusted input.
+- Prefer TypeScript + Node.js for a new product module; use standard HTTP crawling first and add browser automation only when justified. Free/no-cost first; no paid API or service without separate Owner approval.
+- The first audit is read-only. GitHub branch/PR preparation is a later gated capability, limited to verified first-party source repositories.
+- AI may audit, propose fixes and prepare a focused PR. **Abu Taher reviews and merges.** No self-merge, direct production edits, deployment or publication.
+- Findings must include rule IDs, affected URLs, evidence, severity, confidence, skipped pages and honest PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED statuses.
+
+**Truth boundary:** This README entry and the linked blueprint are specifications, not proof of an implemented crawler. Runtime crawling, tests, live audits, dashboards, GitHub automation and deployment remain NOT IMPLEMENTED / NOT TESTED until independently evidenced. The blueprint approval does not authorize scanning any live target; each target needs explicit authorization.
+
 ### Official destinations
 
 - **Main website:** [trttvoyage.com](https://trttvoyage.com/)
