@@ -1,6 +1,6 @@
 # DR-DK Orchestration & CHECKMATE — README / Hero Change Plan
 
-**Status:** PLAN + TEST DESIGN ONLY — implementation not authorized until Owner approval.
+**Status:** IMPLEMENTED ON BRANCH — Owner approved; QA evidence pending.
 
 ## Owner intent
 Document a public, safe-to-share explanation of how Abu Taher orchestrates multiple AI/tool roles while retaining final authority. Add the approved Founder identity and sparkle styling to the README and existing Next.js Hero, and define truthful presentation for quality-gate statuses.
