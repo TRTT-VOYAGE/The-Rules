@@ -335,6 +335,7 @@ flowchart TB
 **TRTT VOYAGE GITHUB ANALYTICS WORKSPACE**
 
 <sub>Account-level contribution intelligence · Rolling 12-month reporting period</sub>
+
 </div>
 
 | WORKSPACE FEATURE | LIVE DATA CONTRACT |
