@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage Engineering Quality Gates</title>
+<desc id="desc">Evidence-based quality lifecycle: inspect, scope, implement, test, review, verify and report. Status labels distinguish pass, fail, not tested, not verified, blocked and todo.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#25213D"/></linearGradient>
+  <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFE7A3"/></linearGradient>
+</defs>
+<rect width="1400" height="920" rx="34" fill="url(#bg)"/>
+<rect x="28" y="28" width="1344" height="864" rx="26" fill="none" stroke="#D6A542" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+  <text x="700" y="88" text-anchor="middle" fill="#FFE7A3" font-size="23" letter-spacing="7">TRTT VOYAGE · THE RULES</text>
+  <text x="700" y="158" text-anchor="middle" fill="#FFFFFF" font-size="56" font-weight="700">ENGINEERING QUALITY GATES</text>
+  <text x="700" y="202" text-anchor="middle" fill="#67E8F9" font-size="21">INSPECT · TEST · REVIEW · VERIFY · REPORT</text>
+  <g>
+    <rect x="90" y="270" width="370" height="150" rx="20" fill="#1B2444" stroke="#67E8F9" stroke-width="2"/>
+    <text x="125" y="315" fill="#67E8F9" font-size="25" font-weight="700">01 · INSPECT</text>
+    <text x="125" y="358" fill="#FFFFFF" font-size="20">Repository, rules, existing code</text><text x="125" y="389" fill="#FFFFFF" font-size="20">and current branch state.</text>
+    <rect x="515" y="270" width="370" height="150" rx="20" fill="#1B2444" stroke="#D6A542" stroke-width="2"/>
+    <text x="550" y="315" fill="#FFE7A3" font-size="25" font-weight="700">02 · SCOPE</text>
+    <text x="550" y="358" fill="#FFFFFF" font-size="20">Acceptance criteria, dependencies,</text><text x="550" y="389" fill="#FFFFFF" font-size="20">risks and owner authorization.</text>
+    <rect x="940" y="270" width="370" height="150" rx="20" fill="#1B2444" stroke="#E98BAF" stroke-width="2"/>
+    <text x="975" y="315" fill="#E98BAF" font-size="25" font-weight="700">03 · IMPLEMENT</text>
+    <text x="975" y="358" fill="#FFFFFF" font-size="20">Small, maintainable changes;</text><text x="975" y="389" fill="#FFFFFF" font-size="20">preserve provenance and history.</text>
+  </g>
+  <path d="M460 345 H515 M885 345 H940" stroke="#FFE7A3" stroke-width="3" fill="none"/>
+  <g>
+    <rect x="90" y="475" width="370" height="150" rx="20" fill="#1B2444" stroke="#67E8F9" stroke-width="2"/>
+    <text x="125" y="520" fill="#67E8F9" font-size="25" font-weight="700">04 · TEST</text>
+    <text x="125" y="563" fill="#FFFFFF" font-size="20">Run exact checks; record output,</text><text x="125" y="594" fill="#FFFFFF" font-size="20">coverage and failures.</text>
+    <rect x="515" y="475" width="370" height="150" rx="20" fill="#1B2444" stroke="#D6A542" stroke-width="2"/>
+    <text x="550" y="520" fill="#FFE7A3" font-size="25" font-weight="700">05 · REVIEW</text>
+    <text x="550" y="563" fill="#FFFFFF" font-size="20">Inspect diff, security, license,</text><text x="550" y="594" fill="#FFFFFF" font-size="20">maintainability and policy.</text>
+    <rect x="940" y="475" width="370" height="150" rx="20" fill="#1B2444" stroke="#E98BAF" stroke-width="2"/>
+    <text x="975" y="520" fill="#E98BAF" font-size="25" font-weight="700">06 · VERIFY</text>
+    <text x="975" y="563" fill="#FFFFFF" font-size="20">Read back from GitHub; verify</text><text x="975" y="594" fill="#FFFFFF" font-size="20">real integrations and live behavior.</text>
+  </g>
+  <path d="M1125 420 V448 H275 V475 M700 420 V475 M275 420 V448" stroke="#FFE7A3" stroke-width="3" fill="none" opacity=".75"/>
+  <rect x="190" y="690" width="1020" height="115" rx="20" fill="#2B2340" stroke="#D6A542" stroke-width="2"/>
+  <text x="700" y="733" text-anchor="middle" fill="#FFE7A3" font-size="25" font-weight="700">07 · REPORT WITH EVIDENCE</text>
+  <text x="700" y="772" text-anchor="middle" fill="#FFFFFF" font-size="19">Commit · changed files · exact tests · CI run · PR · known limitations</text>
+  <text x="700" y="850" text-anchor="middle" fill="#67E8F9" font-size="19" font-weight="700">GREEN CI ≠ COMPLETE PRODUCT · DOCUMENTATION ≠ IMPLEMENTATION</text>
+</g>
+</svg>

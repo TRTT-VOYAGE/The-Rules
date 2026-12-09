@@ -1,0 +1,19 @@
+{
+  "name": "therules-nextjs-hero",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "verify:hero": "node scripts/verify-hero.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.9",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
