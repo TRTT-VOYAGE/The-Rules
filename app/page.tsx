@@ -5,8 +5,7 @@ export default function HomePage() {
     <main className="hero-shell">
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <p className="eyebrow">DR-DK SOVEREIGN AI OS</p>
-          <p className="overline">RISE FROM ASHES</p>
+          <p className="eyebrow">DR-DK SOVEREIGN AI OS | RISE FROM ASHES</p>
           <h1 id="hero-title">THE RULES</h1>
           <p className="motto">WE ARE NOT A USER. WE ARE THE OS!</p>
           <div className="rule-mark" aria-hidden="true">
