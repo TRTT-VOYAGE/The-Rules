@@ -7,7 +7,7 @@
     "verify:hero": "node scripts/verify-hero.mjs"
   },
   "dependencies": {
-    "next": "15.5.9",
+    "next": "15.5.29",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
