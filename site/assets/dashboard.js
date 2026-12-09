@@ -1,6 +1,6 @@
 const DATA_URL="./data/dashboard.json";
 const number=value=>new Intl.NumberFormat("en-US").format(Number(value)||0);
-const dateTime=value=>value?new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",dateStyle:"medium",timeStyle:"short",timeZoneName:"short"}).format(new Date(value)):"—";
+const dateTime=value=>value?new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:false,timeZoneName:"short"}).format(new Date(value)):"—";
 const byId=id=>document.getElementById(id);
 const setText=(id,value)=>{byId(id).textContent=value;};
 const link=(url,label)=>{const a=document.createElement("a");a.href=url;a.textContent=label;a.target="_blank";a.rel="noopener noreferrer";return a;};
