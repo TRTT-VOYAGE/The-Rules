@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent
 
 def load_registry(path: Path = ROOT / "registry.json") -> dict[str, Any]:
     data = json.loads(path.read_text(encoding="utf-8"))
-    if data.get("version") != 1 or not isinstance(data.get("roles"), list):
+    if not isinstance(data, dict) or type(data.get("version")) is not int or data["version"] != 1 or not isinstance(data.get("roles"), list):
         raise ValueError("Unsupported or malformed skill registry")
     seen: set[str] = set()
     for role in data["roles"]:
@@ -31,9 +31,10 @@ def load_registry(path: Path = ROOT / "registry.json") -> dict[str, Any]:
 def route_task(task: str, registry: dict[str, Any] | None = None) -> dict[str, Any]:
     if not isinstance(task, str) or not task.strip():
         raise ValueError("Task description must not be empty")
-    registry = registry or load_registry()
+    registry = registry if registry is not None else load_registry()
     text = re.sub(r"[^a-z0-9+#./ -]", " ", task.lower())
-    padded = f" {re.sub(r'\s+', ' ', text).strip()} "
+    normalized = re.sub(r"\s+", " ", text).strip()
+    padded = f" {normalized} "
     ranked: list[tuple[int, int, dict[str, Any]]] = []
     for index, role in enumerate(registry["roles"]):
         score = 0
