@@ -117,7 +117,42 @@ flowchart TB
 
 [![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
 
-<sub>This heatmap is generated from GitHub's official GraphQL contribution calendar (commits, pull requests, issues and reviews counted by GitHub). The scheduled workflow refreshes the SVG every 15 minutes; GitHub image/CDN caching can add delay. By default, the workflow token may show public contributions only. To include private contribution counts where enabled on the profile, add an Actions secret named <code>PROFILE_READ_TOKEN</code> with the <code>read:user</code> scope. No contribution total is hard-coded.</sub>
+<div align="center">
+
+### 💎 ACCOUNT ACTIVITY · TENANT 001
+
+**TRTT VOYAGE GITHUB ANALYTICS WORKSPACE**
+
+<sub>Account-level contribution intelligence · Rolling 12-month reporting period</sub>
+
+</div>
+
+| WORKSPACE FEATURE | LIVE DATA CONTRACT |
+|:---|:---|
+| **Connected account** | [@TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) |
+| **Primary metric view** | Official GitHub contribution calendar · rolling 12 months |
+| **Source artifact** | [Generated contribution SVG](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg) |
+| **Refresh schedule** | Every 15 minutes target · scheduled GitHub Actions workflow |
+| **Delivery surface** | Tenant workspace · README dashboard · cached SVG |
+| **Data ownership** | GitHub calculates contribution eligibility; this workspace displays the returned calendar |
+
+<div align="center">
+
+**ACCOUNT ACTIVITY HEATMAP · LIVE SVG**
+
+[![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
+
+[Open GitHub Account](https://github.com/TRTT-VOYAGE) · [Contribution Workflow](.github/workflows/github-profile-contributions.yml)
+
+</div>
+
+**Data source & refresh behavior:** The heatmap uses GitHub's official GraphQL contribution calendar. GitHub determines which commits, pull requests, issues and reviews count. The scheduled workflow targets a 15-minute refresh; GitHub image/CDN caching may delay what a visitor sees. A refresh target is not a guarantee of instant visual updates.
+
+**Privacy & access tier:** The default workflow token may show public contributions only. Private contribution counts require the optional `PROFILE_READ_TOKEN` Actions secret with `read:user` scope and the account's profile visibility setting. Never expose the token in README content, SVGs, logs or committed files.
+
+**Metric integrity:** No contribution total is hard-coded. The displayed calendar is GitHub-sourced account activity, not the repository PR totals shown in the separate PR ledger below.
+
+<sub><strong>SaaS scope truth:</strong> This is the live account dashboard for Tenant 001 inside a SaaS-style, expansion-ready workspace. Multi-user OAuth onboarding, customer-managed tenant isolation, hosted subscriptions and billing are not implemented by this README presentation.</sub>
 
 ### Repository PR & merge ledger
 
