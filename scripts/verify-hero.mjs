@@ -19,6 +19,7 @@ assert.match(page, /src="\/hero-rules\.webp"/);
 assert.match(page, /alt="THE RULES"/);
 assert.match(page, /<main[\s>]/);
 assert.match(page, /<h1[\s>]/);
+assert.ok(!page.includes("PASS"), "Hero must not display unverified static PASS labels");
 assert.match(layout, /<html lang="en">/);
 assert.match(css, /@media \(max-width: 760px\)/);
 assert.ok(existsSync("public/hero-rules.webp"), "Hero image asset is missing");
