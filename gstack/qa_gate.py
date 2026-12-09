@@ -22,8 +22,8 @@ def evaluate(record: dict[str, Any]) -> tuple[str, list[str]]:
     missing = sorted(TOP_LEVEL_REQUIRED - record.keys())
     if missing:
         return "FAIL", [f"Missing top-level fields: {', '.join(missing)}"]
-    if record.get("schema_version") != 1:
-        return "FAIL", ["schema_version must equal 1"]
+    if type(record.get("schema_version")) is not int or record["schema_version"] != 1:
+        return "FAIL", ["schema_version must equal integer 1"]
     if not isinstance(record.get("task_id"), str) or not record["task_id"].strip():
         return "FAIL", ["task_id must be a non-empty string"]
     if record.get("owner") != "ABU TAHER":
@@ -53,21 +53,17 @@ def evaluate(record: dict[str, Any]) -> tuple[str, list[str]]:
             problems.append(f"duplicate check id: {check_id}")
         else:
             seen.add(check_id)
+        description = check.get("description")
+        if not isinstance(description, str) or not description.strip():
+            problems.append(f"{prefix}.description must be a non-empty string")
         status = check.get("status")
-        if status not in ALLOWED:
+        if not isinstance(status, str) or status not in ALLOWED:
             problems.append(f"{prefix}.status must be one of {sorted(ALLOWED)}")
             continue
         statuses.append(status)
         evidence = check.get("evidence")
         if not isinstance(evidence, str) or not evidence.strip():
-            if status == "PASS":
-                problems.append(f"{prefix}: PASS requires non-empty evidence")
-            elif status == "NOT TESTED":
-                problems.append(f"{prefix}: explain why the check was not tested")
-            elif status == "BLOCKED":
-                problems.append(f"{prefix}: explain the blocker")
-            else:
-                problems.append(f"{prefix}: FAIL requires failure evidence")
+            problems.append(f"{prefix}: {status} requires an explanation or evidence")
 
     if problems:
         return "FAIL", problems
