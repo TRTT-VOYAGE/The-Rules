@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage Security Center</title>
+<desc id="desc">A security governance overview showing private vulnerability reporting, secret protection, dependency review, code scanning, least-privilege GitHub Actions, private database access and coordinated incident response. It is documentation, not proof that platform features are enabled.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#25213D"/></linearGradient><linearGradient id="gold" x1="0" x2="1"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFE7A3"/></linearGradient></defs>
+<rect width="1400" height="900" rx="34" fill="url(#bg)"/><rect x="28" y="28" width="1344" height="844" rx="26" fill="none" stroke="#D6A542" stroke-width="2"/>
+<text x="700" y="95" text-anchor="middle" fill="#FFE7A3" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">TRTT VOYAGE · THE RULES</text>
+<text x="700" y="165" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="58" font-weight="700">SECURITY CENTER</text>
+<text x="700" y="207" text-anchor="middle" fill="#67E8F9" font-family="Arial,sans-serif" font-size="22">PRIVATE DISCLOSURE · LEAST PRIVILEGE · EVIDENCE FIRST</text>
+<g font-family="Arial,sans-serif">
+<g><rect x="90" y="270" width="570" height="155" rx="20" fill="#1B2444" stroke="#67E8F9" stroke-width="2"/><text x="125" y="315" fill="#67E8F9" font-size="25" font-weight="700">01 · REPORT PRIVATELY</text><text x="125" y="360" fill="#FFFFFF" font-size="21">Use GitHub Private Vulnerability Reporting</text><text x="125" y="392" fill="#FFFFFF" font-size="21">when enabled; never publish exploit details.</text></g>
+<g><rect x="740" y="270" width="570" height="155" rx="20" fill="#1B2444" stroke="#E98BAF" stroke-width="2"/><text x="775" y="315" fill="#E98BAF" font-size="25" font-weight="700">02 · PROTECT SECRETS</text><text x="775" y="360" fill="#FFFFFF" font-size="21">No passwords, tokens, private keys</text><text x="775" y="392" fill="#FFFFFF" font-size="21">or production credentials in Git.</text></g>
+<g><rect x="90" y="465" width="570" height="155" rx="20" fill="#1B2444" stroke="#D6A542" stroke-width="2"/><text x="125" y="510" fill="#FFE7A3" font-size="25" font-weight="700">03 · REVIEW CODE & DEPENDENCIES</text><text x="125" y="555" fill="#FFFFFF" font-size="21">Inspect alerts, patches, workflows</text><text x="125" y="587" fill="#FFFFFF" font-size="21">and third-party Action pinning.</text></g>
+<g><rect x="740" y="465" width="570" height="155" rx="20" fill="#1B2444" stroke="#67E8F9" stroke-width="2"/><text x="775" y="510" fill="#67E8F9" font-size="25" font-weight="700">04 · DEFAULT DENY</text><text x="775" y="555" fill="#FFFFFF" font-size="21">Least privilege, server-side authorization</text><text x="775" y="587" fill="#FFFFFF" font-size="21">and private database boundaries.</text></g>
+<rect x="190" y="665" width="1020" height="105" rx="18" fill="#2B2340" stroke="#D6A542" stroke-width="2"/>
+<text x="700" y="708" text-anchor="middle" fill="#FFE7A3" font-size="25" font-weight="700">VERIFY BEFORE CLAIMING SECURITY</text>
+<text x="700" y="745" text-anchor="middle" fill="#FFFFFF" font-size="20">Documentation ≠ enabled controls ≠ completed security audit</text>
+</g>
+<text x="700" y="825" text-anchor="middle" fill="#E98BAF" font-family="Arial,sans-serif" font-size="20" font-weight="700">TRUTH FIRST · EVIDENCE ALWAYS · OWNER CONTROL</text>
+</svg>
