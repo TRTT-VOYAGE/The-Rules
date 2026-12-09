@@ -185,7 +185,8 @@ No deceptive pricing, hidden charges, fake reviews, misleading affiliate promoti
 
 Significant updates must provide evidence for:
 
-| Area | Required evidence ||---|---|
+| Area | Required evidence |
+|---|---|
 | Code | Changed files and commit |
 | Review | Diff inspected |
 | Tests | Exact commands and results |
@@ -483,7 +484,8 @@ flowchart LR
 
 ## 🛡️ Truth & Quality Gates
 
-| Status | Meaning ||---|---|
+| Status | Meaning |
+|---|---|
 | **PASS** | The named check actually ran and passed; evidence is linked |
 | **FAIL** | The check ran and failed; preserve and report the failure |
 | **NOT TESTED** | No execution evidence exists |
@@ -632,7 +634,8 @@ This directory is generated from the repository inventory snapshot dated **08 De
 70. [TRTT-VOYAGE/digraph-degree-distribution](https://github.com/TRTT-VOYAGE/digraph-degree-distribution) · Public
 71. [TRTT-VOYAGE/dio-lab-open-source](https://github.com/TRTT-VOYAGE/dio-lab-open-source) · Public
 72. [TRTT-VOYAGE/django](https://github.com/TRTT-VOYAGE/django) · Public
-73. [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) · **PRIVATE — Owner access only**74. [TRTT-VOYAGE/DO180-apps](https://github.com/TRTT-VOYAGE/DO180-apps) · Public
+73. [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) · **PRIVATE — Owner access only**
+74. [TRTT-VOYAGE/DO180-apps](https://github.com/TRTT-VOYAGE/DO180-apps) · Public
 75. [TRTT-VOYAGE/docker-ghost-template](https://github.com/TRTT-VOYAGE/docker-ghost-template) · Public
 76. [TRTT-VOYAGE/docker-nuke](https://github.com/TRTT-VOYAGE/docker-nuke) · Public
 77. [TRTT-VOYAGE/docs](https://github.com/TRTT-VOYAGE/docs) · Public
@@ -781,7 +784,8 @@ This directory is generated from the repository inventory snapshot dated **08 De
 220. [TRTT-VOYAGE/tensorflow](https://github.com/TRTT-VOYAGE/tensorflow) · Public
 221. [TRTT-VOYAGE/termux-app](https://github.com/TRTT-VOYAGE/termux-app) · Public
 222. [TRTT-VOYAGE/termux-boot](https://github.com/TRTT-VOYAGE/termux-boot) · Public
-223. [TRTT-VOYAGE/termux-packages](https://github.com/TRTT-VOYAGE/termux-packages) · Public224. [TRTT-VOYAGE/termux-tools](https://github.com/TRTT-VOYAGE/termux-tools) · Public
+223. [TRTT-VOYAGE/termux-packages](https://github.com/TRTT-VOYAGE/termux-packages) · Public
+224. [TRTT-VOYAGE/termux-tools](https://github.com/TRTT-VOYAGE/termux-tools) · Public
 225. [TRTT-VOYAGE/termux.github.io](https://github.com/TRTT-VOYAGE/termux.github.io) · Public
 226. [TRTT-VOYAGE/text-to-diagram-site](https://github.com/TRTT-VOYAGE/text-to-diagram-site) · Public
 227. [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules) · Public
