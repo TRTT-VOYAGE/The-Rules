@@ -26,7 +26,9 @@
 
 </div>
 
-> **Link-first principle:** When the Founder shares TheRules link, the assistant should read the relevant rules first, use them as project operating guidance, avoid asking for instructions already documented, and execute only within authorized scope. A link does not automatically retrain model weights or guarantee access in every new chat; the assistant must retrieve and read the Rules when provided or available.
+> **SELF-SERVICE LINK-FIRST — REQUIRED BEFORE EVERY TASK:** The Founder is not required to paste or repeat TheRules URL. Before planning, browsing, coding, editing files, creating issues/PRs, or taking any project action, the assistant/agent must independently locate the canonical `TRTT-VOYAGE/TheRules` repository from the known project identity, open the repository's current default-branch README and the relevant linked rule documents, and read the applicable instructions. Start with [TheRules repository](https://github.com/TRTT-VOYAGE/TheRules) and follow its current README links; do not rely on remembered or cached excerpts when live access is available. If the repository or a required rule cannot be accessed, stop the affected work, report **BLOCKED / NOT VERIFIED** with the exact access gap, and ask only for the minimum help needed—never pretend the Rules were read. The Founder should not need to supply the link.
+>
+> **Technical boundary:** A GitHub URL does not retrain model weights or permanently install instructions. The agent must independently retrieve and read the Rules at the start of each new task/work session when authorized access is available. TheRules remains subject to higher-priority system, safety, privacy and platform constraints.
 
 ---
 
