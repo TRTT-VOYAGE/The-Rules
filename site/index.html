@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11152d">
+<meta name="description" content="TRTT Voyage live GitHub account intelligence dashboard: contributions, public repositories and pull request ledger.">
+<title>TRTT VOYAGE · GitHub Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/dashboard.css"><script src="./assets/dashboard.js" defer></script>
+</head><body><div class="shell">
+<header class="topbar"><a class="brand" href="https://github.com/TRTT-VOYAGE"><span class="brand-mark">T</span><span><strong>TRTT VOYAGE</strong><small>THE RULES · TENANT 001</small></span></a>
+<nav aria-label="Main navigation"><a href="#activity">Activity</a><a href="#repositories">Repositories</a><a href="#pull-requests">PR Ledger</a><a href="https://github.com/TRTT-VOYAGE/TheRules">Source</a></nav>
+<button id="refresh" class="refresh-button" type="button"><span aria-hidden="true">↻</span> Refresh</button></header>
+<main>
+<section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> LIVE GITHUB ACCOUNT INTELLIGENCE</div>
+<h1>WE ARE NOT A USER.<br><em>WE ARE THE OS!</em></h1>
+<p>One account. Verified GitHub sources. A live view of contribution activity, public repositories and the repository PR ledger.</p>
+<div class="hero-actions"><a class="primary-link" href="https://github.com/TRTT-VOYAGE">Explore GitHub <span>↗</span></a><a class="quiet-link" href="https://github.com/TRTT-VOYAGE/TheRules/pulls">Review pull requests</a></div></div>
+<aside class="identity-card"><div class="identity-label">CONNECTED ACCOUNT</div><img id="avatar" class="avatar" src="https://github.com/TRTT-VOYAGE.png" alt="TRTT-VOYAGE avatar"><h2 id="account-name">TRTT-VOYAGE</h2><a id="account-link" href="https://github.com/TRTT-VOYAGE">@TRTT-VOYAGE ↗</a><p id="account-bio">Truth · Code · Love</p><div class="identity-foot"><span>PUBLIC ACCOUNT DATA</span><span class="secure-dot">● SOURCE LINKED</span></div></aside>
+<div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div></section>
+<section class="status-row" aria-live="polite"><div><span class="status-dot"></span><strong id="data-status">Loading verified snapshot…</strong></div><span id="last-updated">Waiting for GitHub data</span><span class="refresh-policy">15-MINUTE REFRESH TARGET</span></section>
+<section class="metrics-grid" aria-label="Account metrics">
+<article class="metric-card"><span class="metric-icon">✦</span><span class="metric-label">CONTRIBUTIONS · 12 MONTHS</span><strong id="contribution-total">—</strong><small>GitHub GraphQL calendar</small></article>
+<article class="metric-card"><span class="metric-icon">⌘</span><span class="metric-label">PUBLIC REPOSITORIES</span><strong id="repo-total">—</strong><small>Public owner repositories</small></article>
+<article class="metric-card"><span class="metric-icon">★</span><span class="metric-label">PUBLIC STARS</span><strong id="star-total">—</strong><small>Across listed repositories</small></article>
+<article class="metric-card"><span class="metric-icon">◎</span><span class="metric-label">FOLLOWERS</span><strong id="follower-total">—</strong><small>Public GitHub profile</small></article></section>
+<section id="activity" class="panel activity-panel"><div class="section-heading"><div><div class="eyebrow">01 / CONSISTENCY & MOMENTUM</div><h2>Contribution activity</h2><p>Rolling 12-month calendar returned by GitHub GraphQL.</p></div><div class="total-pill"><strong id="calendar-total">—</strong><span>CONTRIBUTIONS</span></div></div>
+<div class="calendar-wrap"><div id="calendar" class="calendar" role="img" aria-label="GitHub contribution calendar"></div></div>
+<div class="calendar-legend"><span>Less</span><i class="level-0"></i><i class="level-1"></i><i class="level-2"></i><i class="level-3"></i><i class="level-4"></i><span>More</span></div>
+<p class="source-note">GitHub decides which commits, pull requests, issues and reviews count. Private contributions appear only when permitted by the configured token and profile visibility. This page never displays credentials.</p></section>
+<section id="repositories" class="two-column"><article class="panel"><div class="section-heading compact"><div><div class="eyebrow">02 / OPEN SOURCE FOOTPRINT</div><h2>Repository portfolio</h2></div><a href="https://github.com/TRTT-VOYAGE?tab=repositories">All repositories ↗</a></div>
+<div class="repo-summary"><div><strong id="fork-total">—</strong><span>PUBLIC FORKS</span></div><div><strong id="language-total">—</strong><span>LANGUAGES</span></div></div><h3 class="subheading">Top repositories · by stars</h3><div id="top-repositories" class="repo-list"></div></article>
+<article class="panel"><div class="section-heading compact"><div><div class="eyebrow">03 / TECHNOLOGY MIX</div><h2>Language footprint</h2></div></div><div id="languages" class="language-list"></div><h3 class="subheading">Recently updated</h3><div id="recent-repositories" class="recent-list"></div></article></section>
+<section id="pull-requests" class="panel"><div class="section-heading"><div><div class="eyebrow">04 / DELIVERY & OWNER REVIEW</div><h2>Pull request ledger</h2><p id="pr-repository">Repository history · source-linked records</p></div><a class="outline-link" href="https://github.com/TRTT-VOYAGE/TheRules/pulls">Open PR board ↗</a></div>
+<div class="pr-stats"><div><strong id="pr-total">—</strong><span>TOTAL PRs</span></div><div><strong id="pr-open">—</strong><span>OPEN</span></div><div><strong id="pr-merged">—</strong><span>MERGED</span></div><div><strong id="pr-closed">—</strong><span>CLOSED · NOT MERGED</span></div></div>
+<div class="table-scroll"><table><thead><tr><th>PR</th><th>AUTHOR</th><th>OPENED</th><th>MERGED</th><th>STATE</th></tr></thead><tbody id="pr-table"><tr><td colspan="5" class="empty">Loading PR records…</td></tr></tbody></table></div></section>
+<section class="truth-strip"><div><div class="eyebrow">TRUTH BEFORE HYPE</div><h2>Evidence, not decoration.</h2><p>Every metric links back to GitHub. This is a live single-account dashboard, not a hosted multi-customer SaaS service. OAuth onboarding, tenant billing and private customer workspaces are not implemented here.</p></div><a href="https://github.com/TRTT-VOYAGE/TheRules">Inspect source & workflows ↗</a></section>
+</main><footer><span>TRTT VOYAGE · RISE FROM ASHES | FOUNDER</span><span>BROTHERHOOD · VISION · INNOVATION · TRUTH</span><span id="footer-time">GitHub-sourced snapshot</span></footer>
+</div><noscript><p class="noscript">JavaScript is required to render the live GitHub data snapshot.</p></noscript></body></html>
