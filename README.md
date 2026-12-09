@@ -48,14 +48,14 @@ flowchart TB
   F["👑 FOUNDER · OWNER"] --> OS["DR-DK SOVEREIGN AI OS"]
   OS --> GOV["RULES · POLICY · ORCHESTRATION"]
   GOV --> GH["GITHUB · SOURCE OF TRUTH"]
-  GH --> R["REPOSITORY FLEET · 251 TARGET"]
+  GH --> R["REPOSITORY INVENTORY · 251 RECORDED"]
   GH --> P["PRODUCTS · APPS · SAAS"]
   GH --> N["NEWSROOM · PUBLISHING"]
   P --> U["REAL USERS · VERIFIED VALUE"]
   N --> D["BLOG · WEBSITE · TELEGRAM"]
 ```
 
-**251 is the target fleet size—not a verified count of active, audited or production-ready repositories.** Inventory and access must be checked before any repository is onboarded.
+**The 08 Dec 2026 inventory snapshot records 251 unique repositories (247 public, 4 private). This is a directory count—not proof that every repository is currently accessible, audited, secure, active or production-ready. Reconcile live GitHub state before fleet-wide decisions.**
 
 ## ⚡ The Six-Stage GitOps
 
@@ -179,22 +179,273 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 
 **Reading the map:** “README VERIFIED” means the repository README was readable and supports the stated role. “SOURCE CHECK PENDING” means the role is an intended label from the repository directory/name and still needs direct source inspection. The map describes responsibilities, not live service health or deployment status.
 
-## 🚢 Our 12 TRTT Voyage Repositories
+## 🗂️ Complete TRTT Voyage Repository Directory — 251 Repositories
 
-The following repository links were checked against GitHub. Private repositories are marked **Owner access only**; their contents are not public.
+This directory is generated from the repository inventory snapshot dated **08 Dec 2026** and contains **251 unique repository records: 247 public and 4 private**. The canonical GitHub repository name and URL are used for each entry. Private entries are linked for the Owner's authenticated access and are not publicly readable.
 
-1. [TRTT VOYAGE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE) — organization / identity repository.
-2. [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) — core OS-AI.
-3. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) — command and control hub.
-4. [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) — learning and development.
-5. [TRTT Voyage Free Tools](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-FREE-TOOLS) — free tools collection.
-6. [TRTT Voyage All Live](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) — live publishing / web projects.
-7. [DK Ideas Godown](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) — **Owner access only · Private**.
-8. [DR-DK SaaS New](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) — SaaS workspace.
-9. [TRTT Voyage All Back Up](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) — **Owner access only · Private backup**.
-10. [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) — Founder profile and vision.
-11. [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) — publishing website.
-12. [TRTT Voyage Diamond King Private Vault](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) — **Owner access only · Private vault**.
+> **Purpose:** This is the repository reference map for the Founder, DR-DK SOVEREIGN AI OS and any AI assistant operating under these Rules. Before changing a repository, resolve its exact identity, inspect its current state, confirm authorization and scope, and record evidence. A directory entry does not mean the repository has been audited, approved for reuse, secure, healthy, deployed or production-ready.
+
+> **Truth boundary:** The 251 figure describes this dated inventory snapshot. Reconcile against GitHub before treating it as a current live account total. Public/private labels reflect the inventory snapshot and may change.
+
+<details open>
+<summary><strong>Open the complete 251-repository directory (247 public · 4 private)</strong></summary>
+
+1. [TRTT-VOYAGE/ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) · Public
+2. [TRTT-VOYAGE/AFFiNE](https://github.com/TRTT-VOYAGE/AFFiNE) · Public
+3. [TRTT-VOYAGE/agency-agents](https://github.com/TRTT-VOYAGE/agency-agents) · Public
+4. [TRTT-VOYAGE/agent_skills](https://github.com/TRTT-VOYAGE/agent_skills) · Public
+5. [TRTT-VOYAGE/agent-browser](https://github.com/TRTT-VOYAGE/agent-browser) · Public
+6. [TRTT-VOYAGE/analytics](https://github.com/TRTT-VOYAGE/analytics) · Public
+7. [TRTT-VOYAGE/angular](https://github.com/TRTT-VOYAGE/angular) · Public
+8. [TRTT-VOYAGE/ant-design](https://github.com/TRTT-VOYAGE/ant-design) · Public
+9. [TRTT-VOYAGE/AntennaPod](https://github.com/TRTT-VOYAGE/AntennaPod) · Public
+10. [TRTT-VOYAGE/app-store-compliance](https://github.com/TRTT-VOYAGE/app-store-compliance) · Public
+11. [TRTT-VOYAGE/ARTEX](https://github.com/TRTT-VOYAGE/ARTEX) · Public
+12. [TRTT-VOYAGE/assembly-and-c](https://github.com/TRTT-VOYAGE/assembly-and-c) · Public
+13. [TRTT-VOYAGE/astro-paper](https://github.com/TRTT-VOYAGE/astro-paper) · Public
+14. [TRTT-VOYAGE/auto-registrar](https://github.com/TRTT-VOYAGE/auto-registrar) · Public
+15. [TRTT-VOYAGE/autoclip](https://github.com/TRTT-VOYAGE/autoclip) · Public
+16. [TRTT-VOYAGE/AutoGPT](https://github.com/TRTT-VOYAGE/AutoGPT) · Public
+17. [TRTT-VOYAGE/avatar-service](https://github.com/TRTT-VOYAGE/avatar-service) · Public
+18. [TRTT-VOYAGE/AvaTax-Calc-REST-PHP](https://github.com/TRTT-VOYAGE/AvaTax-Calc-REST-PHP) · Public
+19. [TRTT-VOYAGE/awesome](https://github.com/TRTT-VOYAGE/awesome) · Public
+20. [TRTT-VOYAGE/awesome-cheatsheet](https://github.com/TRTT-VOYAGE/awesome-cheatsheet) · Public
+21. [TRTT-VOYAGE/awesome-python](https://github.com/TRTT-VOYAGE/awesome-python) · Public
+22. [TRTT-VOYAGE/awesome-travel-blogging](https://github.com/TRTT-VOYAGE/awesome-travel-blogging) · Public
+23. [TRTT-VOYAGE/barebones](https://github.com/TRTT-VOYAGE/barebones) · Public
+24. [TRTT-VOYAGE/bb-cli](https://github.com/TRTT-VOYAGE/bb-cli) · Public
+25. [TRTT-VOYAGE/bengalgram-ai-automation](https://github.com/TRTT-VOYAGE/bengalgram-ai-automation) · Public
+26. [TRTT-VOYAGE/billboard.js](https://github.com/TRTT-VOYAGE/billboard.js) · Public
+27. [TRTT-VOYAGE/bitcoin](https://github.com/TRTT-VOYAGE/bitcoin) · Public
+28. [TRTT-VOYAGE/bootstrap](https://github.com/TRTT-VOYAGE/bootstrap) · Public
+29. [TRTT-VOYAGE/BPB-Worker-Panel](https://github.com/TRTT-VOYAGE/BPB-Worker-Panel) · Public
+30. [TRTT-VOYAGE/build-your-own-x](https://github.com/TRTT-VOYAGE/build-your-own-x) · Public
+31. [TRTT-VOYAGE/c-note](https://github.com/TRTT-VOYAGE/c-note) · Public
+32. [TRTT-VOYAGE/C4-PlantUML](https://github.com/TRTT-VOYAGE/C4-PlantUML) · Public
+33. [TRTT-VOYAGE/caprover](https://github.com/TRTT-VOYAGE/caprover) · Public
+34. [TRTT-VOYAGE/Casper](https://github.com/TRTT-VOYAGE/Casper) · Public
+35. [TRTT-VOYAGE/casper-gah](https://github.com/TRTT-VOYAGE/casper-gah) · Public
+36. [TRTT-VOYAGE/casper-startup-next-door](https://github.com/TRTT-VOYAGE/casper-startup-next-door) · Public
+37. [TRTT-VOYAGE/cgm-remote-monitor](https://github.com/TRTT-VOYAGE/cgm-remote-monitor) · Public
+38. [TRTT-VOYAGE/Claude-BugHunter](https://github.com/TRTT-VOYAGE/Claude-BugHunter) · Public
+39. [TRTT-VOYAGE/claude-code-action](https://github.com/TRTT-VOYAGE/claude-code-action) · Public
+40. [TRTT-VOYAGE/claude-cookbooks](https://github.com/TRTT-VOYAGE/claude-cookbooks) · Public
+41. [TRTT-VOYAGE/claude-mem](https://github.com/TRTT-VOYAGE/claude-mem) · Public
+42. [TRTT-VOYAGE/claude-plugins-official](https://github.com/TRTT-VOYAGE/claude-plugins-official) · Public
+43. [TRTT-VOYAGE/claw-code](https://github.com/TRTT-VOYAGE/claw-code) · Public
+44. [TRTT-VOYAGE/cli](https://github.com/TRTT-VOYAGE/cli) · Public
+45. [TRTT-VOYAGE/CLI-Anything](https://github.com/TRTT-VOYAGE/CLI-Anything) · Public
+46. [TRTT-VOYAGE/cluster-api](https://github.com/TRTT-VOYAGE/cluster-api) · Public
+47. [TRTT-VOYAGE/code-catalog-python](https://github.com/TRTT-VOYAGE/code-catalog-python) · Public
+48. [TRTT-VOYAGE/codex-autorunner](https://github.com/TRTT-VOYAGE/codex-autorunner) · Public
+49. [TRTT-VOYAGE/coding-interview-university](https://github.com/TRTT-VOYAGE/coding-interview-university) · Public
+50. [TRTT-VOYAGE/COMP3206MachineLearningLabs](https://github.com/TRTT-VOYAGE/COMP3206MachineLearningLabs) · Public
+51. [TRTT-VOYAGE/Complete-Python-3-Bootcamp](https://github.com/TRTT-VOYAGE/Complete-Python-3-Bootcamp) · Public
+52. [TRTT-VOYAGE/computer-science-flash-cards](https://github.com/TRTT-VOYAGE/computer-science-flash-cards) · Public
+53. [TRTT-VOYAGE/convert2mermaid](https://github.com/TRTT-VOYAGE/convert2mermaid) · Public
+54. [TRTT-VOYAGE/core](https://github.com/TRTT-VOYAGE/core) · Public
+55. [TRTT-VOYAGE/courses](https://github.com/TRTT-VOYAGE/courses) · Public
+56. [TRTT-VOYAGE/cpp-experiments](https://github.com/TRTT-VOYAGE/cpp-experiments) · Public
+57. [TRTT-VOYAGE/cpp-practice](https://github.com/TRTT-VOYAGE/cpp-practice) · Public
+58. [TRTT-VOYAGE/cpython](https://github.com/TRTT-VOYAGE/cpython) · Public
+59. [TRTT-VOYAGE/CS-Notes](https://github.com/TRTT-VOYAGE/CS-Notes) · Public
+60. [TRTT-VOYAGE/css-exercises](https://github.com/TRTT-VOYAGE/css-exercises) · Public
+61. [TRTT-VOYAGE/daily_stock_analysis](https://github.com/TRTT-VOYAGE/daily_stock_analysis) · Public
+62. [TRTT-VOYAGE/datasharing](https://github.com/TRTT-VOYAGE/datasharing) · Public
+63. [TRTT-VOYAGE/deepseek-harness](https://github.com/TRTT-VOYAGE/deepseek-harness) · Public
+64. [TRTT-VOYAGE/DeepTutor](https://github.com/TRTT-VOYAGE/DeepTutor) · Public
+65. [TRTT-VOYAGE/DefinitelyTyped](https://github.com/TRTT-VOYAGE/DefinitelyTyped) · Public
+66. [TRTT-VOYAGE/deno](https://github.com/TRTT-VOYAGE/deno) · Public
+67. [TRTT-VOYAGE/developer-roadmap](https://github.com/TRTT-VOYAGE/developer-roadmap) · Public
+68. [TRTT-VOYAGE/diagram-design](https://github.com/TRTT-VOYAGE/diagram-design) · Public
+69. [TRTT-VOYAGE/DietPi](https://github.com/TRTT-VOYAGE/DietPi) · Public
+70. [TRTT-VOYAGE/digraph-degree-distribution](https://github.com/TRTT-VOYAGE/digraph-degree-distribution) · Public
+71. [TRTT-VOYAGE/dio-lab-open-source](https://github.com/TRTT-VOYAGE/dio-lab-open-source) · Public
+72. [TRTT-VOYAGE/django](https://github.com/TRTT-VOYAGE/django) · Public
+73. [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) · **PRIVATE — Owner access only**
+74. [TRTT-VOYAGE/DO180-apps](https://github.com/TRTT-VOYAGE/DO180-apps) · Public
+75. [TRTT-VOYAGE/docker-ghost-template](https://github.com/TRTT-VOYAGE/docker-ghost-template) · Public
+76. [TRTT-VOYAGE/docker-nuke](https://github.com/TRTT-VOYAGE/docker-nuke) · Public
+77. [TRTT-VOYAGE/docs](https://github.com/TRTT-VOYAGE/docs) · Public
+78. [TRTT-VOYAGE/dotfiles](https://github.com/TRTT-VOYAGE/dotfiles) · Public
+79. [TRTT-VOYAGE/DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) · Public
+80. [TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) · Public
+81. [TRTT-VOYAGE/dsh-our-free-model](https://github.com/TRTT-VOYAGE/dsh-our-free-model) · Public
+82. [TRTT-VOYAGE/ECC](https://github.com/TRTT-VOYAGE/ECC) · Public
+83. [TRTT-VOYAGE/edgetunnel](https://github.com/TRTT-VOYAGE/edgetunnel) · Public
+84. [TRTT-VOYAGE/element-bend-libs](https://github.com/TRTT-VOYAGE/element-bend-libs) · Public
+85. [TRTT-VOYAGE/enums](https://github.com/TRTT-VOYAGE/enums) · Public
+86. [TRTT-VOYAGE/ExData_Plotting1](https://github.com/TRTT-VOYAGE/ExData_Plotting1) · Public
+87. [TRTT-VOYAGE/financial-services](https://github.com/TRTT-VOYAGE/financial-services) · Public
+88. [TRTT-VOYAGE/firecrawl](https://github.com/TRTT-VOYAGE/firecrawl) · Public
+89. [TRTT-VOYAGE/flirextractor](https://github.com/TRTT-VOYAGE/flirextractor) · Public
+90. [TRTT-VOYAGE/flutter](https://github.com/TRTT-VOYAGE/flutter) · Public
+91. [TRTT-VOYAGE/flutter_login_ui](https://github.com/TRTT-VOYAGE/flutter_login_ui) · Public
+92. [TRTT-VOYAGE/framework](https://github.com/TRTT-VOYAGE/framework) · Public
+93. [TRTT-VOYAGE/free-nextjs-admin-dashboard](https://github.com/TRTT-VOYAGE/free-nextjs-admin-dashboard) · Public
+94. [TRTT-VOYAGE/free-programming-books](https://github.com/TRTT-VOYAGE/free-programming-books) · Public
+95. [TRTT-VOYAGE/free-programming-books-zh_CN](https://github.com/TRTT-VOYAGE/free-programming-books-zh_CN) · Public
+96. [TRTT-VOYAGE/freeCodeCamp](https://github.com/TRTT-VOYAGE/freeCodeCamp) · Public
+97. [TRTT-VOYAGE/freeradius-server](https://github.com/TRTT-VOYAGE/freeradius-server) · Public
+98. [TRTT-VOYAGE/gatherpress](https://github.com/TRTT-VOYAGE/gatherpress) · Public
+99. [TRTT-VOYAGE/generative-ai-for-beginners](https://github.com/TRTT-VOYAGE/generative-ai-for-beginners) · Public
+100. [TRTT-VOYAGE/genomic-read-matching](https://github.com/TRTT-VOYAGE/genomic-read-matching) · Public
+101. [TRTT-VOYAGE/Ghost-Downloader-3](https://github.com/TRTT-VOYAGE/Ghost-Downloader-3) · Public
+102. [TRTT-VOYAGE/git](https://github.com/TRTT-VOYAGE/git) · Public
+103. [TRTT-VOYAGE/github-readme-stats](https://github.com/TRTT-VOYAGE/github-readme-stats) · Public
+104. [TRTT-VOYAGE/gitignore](https://github.com/TRTT-VOYAGE/gitignore) · Public
+105. [TRTT-VOYAGE/hallmark](https://github.com/TRTT-VOYAGE/hallmark) · Public
+106. [TRTT-VOYAGE/herb](https://github.com/TRTT-VOYAGE/herb) · Public
+107. [TRTT-VOYAGE/hermes-agent](https://github.com/TRTT-VOYAGE/hermes-agent) · Public
+108. [TRTT-VOYAGE/HTMLpaper](https://github.com/TRTT-VOYAGE/HTMLpaper) · Public
+109. [TRTT-VOYAGE/immers](https://github.com/TRTT-VOYAGE/immers) · Public
+110. [TRTT-VOYAGE/impeccable](https://github.com/TRTT-VOYAGE/impeccable) · Public
+111. [TRTT-VOYAGE/instagram-agent-skill](https://github.com/TRTT-VOYAGE/instagram-agent-skill) · Public
+112. [TRTT-VOYAGE/ipaddr](https://github.com/TRTT-VOYAGE/ipaddr) · Public
+113. [TRTT-VOYAGE/IPSender](https://github.com/TRTT-VOYAGE/IPSender) · Public
+114. [TRTT-VOYAGE/it-cert-automation-practice](https://github.com/TRTT-VOYAGE/it-cert-automation-practice) · Public
+115. [TRTT-VOYAGE/JavaGuide](https://github.com/TRTT-VOYAGE/JavaGuide) · Public
+116. [TRTT-VOYAGE/javascript-algorithms](https://github.com/TRTT-VOYAGE/javascript-algorithms) · Public
+117. [TRTT-VOYAGE/javascript-exercises](https://github.com/TRTT-VOYAGE/javascript-exercises) · Public
+118. [TRTT-VOYAGE/JavaScript30](https://github.com/TRTT-VOYAGE/JavaScript30) · Public
+119. [TRTT-VOYAGE/jbbmo-Introduction-to-Git-and-GitHub](https://github.com/TRTT-VOYAGE/jbbmo-Introduction-to-Git-and-GitHub) · Public
+120. [TRTT-VOYAGE/jekyll-now](https://github.com/TRTT-VOYAGE/jekyll-now) · Public
+121. [TRTT-VOYAGE/kickstart.nvim](https://github.com/TRTT-VOYAGE/kickstart.nvim) · Public
+122. [TRTT-VOYAGE/kubernetes](https://github.com/TRTT-VOYAGE/kubernetes) · Public
+123. [TRTT-VOYAGE/kubevirt](https://github.com/TRTT-VOYAGE/kubevirt) · Public
+124. [TRTT-VOYAGE/last30days-skill](https://github.com/TRTT-VOYAGE/last30days-skill) · Public
+125. [TRTT-VOYAGE/lecture-reference](https://github.com/TRTT-VOYAGE/lecture-reference) · Public
+126. [TRTT-VOYAGE/LibreTV](https://github.com/TRTT-VOYAGE/LibreTV) · Public
+127. [TRTT-VOYAGE/linkedom](https://github.com/TRTT-VOYAGE/linkedom) · Public
+128. [TRTT-VOYAGE/linux](https://github.com/TRTT-VOYAGE/linux) · Public
+129. [TRTT-VOYAGE/llm-usage-bar](https://github.com/TRTT-VOYAGE/llm-usage-bar) · Public
+130. [TRTT-VOYAGE/lubanovic-python](https://github.com/TRTT-VOYAGE/lubanovic-python) · Public
+131. [TRTT-VOYAGE/machine-learning](https://github.com/TRTT-VOYAGE/machine-learning) · Public
+132. [TRTT-VOYAGE/machine-learning-for-software-engineers](https://github.com/TRTT-VOYAGE/machine-learning-for-software-engineers) · Public
+133. [TRTT-VOYAGE/magpie](https://github.com/TRTT-VOYAGE/magpie) · Public
+134. [TRTT-VOYAGE/mall](https://github.com/TRTT-VOYAGE/mall) · Public
+135. [TRTT-VOYAGE/markdown-core](https://github.com/TRTT-VOYAGE/markdown-core) · Public
+136. [TRTT-VOYAGE/material-ui](https://github.com/TRTT-VOYAGE/material-ui) · Public
+137. [TRTT-VOYAGE/mermaid](https://github.com/TRTT-VOYAGE/mermaid) · Public
+138. [TRTT-VOYAGE/mermaid-v13](https://github.com/TRTT-VOYAGE/mermaid-v13) · Public
+139. [TRTT-VOYAGE/minimind](https://github.com/TRTT-VOYAGE/minimind) · Public
+140. [TRTT-VOYAGE/models](https://github.com/TRTT-VOYAGE/models) · Public
+141. [TRTT-VOYAGE/MoonTV](https://github.com/TRTT-VOYAGE/MoonTV) · Public
+142. [TRTT-VOYAGE/n8n](https://github.com/TRTT-VOYAGE/n8n) · Public
+143. [TRTT-VOYAGE/nanoclaw](https://github.com/TRTT-VOYAGE/nanoclaw) · Public
+144. [TRTT-VOYAGE/newspaper-bot-tg](https://github.com/TRTT-VOYAGE/newspaper-bot-tg) · Public
+145. [TRTT-VOYAGE/next.js](https://github.com/TRTT-VOYAGE/next.js) · Public
+146. [TRTT-VOYAGE/NextChat](https://github.com/TRTT-VOYAGE/NextChat) · Public
+147. [TRTT-VOYAGE/nginx](https://github.com/TRTT-VOYAGE/nginx) · Public
+148. [TRTT-VOYAGE/node](https://github.com/TRTT-VOYAGE/node) · Public
+149. [TRTT-VOYAGE/octocat.github.io](https://github.com/TRTT-VOYAGE/octocat.github.io) · Public
+150. [TRTT-VOYAGE/odoo](https://github.com/TRTT-VOYAGE/odoo) · Public
+151. [TRTT-VOYAGE/ollama](https://github.com/TRTT-VOYAGE/ollama) · Public
+152. [TRTT-VOYAGE/open-design](https://github.com/TRTT-VOYAGE/open-design) · Public
+153. [TRTT-VOYAGE/openclaw](https://github.com/TRTT-VOYAGE/openclaw) · Public
+154. [TRTT-VOYAGE/opencode](https://github.com/TRTT-VOYAGE/opencode) · Public
+155. [TRTT-VOYAGE/opencv](https://github.com/TRTT-VOYAGE/opencv) · Public
+156. [TRTT-VOYAGE/OpenMausBot](https://github.com/TRTT-VOYAGE/OpenMausBot) · Public
+157. [TRTT-VOYAGE/opensre](https://github.com/TRTT-VOYAGE/opensre) · Public
+158. [TRTT-VOYAGE/openvino](https://github.com/TRTT-VOYAGE/openvino) · Public
+159. [TRTT-VOYAGE/paperclip](https://github.com/TRTT-VOYAGE/paperclip) · Public
+160. [TRTT-VOYAGE/patchwork](https://github.com/TRTT-VOYAGE/patchwork) · Public
+161. [TRTT-VOYAGE/plannotator](https://github.com/TRTT-VOYAGE/plannotator) · Public
+162. [TRTT-VOYAGE/plugins](https://github.com/TRTT-VOYAGE/plugins) · Public
+163. [TRTT-VOYAGE/pm-slop](https://github.com/TRTT-VOYAGE/pm-slop) · Public
+164. [TRTT-VOYAGE/posthog-js](https://github.com/TRTT-VOYAGE/posthog-js) · Public
+165. [TRTT-VOYAGE/practice-c](https://github.com/TRTT-VOYAGE/practice-c) · Public
+166. [TRTT-VOYAGE/practice-cpp](https://github.com/TRTT-VOYAGE/practice-cpp) · Public
+167. [TRTT-VOYAGE/practice-go](https://github.com/TRTT-VOYAGE/practice-go) · Public
+168. [TRTT-VOYAGE/practice-python](https://github.com/TRTT-VOYAGE/practice-python) · Public
+169. [TRTT-VOYAGE/Premium-blogger-templates](https://github.com/TRTT-VOYAGE/Premium-blogger-templates) · Public
+170. [TRTT-VOYAGE/pretender](https://github.com/TRTT-VOYAGE/pretender) · Public
+171. [TRTT-VOYAGE/prettier](https://github.com/TRTT-VOYAGE/prettier) · Public
+172. [TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) · Public
+173. [TRTT-VOYAGE/ProgrammingAssignment2](https://github.com/TRTT-VOYAGE/ProgrammingAssignment2) · Public
+174. [TRTT-VOYAGE/project-based-learning](https://github.com/TRTT-VOYAGE/project-based-learning) · Public
+175. [TRTT-VOYAGE/prompt-eng-interactive-tutorial](https://github.com/TRTT-VOYAGE/prompt-eng-interactive-tutorial) · Public
+176. [TRTT-VOYAGE/proot-distro](https://github.com/TRTT-VOYAGE/proot-distro) · Public
+177. [TRTT-VOYAGE/public-apis](https://github.com/TRTT-VOYAGE/public-apis) · Public
+178. [TRTT-VOYAGE/pwt](https://github.com/TRTT-VOYAGE/pwt) · Public
+179. [TRTT-VOYAGE/Python](https://github.com/TRTT-VOYAGE/Python) · Public
+180. [TRTT-VOYAGE/Python-100-Days](https://github.com/TRTT-VOYAGE/Python-100-Days) · Public
+181. [TRTT-VOYAGE/pytorch](https://github.com/TRTT-VOYAGE/pytorch) · Public
+182. [TRTT-VOYAGE/qmk_firmware](https://github.com/TRTT-VOYAGE/qmk_firmware) · Public
+183. [TRTT-VOYAGE/rails](https://github.com/TRTT-VOYAGE/rails) · Public
+184. [TRTT-VOYAGE/rails-jsdom](https://github.com/TRTT-VOYAGE/rails-jsdom) · Public
+185. [TRTT-VOYAGE/rea](https://github.com/TRTT-VOYAGE/rea) · Public
+186. [TRTT-VOYAGE/react](https://github.com/TRTT-VOYAGE/react) · Public
+187. [TRTT-VOYAGE/reactionview](https://github.com/TRTT-VOYAGE/reactionview) · Public
+188. [TRTT-VOYAGE/register](https://github.com/TRTT-VOYAGE/register) · Public
+189. [TRTT-VOYAGE/remark-mermaid-dataurl](https://github.com/TRTT-VOYAGE/remark-mermaid-dataurl) · Public
+190. [TRTT-VOYAGE/RepData_PeerAssessment1](https://github.com/TRTT-VOYAGE/RepData_PeerAssessment1) · Public
+191. [TRTT-VOYAGE/roundhouse](https://github.com/TRTT-VOYAGE/roundhouse) · Public
+192. [TRTT-VOYAGE/saas-starter](https://github.com/TRTT-VOYAGE/saas-starter) · Public
+193. [TRTT-VOYAGE/scikit-learn](https://github.com/TRTT-VOYAGE/scikit-learn) · Public
+194. [TRTT-VOYAGE/ScrewFast](https://github.com/TRTT-VOYAGE/ScrewFast) · Public
+195. [TRTT-VOYAGE/security-audit-skill](https://github.com/TRTT-VOYAGE/security-audit-skill) · Public
+196. [TRTT-VOYAGE/sentiment-classifier-service](https://github.com/TRTT-VOYAGE/sentiment-classifier-service) · Public
+197. [TRTT-VOYAGE/sherlock](https://github.com/TRTT-VOYAGE/sherlock) · Public
+198. [TRTT-VOYAGE/simple-java-maven-app](https://github.com/TRTT-VOYAGE/simple-java-maven-app) · Public
+199. [TRTT-VOYAGE/skills](https://github.com/TRTT-VOYAGE/skills) · Public
+200. [TRTT-VOYAGE/SmartThingsPublic](https://github.com/TRTT-VOYAGE/SmartThingsPublic) · Public
+201. [TRTT-VOYAGE/solid_cable](https://github.com/TRTT-VOYAGE/solid_cable) · Public
+202. [TRTT-VOYAGE/SoulPlayer](https://github.com/TRTT-VOYAGE/SoulPlayer) · Public
+203. [TRTT-VOYAGE/spark](https://github.com/TRTT-VOYAGE/spark) · Public
+204. [TRTT-VOYAGE/spring-boot](https://github.com/TRTT-VOYAGE/spring-boot) · Public
+205. [TRTT-VOYAGE/spring-framework](https://github.com/TRTT-VOYAGE/spring-framework) · Public
+206. [TRTT-VOYAGE/spring-petclinic](https://github.com/TRTT-VOYAGE/spring-petclinic) · Public
+207. [TRTT-VOYAGE/stable-diffusion-webui](https://github.com/TRTT-VOYAGE/stable-diffusion-webui) · Public
+208. [TRTT-VOYAGE/startbootstrap-agency](https://github.com/TRTT-VOYAGE/startbootstrap-agency) · Public
+209. [TRTT-VOYAGE/stimulus](https://github.com/TRTT-VOYAGE/stimulus) · Public
+210. [TRTT-VOYAGE/stitch-skills](https://github.com/TRTT-VOYAGE/stitch-skills) · Public
+211. [TRTT-VOYAGE/superpowers](https://github.com/TRTT-VOYAGE/superpowers) · Public
+212. [TRTT-VOYAGE/swot](https://github.com/TRTT-VOYAGE/swot) · Public
+213. [TRTT-VOYAGE/system-design-primer](https://github.com/TRTT-VOYAGE/system-design-primer) · Public
+214. [TRTT-VOYAGE/system-prompts-and-models-of-ai-tools](https://github.com/TRTT-VOYAGE/system-prompts-and-models-of-ai-tools) · Public
+215. [TRTT-VOYAGE/t3code](https://github.com/TRTT-VOYAGE/t3code) · Public
+216. [TRTT-VOYAGE/tailwind-nextjs-starter-blog](https://github.com/TRTT-VOYAGE/tailwind-nextjs-starter-blog) · Public
+217. [TRTT-VOYAGE/tailwindcss](https://github.com/TRTT-VOYAGE/tailwindcss) · Public
+218. [TRTT-VOYAGE/tauri](https://github.com/TRTT-VOYAGE/tauri) · Public
+219. [TRTT-VOYAGE/tenancy](https://github.com/TRTT-VOYAGE/tenancy) · Public
+220. [TRTT-VOYAGE/tensorflow](https://github.com/TRTT-VOYAGE/tensorflow) · Public
+221. [TRTT-VOYAGE/termux-app](https://github.com/TRTT-VOYAGE/termux-app) · Public
+222. [TRTT-VOYAGE/termux-boot](https://github.com/TRTT-VOYAGE/termux-boot) · Public
+223. [TRTT-VOYAGE/termux-packages](https://github.com/TRTT-VOYAGE/termux-packages) · Public
+224. [TRTT-VOYAGE/termux-tools](https://github.com/TRTT-VOYAGE/termux-tools) · Public
+225. [TRTT-VOYAGE/termux.github.io](https://github.com/TRTT-VOYAGE/termux.github.io) · Public
+226. [TRTT-VOYAGE/text-to-diagram-site](https://github.com/TRTT-VOYAGE/text-to-diagram-site) · Public
+227. [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules) · Public
+228. [TRTT-VOYAGE/three.js](https://github.com/TRTT-VOYAGE/three.js) · Public
+229. [TRTT-VOYAGE/transformers](https://github.com/TRTT-VOYAGE/transformers) · Public
+230. [TRTT-VOYAGE/TRTT-50-Projects](https://github.com/TRTT-VOYAGE/TRTT-50-Projects) · Public
+231. [TRTT-VOYAGE/TRTT-AI-Apps](https://github.com/TRTT-VOYAGE/TRTT-AI-Apps) · Public
+232. [TRTT-VOYAGE/Trtt-frok-from-skill](https://github.com/TRTT-VOYAGE/Trtt-frok-from-skill) · Public
+233. [TRTT-VOYAGE/TRTT-GSTACK](https://github.com/TRTT-VOYAGE/TRTT-GSTACK) · Public
+234. [TRTT-VOYAGE/TRTT-LANGCHIAN](https://github.com/TRTT-VOYAGE/TRTT-LANGCHIAN) · Public
+235. [TRTT-VOYAGE/TRTT-OS](https://github.com/TRTT-VOYAGE/TRTT-OS) · Public
+236. [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) · Public
+237. [TRTT-VOYAGE/TRTT-README](https://github.com/TRTT-VOYAGE/TRTT-README) · Public
+238. [TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) · **PRIVATE — Owner access only**
+239. [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) · Public
+240. [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) · **PRIVATE — Owner access only**
+241. [TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE) · **PRIVATE — Owner access only**
+242. [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) · Public
+243. [TRTT-VOYAGE/TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) · Public
+244. [TRTT-VOYAGE/tutorials](https://github.com/TRTT-VOYAGE/tutorials) · Public
+245. [TRTT-VOYAGE/undici](https://github.com/TRTT-VOYAGE/undici) · Public
+246. [TRTT-VOYAGE/varar](https://github.com/TRTT-VOYAGE/varar) · Public
+247. [TRTT-VOYAGE/vscode](https://github.com/TRTT-VOYAGE/vscode) · Public
+248. [TRTT-VOYAGE/vue](https://github.com/TRTT-VOYAGE/vue) · Public
+249. [TRTT-VOYAGE/vue-element-admin](https://github.com/TRTT-VOYAGE/vue-element-admin) · Public
+250. [TRTT-VOYAGE/websites](https://github.com/TRTT-VOYAGE/websites) · Public
+251. [TRTT-VOYAGE/You-Dont-Know-JS](https://github.com/TRTT-VOYAGE/You-Dont-Know-JS) · Public
+
+</details>
+
+**Directory integrity checks at generation:** 251 records · 251 unique repository IDs · 251 unique canonical names · TheRules repository ID `1487013965` appears exactly once.
+
 
 <div align="center">
 
