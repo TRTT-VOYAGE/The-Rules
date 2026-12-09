@@ -178,3 +178,20 @@ h1 {
     scroll-behavior: auto !important;
   }
 }
+
+
+.conductor-line {
+  margin: 0.8rem 0 0;
+  color: var(--gold);
+  font-size: clamp(0.72rem, 1.15vw, 0.9rem);
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .conductor-line {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+  }
+}
