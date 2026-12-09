@@ -1,7 +1,7 @@
 # Documenso Adoption Plan — PLAN ONLY
 
-**Owner:** Abu Taher  
-**Project:** TRTT Voyage / TheRules  
+**Owner:** Abu Taher
+**Project:** TRTT Voyage / TheRules
 **Status:** PLAN ONLY — no signing instance, account, API key, certificate, integration, or production code is created or changed.
 
 ## Goal

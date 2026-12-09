@@ -1,7 +1,7 @@
 # Tiptap Adoption Plan — PLAN ONLY
 
-**Owner:** Abu Taher  
-**Project:** TRTT Voyage / TheRules  
+**Owner:** Abu Taher
+**Project:** TRTT Voyage / TheRules
 **Status:** PLAN ONLY — no editor package, account, cloud service, document store, or production code is installed or changed.
 
 ## Goal

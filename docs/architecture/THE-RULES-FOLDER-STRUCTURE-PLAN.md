@@ -1,9 +1,11 @@
+> **Historical planning note (2026-12-09):** This Vanilla-only proposal is retained as planning history and is superseded by the later Owner-approved incremental Next.js direction in `HOME-PAGE-APP-TSX-PLAN.md`. The existing Vanilla website remains intact and live; the Next.js Hero is isolated to its approved feature branch. This note does not authorize a full migration.
+
 # TheRules Website Folder Structure — Plan Only
 
-**Owner:** Abu Taher / TRTT Voyage  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** PLAN ONLY · NOT IMPLEMENTED  
-**Architecture:** Vanilla HTML + CSS + JavaScript  
+**Owner:** Abu Taher / TRTT Voyage
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Status:** PLAN ONLY · NOT IMPLEMENTED
+**Architecture:** Vanilla HTML + CSS + JavaScript
 **Approval flow:** Owner approves plan → test design and checks → Owner approves tests → implementation → QA/read-back → Owner review and merge.
 
 ## 1. Architecture decision

@@ -1,7 +1,7 @@
 # Penpot Adoption Plan — PLAN ONLY
 
-**Owner:** Abu Taher  
-**Project:** TRTT Voyage / TheRules  
+**Owner:** Abu Taher
+**Project:** TRTT Voyage / TheRules
 **Status:** PLAN ONLY — no Penpot workspace, account, server, design file, API token, or application code is created or changed by this document.
 
 ## Goal

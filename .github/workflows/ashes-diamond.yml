@@ -27,4 +27,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run plan-first and test-first gate tests
-        run: python -m unittest discover -s ashes-diamond/tests -v
+        run: PYTHONPATH=ashes-diamond python -m unittest discover -s ashes-diamond/tests -v

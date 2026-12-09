@@ -1,7 +1,7 @@
 # Coolify Adoption Plan — PLAN ONLY
 
-**Owner:** Abu Taher  
-**Project:** TRTT Voyage / DR-DK SOVEREIGN AI OS  
+**Owner:** Abu Taher
+**Project:** TRTT Voyage / DR-DK SOVEREIGN AI OS
 **Status:** PLAN ONLY — no installation, server connection, deployment, or application code changes are authorized by this document.
 
 ## Goal
