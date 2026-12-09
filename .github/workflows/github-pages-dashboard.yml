@@ -30,7 +30,7 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: \${{ github.event.pull_request.head.sha || github.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 1
       - name: Validate JavaScript
         run: |
@@ -38,8 +38,8 @@ jobs:
           node --check site/assets/dashboard.js
       - name: Generate fresh GitHub account and PR data
         env:
-          GITHUB_TOKEN: \${{ github.token }}
-          PROFILE_READ_TOKEN: \${{ secrets.PROFILE_READ_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
           GITHUB_ACCOUNT_LOGIN: TRTT-VOYAGE
           GITHUB_REPOSITORY: TRTT-VOYAGE/TheRules
           OUTPUT_FILE: site/data/dashboard.json
@@ -67,7 +67,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: \${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }}
     permissions:
       pages: write
       id-token: write
