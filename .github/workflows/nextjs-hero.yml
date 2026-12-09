@@ -1,0 +1,39 @@
+name: Next.js Hero QA
+
+on:
+  pull_request:
+    paths:
+      - "app/**"
+      - "public/hero-rules.webp"
+      - "package.json"
+      - "tsconfig.json"
+      - "next.config.mjs"
+      - "next-env.d.ts"
+      - "scripts/verify-hero.mjs"
+      - ".github/workflows/nextjs-hero.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nextjs-hero-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  hero:
+    name: Hero source checks and production build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - name: Install pinned dependencies
+        run: npm install --no-audit --no-fund
+      - name: Verify Hero scope and required assets
+        run: npm run verify:hero
+      - name: Build Next.js app
+        run: npm run build
