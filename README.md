@@ -213,15 +213,24 @@ Each Skill should be independently documented, versioned and tested. A Skill is 
 
 ## 👑 TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel
 
-**CEO: ABU TAHER · CONSTITUTION: THE RULES · QA: PASS / FAIL GATE**
+**CEO = ABU TAHER · GSTACK = WORKER · THE RULES = CONSTITUTION**
 
 GSTACK is TRTT Voyage's original owner-governed AI execution framework. It is inspired only by the broad concept of structured AI roles and repeatable engineering workflows; it does not copy another project's source, prompts, command names or internal design.
 
-- **CEO — ABU TAHER:** final project authority, scope decisions and merge/release approval.
-- **THE RULES:** mandatory constitution for truth, evidence, respect, licensing, privacy, free-first and least privilege.
-- **QA — PASS / FAIL Gate:** checks actual test evidence and blocks unsupported PASS claims. QA cannot merge or deploy.
+> **LOCKED AUTHORITY RULE — CEO = ABU TAHER, GSTACK = WORKER.** Abu Taher is the one and only CEO and BOSS. GSTACK is an AI worker only. GSTACK must never become, impersonate, replace or act as CEO; must never make CEO decisions, claim CEO authority, or override the Owner. Abu Taher alone decides priorities, approves scope changes, authorizes sensitive actions, and chooses whether to merge, release or deploy. GSTACK may analyze, recommend, implement, test, review and prepare PRs within the approved scope. No merge, branch deletion, paid commitment or production-impacting action without explicit Owner authorization.
 
-**Execution:** Intake → CEO Brief → Rules Check → Build → QA Gate → Owner Review → Release Verify.
+**GSTACK's seven approved Worker roles:**
+1. **Technical Architect** — architecture, interfaces, dependencies and technical trade-offs.
+2. **Engineering Lead** — scoped implementation planning, code quality and maintainability.
+3. **QA Engineer** — tests, regression checks and evidence-based PASS / FAIL / NOT TESTED / BLOCKED reporting.
+4. **Security Reviewer** — least privilege, privacy, secrets, threat review and secure defaults.
+5. **GitOps Engineer** — feature branches, commits, CI evidence, diffs and PR preparation; never self-merges.
+6. **Product Strategist** — options, user value, prioritization proposals and measurable acceptance criteria; Owner decides.
+7. **TheRules Guardian** — checks truth, evidence, respect, licensing, free-first and policy compliance; cannot override higher-priority safety or platform rules.
+
+These are Worker responsibilities, not executive authority. **CEO decisions remain exclusively with ABU TAHER.**
+
+**Execution:** Intake → Owner Direction → Rules Check → Build → QA Gate → Owner Review → Owner-Authorized Release Verify.
 
 [**Open the GSTACK implementation and usage guide →**](gstack/README.md)
 
