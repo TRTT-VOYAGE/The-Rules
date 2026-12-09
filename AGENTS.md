@@ -17,3 +17,12 @@ Before changing code, read this file and the relevant project rules in `README.m
 - No paid dependencies, external services or unnecessary packages.
 - Use feature branches and PRs; Owner merges.
 - Report PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED accurately.
+
+
+## Current Owner Memory Reference
+
+Before substantive work, also read `docs/OWNER-MEMORY-AND-GITHUB-RULES.md`.
+- Abu Taher is the human Owner; AI agents are workers and prepare PRs. Owner reviews and merges.
+- Current trigger freeze is T-0 through T-99 only; this supersedes older conflicting trigger-count proposals.
+- Keep TheRules on Vanilla HTML + CSS + JavaScript. Follow the required UI/UX and Ponytail skills above.
+- Keep private personal data and secrets out of public content. Report only evidence-backed statuses.
