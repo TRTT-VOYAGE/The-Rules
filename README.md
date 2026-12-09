@@ -8,7 +8,7 @@
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
-[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
+[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 
 </div>
 
@@ -137,6 +137,59 @@ Never commit API keys, passwords, private tokens or credentials. Use approved se
 **Access boundary:** Users call approved APIs; backend services perform narrowly authorized database operations. No browser receives a privileged database credential.
 
 **Verification status must be explicit:** PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, or TODO. A configuration check is not a substitute for an authenticated end-to-end test.
+
+
+## 🤖 DR-DK Agent Engine
+
+> **Architecture proposal — not a claim that autonomous execution is already deployed.** The goal is to give DR-DK SOVEREIGN AI OS a reusable, governed Agent Skills system inspired by modern agent-engineering practices: plan, implement, test, review, deploy and verify with inspectable evidence.
+
+![DR-DK Agent Engine — governed Plan, Code, Test, Review, Deploy and Verify workflow](assets/architecture/drdk-agent-engine.svg)
+
+### Agent workflow
+
+1. **Plan:** inspect the current repository and TheRules, define scope, dependencies, risks and acceptance criteria.
+2. **Code:** create a feature branch and implement the smallest complete change; preserve existing work and provenance.
+3. **Test:** run relevant automated and manual checks; report exact commands, outputs and coverage gaps.
+4. **Review:** inspect the diff, security boundaries, licensing, maintainability and policy compliance; prepare one coordinated PR.
+5. **Deploy:** deploy only through an approved workflow and only after the required Owner authorization. Production-impacting actions must never be silently inferred from a request to prepare code.
+6. **Verify:** check the actual deployed service, health and user-facing behavior; document rollback/recovery options and unresolved limitations.
+
+### Reusable Skill catalogue
+
+| Skill | Responsibility |
+|---|---|
+| `drdk-plan` | Requirements, architecture, acceptance criteria and dependency map |
+| `drdk-code` | Scoped implementation, feature branches and provenance |
+| `drdk-test` | Automated tests, regression checks and test evidence |
+| `drdk-review` | Diff review, security, licensing and quality gates |
+| `drdk-deploy` | Approved, auditable deployment workflow |
+| `drdk-verify` | Live health checks, behavior verification and rollback readiness |
+| `drdk-gitops` | Orchestrates the lifecycle while enforcing the other Skills and Owner gates |
+
+Each Skill should be independently documented, versioned and tested. A Skill is not considered operational merely because its instruction file exists; its tools, permissions, tests and failure behavior must be verified in the target runtime.
+
+### Non-negotiable execution gates
+
+- **Owner control:** the Owner retains project direction, merge authority and approval for sensitive or production-impacting actions. The Agent prepares PRs; it does not merge them without explicit authorization.
+- **Free-first:** prefer no-cost tools and plans; disclose any unavoidable cost before taking action.
+- **Least privilege:** never expose credentials, bypass access controls or grant broad permissions for convenience.
+- **Truthful status:** use PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED or TODO only when the evidence supports the label.
+- **Evidence ledger:** record repository, branch, commit, changed files, exact tests, CI run, review result, deployment target and live verification result.
+- **Safe failure:** stop on missing authorization, unclear scope, secret exposure, destructive operations, failed quality gates or unverified deployment prerequisites.
+- **No false autonomy:** tool availability, generated plans and green CI do not prove production deployment or end-to-end success.
+
+### Lifecycle evidence contract
+
+| Stage | Minimum evidence before advancing |
+|---|---|
+| Plan | Scope, acceptance criteria, risk and dependency notes |
+| Code | Feature branch, commit and changed-file list |
+| Test | Exact test commands and actual results |
+| Review | Diff inspected, policy/security findings and PR link |
+| Deploy | Explicit authorization, target and deployment record |
+| Verify | Live endpoint/health evidence, behavior check and known gaps |
+
+**Current status:** Architecture documented; reusable Skills and end-to-end orchestration are **NOT IMPLEMENTED / NOT VERIFIED** until separately built and tested in the chosen execution environment.
 
 
 ### Supabase Cloud Memory — Operational Reference
