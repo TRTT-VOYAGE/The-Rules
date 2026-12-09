@@ -117,6 +117,28 @@ Never push governed changes directly to `main`, silently replace existing work, 
 
 Never commit API keys, passwords, private tokens or credentials. Use approved secret storage and least-privilege permissions. Protect private user data, validate external input, review dependencies and security alerts, and document known risks. Never claim a security audit unless it was actually performed.
 
+#### Supabase & Database Access Governance
+
+**Security principle: DEFAULT DENY • LEAST PRIVILEGE • API-ONLY DATABASE ACCESS**
+
+1. Ordinary users must never receive direct database access. Users access only approved application APIs and permitted operations.
+2. Enable Row Level Security (RLS) on every table containing protected data; verify grants as well as policies.
+3. Never expose Supabase service_role keys, secret keys, database passwords, or privileged credentials in browsers, frontend bundles, public repositories, logs, or client applications.
+4. Use publishable keys only in public clients. Store privileged credentials in approved server-side secret storage.
+5. Verify user identity and authorization server-side before every privileged operation. Authentication alone does not grant authorization.
+6. Apply explicit owner, role, and tenant authorization checks. Enforce tenant isolation on every query and mutation before enabling multi-tenant access.
+7. Restrict privileged database functions to the minimum required backend role; validate inputs and use safe, fixed search paths for SECURITY DEFINER functions.
+8. Keep audit logs and version history for sensitive data changes. Define backup, recovery, retention, and incident-response procedures.
+9. Use passwordless authentication where appropriate. Enable leaked-password protection when password authentication is offered and the project plan supports it.
+10. Configure CORS to trusted application origins, but never treat CORS as authentication or authorization.
+11. Test denied anonymous access, denied unauthorized-user access, allowed owner operations, cross-tenant isolation, and recovery before declaring production readiness.
+12. Record the exact project, migration, security-advisor findings, test evidence, and unresolved limitations. Never claim zero risk or a complete security audit without evidence.
+
+**Access boundary:** Users call approved APIs; backend services perform narrowly authorized database operations. No browser receives a privileged database credential.
+
+**Verification status must be explicit:** PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, or TODO. A configuration check is not a substitute for an authenticated end-to-end test.
+
+
 ### 9. ❤️ Ethical Business & User Respect
 
 No deceptive pricing, hidden charges, fake reviews, misleading affiliate promotion or exploitation of poor/vulnerable people. Explain data collection honestly, respect privacy and consent, make support and limitations understandable, and treat criticism respectfully. A successful business must not depend on cheating people.
