@@ -8,7 +8,7 @@
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
-[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
+[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 
 </div>
 
@@ -114,6 +114,24 @@ Every governed code change follows this sequence:
 Never push governed changes directly to `main`, silently replace existing work, or delete/overwrite important files without explicit authorization. AI may prepare a PR; the Owner decides whether to merge.
 
 ### 8. 🔐 Security & Privacy
+
+#### 🛡️ Security Center
+
+![TRTT Voyage Security Center — private reporting, least privilege, dependency and code security](assets/security/trtt-voyage-security-center.svg)
+
+**Repository security hub:** [Open GitHub Security](https://github.com/TRTT-VOYAGE/TheRules/security) · [Security Policy](SECURITY.md) · [Report a vulnerability privately](https://github.com/TRTT-VOYAGE/TheRules/security/advisories/new)
+
+| Security area | Policy / evidence | Current status |
+|---|---|---|
+| Vulnerability disclosure | Follow [SECURITY.md](SECURITY.md); use GitHub private reporting when enabled | **POLICY PRESENT · FEATURE NOT VERIFIED** |
+| Secret protection | Never commit passwords, tokens, private keys or production credentials | **REQUIRED** |
+| Dependency security | Review dependency alerts and update vulnerable dependencies safely | **REVIEW REQUIRED** |
+| Code scanning | Use supported code-scanning checks where configured and available | **NOT VERIFIED** |
+| Actions hardening | Least privilege, reviewed immutable Action SHAs, protected deployment permissions | **POLICY DOCUMENTED** |
+| Database / Supabase | Default deny, private schema, server-side authorization, no privileged browser keys | **POLICY DOCUMENTED** |
+| Incident response | Private report, assess impact, mitigate, verify, then coordinate disclosure | **PROCESS DOCUMENTED** |
+
+**Important truth boundary:** This README section and the SVG document the security process; they do not enable GitHub security settings, prove that Dependabot or CodeQL is active, or constitute a security audit. Feature availability depends on repository settings, GitHub plan and repository configuration. Check the live [Security page](https://github.com/TRTT-VOYAGE/TheRules/security) for actual feature status.
 
 Never commit API keys, passwords, private tokens or credentials. Use approved secret storage and least-privilege permissions. Protect private user data, validate external input, review dependencies and security alerts, and document known risks. Never claim a security audit unless it was actually performed.
 
