@@ -1,5 +1,3 @@
-![TRTT VOYAGE — The Rules](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/TheRules.webp)
-
 <div align="center">
 
 <img src="TheRules.webp" alt="The Rules — TRTT Voyage" width="100%">
