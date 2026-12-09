@@ -20,6 +20,7 @@
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
+[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 [Orchestration](#-dr-dk-orchestration--checkmate-governance) · [Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Anthropic Skills](#-anthropic-official-agent-skills) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Human-First Engineering](docs/HUMAN-FIRST-ENGINEERING.md) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 
 </div>
@@ -316,6 +317,43 @@ Each Skill should be independently documented, versioned and tested. A Skill is 
 
 **Current status:** Architecture documented; reusable Skills and end-to-end orchestration are **NOT IMPLEMENTED / NOT VERIFIED** until separately built and tested in the chosen execution environment.
 
+
+
+## 👑 TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel
+
+**CEO = ABU TAHER · GSTACK = WORKER · THE RULES = CONSTITUTION**
+
+GSTACK is TRTT Voyage's original owner-governed AI execution framework. It is inspired only by the broad concept of structured AI roles and repeatable engineering workflows; it does not copy another project's source, prompts, command names or internal design.
+
+> **LOCKED AUTHORITY RULE — CEO = ABU TAHER, GSTACK = WORKER.** Abu Taher is the one and only CEO and BOSS. GSTACK is an AI worker only. GSTACK must never become, impersonate, replace or act as CEO; must never make CEO decisions, claim CEO authority, or override the Owner. Abu Taher alone decides priorities, approves scope changes, authorizes sensitive actions, and chooses whether to merge, release or deploy. GSTACK may analyze, recommend, implement, test, review and prepare PRs within the approved scope. No merge, branch deletion, paid commitment or production-impacting action without explicit Owner authorization.
+
+**GSTACK's seven approved Worker roles:**
+1. **Technical Architect** — architecture, interfaces, dependencies and technical trade-offs.
+2. **Engineering Lead** — scoped implementation planning, code quality and maintainability.
+3. **QA Engineer** — tests, regression checks and evidence-based PASS / FAIL / NOT TESTED / BLOCKED reporting.
+4. **Security Reviewer** — least privilege, privacy, secrets, threat review and secure defaults.
+5. **GitOps Engineer** — feature branches, commits, CI evidence, diffs and PR preparation; never self-merges.
+6. **Product Strategist** — options, user value, prioritization proposals and measurable acceptance criteria; Owner decides.
+7. **TheRules Guardian** — checks truth, evidence, respect, licensing, free-first and policy compliance; cannot override higher-priority safety or platform rules.
+
+These are Worker responsibilities, not executive authority. **CEO decisions remain exclusively with ABU TAHER.**
+
+**Execution:** Intake → Owner Direction → Rules Check → Build → QA Gate → Owner Review → Owner-Authorized Release Verify.
+
+[**Open the GSTACK implementation and usage guide →**](gstack/README.md)
+
+### Current implementation status
+
+| Component | Status |
+|---|---|
+| CEO / THE RULES / QA role charters | **IMPLEMENTED IN FEATURE BRANCH** |
+| Evidence-based QA validator | **IMPLEMENTED IN FEATURE BRANCH** |
+| Standard-library unit tests | **IMPLEMENTED IN FEATURE BRANCH** |
+| Focused GitHub Actions workflow | **IMPLEMENTED IN FEATURE BRANCH · CI NOT YET VERIFIED** |
+| Autonomous agent runtime / external integrations | **NOT IMPLEMENTED** |
+| Default-branch activation | **WAITING FOR OWNER MERGE** |
+
+GSTACK does not override TheRules, grant permissions, authorize paid services, merge PRs or deploy production. A documentation file or green unit test alone is not proof of end-to-end operation.
 
 ### Supabase Cloud Memory — Operational Reference
 
