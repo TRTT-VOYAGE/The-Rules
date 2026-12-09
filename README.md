@@ -53,6 +53,18 @@
 <sub>PR counts are a separate repository-level metric, read from GitHub's Pull Requests API on 09 Dec 2026 while PR #26 is open. They are not the same as the account-wide contribution total and must not be added together. The PR ledger is refreshed by its companion workflow; this metadata does not prove code quality or production readiness.</sub>
 <!-- README-LIVE-METRICS:END -->
 
+## 🌐 Live TRTT-VOYAGE GitHub Account Dashboard
+
+<div align="center">
+
+[![TRTT-VOYAGE live GitHub account dashboard](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-dashboard/assets/dashboard/account-dashboard.svg)](https://github.com/TRTT-VOYAGE)
+
+**[Open GitHub Account](https://github.com/TRTT-VOYAGE) · [Dashboard source & refresh workflow](.github/workflows/account-dashboard.yml)**
+
+</div>
+
+<sub>Automatically regenerated from GitHub's public user and repository APIs every 15 minutes and published to the dedicated `live-dashboard` branch. Displays public repository count, public stars, public forks, followers, language mix, top repositories and recently updated repositories. Private repositories and private activity are intentionally excluded; this is a live public-account dashboard, not a claim about private account totals. GitHub image/CDN caching may delay visual refresh.</sub>
+
 ## 💎 The Vision
 
 Build one governed ecosystem where the Founder sets direction, the OS coordinates authorized work, GitHub preserves the source of truth, and every shipped result has evidence.
