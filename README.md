@@ -117,8 +117,29 @@ Never push governed changes directly to `main`, silently replace existing work, 
 
 Never commit API keys, passwords, private tokens or credentials. Use approved secret storage and least-privilege permissions. Protect private user data, validate external input, review dependencies and security alerts, and document known risks. Never claim a security audit unless it was actually performed.
 
-### 9. ❤️ Ethical Business & User Respect
+#### Supabase & Database Access Governance
 
+**Security principle: DEFAULT DENY • LEAST PRIVILEGE • API-ONLY DATABASE ACCESS**
+
+1. Ordinary users must never receive direct database access. Users access only approved application APIs and permitted operations.
+2. Enable Row Level Security (RLS) on every table containing protected data; verify grants as well as policies.
+3. Never expose Supabase service_role keys, secret keys, database passwords, or privileged credentials in browsers, frontend bundles, public repositories, logs, or client applications.
+4. Use publishable keys only in public clients. Store privileged credentials in approved server-side secret storage.
+5. Verify user identity and authorization server-side before every privileged operation. Authentication alone does not grant authorization.
+6. Apply explicit owner, role, and tenant authorization checks. Enforce tenant isolation on every query and mutation before enabling multi-tenant access.
+7. Restrict privileged database functions to the minimum required backend role; validate inputs and use safe, fixed search paths for SECURITY DEFINER functions.
+8. Keep audit logs and version history for sensitive data changes. Define backup, recovery, retention, and incident-response procedures.
+9. Use passwordless authentication where appropriate. Enable leaked-password protection when password authentication is offered and the project plan supports it.
+10. Configure CORS to trusted application origins, but never treat CORS as authentication or authorization.
+11. Test denied anonymous access, denied unauthorized-user access, allowed owner operations, cross-tenant isolation, and recovery before declaring production readiness.
+12. Record the exact project, migration, security-advisor findings, test evidence, and unresolved limitations. Never claim zero risk or a complete security audit without evidence.
+
+**Access boundary:** Users call approved APIs; backend services perform narrowly authorized database operations. No browser receives a privileged database credential.
+
+**Verification status must be explicit:** PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, or TODO. A configuration check is not a substitute for an authenticated end-to-end test.
+
+
+### 9. ❤️ Ethical Business & User Respect
 No deceptive pricing, hidden charges, fake reviews, misleading affiliate promotion or exploitation of poor/vulnerable people. Explain data collection honestly, respect privacy and consent, make support and limitations understandable, and treat criticism respectfully. A successful business must not depend on cheating people.
 
 ### 10. 🧪 Evidence & Quality Reporting
@@ -238,7 +259,6 @@ flowchart TB
 - A future tenant onboarding flow must use explicit authorization, tenant-scoped secrets, retention rules and deletion/export controls.
 - The 15-minute interval is a refresh target, not a guarantee of instantaneous display; GitHub API limits and image/CDN caches can delay updates.
 - This README describes the first tenant and an expansion-ready architecture. It does **not** claim that public multi-tenant signup, billing, customer authentication or a hosted SaaS control plane is already implemented.
-
 ### Workspace links
 
 **[OPEN THE GITHUB PAGES DASHBOARD](https://trtt-voyage.github.io/TheRules/)** · [Dashboard source](site/index.html) · [Pages deployment workflow](.github/workflows/github-pages-dashboard.yml)
@@ -357,8 +377,7 @@ flowchart TB
 Build one governed ecosystem where the Founder sets direction, the OS coordinates authorized work, GitHub preserves the source of truth, and every shipped result has evidence.
 
 ```mermaid
-flowchart TB
-  F["👑 FOUNDER · OWNER"] --> OS["DR-DK SOVEREIGN AI OS"]
+flowchart TB  F["👑 FOUNDER · OWNER"] --> OS["DR-DK SOVEREIGN AI OS"]
   OS --> GOV["RULES · POLICY · ORCHESTRATION"]
   GOV --> GH["GITHUB · SOURCE OF TRUTH"]
   GH --> R["REPOSITORY INVENTORY · 251 RECORDED"]
@@ -477,7 +496,6 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 - Never expose secrets, publish private diary content, or claim unverified results.
 - Every change records scope, changed files, risks, test evidence and rollback notes when relevant.
 - No blind fleet-wide edits. Audit first; onboard repositories in controlled waves.
-
 </details>
 
 ## 📚 Read the full rules
@@ -597,8 +615,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 92. [TRTT-VOYAGE/framework](https://github.com/TRTT-VOYAGE/framework) · Public
 93. [TRTT-VOYAGE/free-nextjs-admin-dashboard](https://github.com/TRTT-VOYAGE/free-nextjs-admin-dashboard) · Public
 94. [TRTT-VOYAGE/free-programming-books](https://github.com/TRTT-VOYAGE/free-programming-books) · Public
-95. [TRTT-VOYAGE/free-programming-books-zh_CN](https://github.com/TRTT-VOYAGE/free-programming-books-zh_CN) · Public
-96. [TRTT-VOYAGE/freeCodeCamp](https://github.com/TRTT-VOYAGE/freeCodeCamp) · Public
+95. [TRTT-VOYAGE/free-programming-books-zh_CN](https://github.com/TRTT-VOYAGE/free-programming-books-zh_CN) · Public96. [TRTT-VOYAGE/freeCodeCamp](https://github.com/TRTT-VOYAGE/freeCodeCamp) · Public
 97. [TRTT-VOYAGE/freeradius-server](https://github.com/TRTT-VOYAGE/freeradius-server) · Public
 98. [TRTT-VOYAGE/gatherpress](https://github.com/TRTT-VOYAGE/gatherpress) · Public
 99. [TRTT-VOYAGE/generative-ai-for-beginners](https://github.com/TRTT-VOYAGE/generative-ai-for-beginners) · Public
@@ -717,8 +734,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 212. [TRTT-VOYAGE/swot](https://github.com/TRTT-VOYAGE/swot) · Public
 213. [TRTT-VOYAGE/system-design-primer](https://github.com/TRTT-VOYAGE/system-design-primer) · Public
 214. [TRTT-VOYAGE/system-prompts-and-models-of-ai-tools](https://github.com/TRTT-VOYAGE/system-prompts-and-models-of-ai-tools) · Public
-215. [TRTT-VOYAGE/t3code](https://github.com/TRTT-VOYAGE/t3code) · Public
-216. [TRTT-VOYAGE/tailwind-nextjs-starter-blog](https://github.com/TRTT-VOYAGE/tailwind-nextjs-starter-blog) · Public
+215. [TRTT-VOYAGE/t3code](https://github.com/TRTT-VOYAGE/t3code) · Public216. [TRTT-VOYAGE/tailwind-nextjs-starter-blog](https://github.com/TRTT-VOYAGE/tailwind-nextjs-starter-blog) · Public
 217. [TRTT-VOYAGE/tailwindcss](https://github.com/TRTT-VOYAGE/tailwindcss) · Public
 218. [TRTT-VOYAGE/tauri](https://github.com/TRTT-VOYAGE/tauri) · Public
 219. [TRTT-VOYAGE/tenancy](https://github.com/TRTT-VOYAGE/tenancy) · Public
