@@ -18,7 +18,7 @@
 
 ### Canonical brand copy
 
-**✨ THE RULES ✨**
+> # ✨ THE RULES ✨
 
 ### WE ARE NOT A USER. WE ARE THE OS!
 
