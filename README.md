@@ -8,7 +8,7 @@
 
 <img src="assets/architecture/trtt-diamond-os.svg" alt="TRTT Voyage — DR-DK Sovereign AI OS architecture" width="100%">
 
-[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
+[Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Standards](#-engineering-standards) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md)
 
 </div>
 
@@ -138,6 +138,44 @@ Never commit API keys, passwords, private tokens or credentials. Use approved se
 
 **Verification status must be explicit:** PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, or TODO. A configuration check is not a substitute for an authenticated end-to-end test.
 
+
+### Supabase Cloud Memory — Operational Reference
+
+**Service:** [DR-DK SOVEREIGN CLOUD MEMORY](https://trtt-voyage.github.io/DR-DK-SOVEREIGN-AI-OS/apps/sovereign-cloud-memory/)
+**Backend:** Supabase · Project reference: `iqmnjkjswzwovuastvet` · Region: `eu-central-1` (Frankfurt)
+**Deployment model:** GitHub-hosted owner console + Supabase Auth + Edge Function + private PostgreSQL schema.
+
+#### Security architecture
+
+- The browser uses only the Supabase **publishable** key. Privileged credentials remain server-side and must never enter the frontend, README, logs or chat.
+- Owner sign-in is handled by Supabase Auth. The Edge Function independently validates the bearer token and checks the owner allowlist before privileged operations.
+- Protected records live in the private `memory` schema. It is not exposed as a client-facing PostgREST schema.
+- RLS is enabled on the protected memory tables. Anonymous and ordinary authenticated clients have no direct schema/table access.
+- The public RPC wrappers are restricted to `service_role`; the Edge Function is the controlled API boundary.
+- The data model preserves record versions and audit events. CORS is restricted to the approved GitHub Pages application origin; CORS is not an authorization control.
+
+#### Verified implementation and honest status
+
+| Check | Status | Evidence / boundary |
+|---|---|---|
+| Supabase project | **PASS** | Active project in the Frankfurt region |
+| Owner Edge Function | **PASS** | `owner-cloud-memory` deployed and active (v5 at last verification) |
+| Private-schema RPC path | **PASS** | Owner check, list, get, upsert, archive and audit RPCs exercised |
+| Backend write + read-back | **PASS** | A persistent owner test record was written and read back with version history |
+| Direct client database access | **PASS — DENIED** | `anon` and `authenticated` have no direct access to the private memory schema |
+| Browser connection indicator | **OWNER-REPORTED CONNECTED** | The Owner reported the Cloud Memory console showed `CONNECTED` |
+| Full browser-authenticated write test | **NOT VERIFIED** | A database-management write is not proof of a browser-to-Edge-Function write |
+
+**Important:** Do not describe the service as fully end-to-end verified until an owner-authenticated browser session successfully creates a record through the application, refreshes, and reads that same record back. A connected indicator alone proves connectivity, not every authorization or write path.
+
+#### Operating rules
+
+1. Never expose the Supabase service-role/secret key, database password, access token, OTP or private user data.
+2. Never grant ordinary users direct database access to make the UI work; fix the approved server-side API instead.
+3. Keep the memory schema private and preserve default-deny grants.
+4. Test owner authorization, denied non-owner access, record versioning and audit events after relevant changes.
+5. Record migrations, function versions, test outcomes and unresolved gaps. A successful SQL smoke test must not be reported as a successful browser HTTP test.
+6. Keep the deployment on the free/no-cost plan unless the Owner explicitly authorizes a paid change.
 
 ### 9. ❤️ Ethical Business & User Respect
 
