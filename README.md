@@ -141,8 +141,8 @@ Never commit API keys, passwords, private tokens or credentials. Use approved se
 
 ### Supabase Cloud Memory — Operational Reference
 
-**Service:** [DR-DK SOVEREIGN CLOUD MEMORY](https://trtt-voyage.github.io/DR-DK-SOVEREIGN-AI-OS/apps/sovereign-cloud-memory/)  
-**Backend:** Supabase · Project reference: `iqmnjkjswzwovuastvet` · Region: `eu-central-1` (Frankfurt)  
+**Service:** [DR-DK SOVEREIGN CLOUD MEMORY](https://trtt-voyage.github.io/DR-DK-SOVEREIGN-AI-OS/apps/sovereign-cloud-memory/)
+**Backend:** Supabase · Project reference: `iqmnjkjswzwovuastvet` · Region: `eu-central-1` (Frankfurt)
 **Deployment model:** GitHub-hosted owner console + Supabase Auth + Edge Function + private PostgreSQL schema.
 
 #### Security architecture
