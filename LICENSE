@@ -1,21 +1,82 @@
-PROPRIETARY FIRST-PARTY MATERIALS NOTICE
-Copyright (c) 2026 Abu Taher. All rights reserved.
+TRTT VOYAGE — FREE USE, ATTRIBUTION & ORIGINAL-MATERIALS PRESERVATION LICENSE
+Version 1.0 — 2026-12-09
 
-This repository is publicly viewable, but no open-source license is granted for
-original first-party materials authored by Abu Taher in this repository.
-No permission is granted to copy, modify, publish, distribute, sublicense,
-sell, or commercially exploit those first-party materials without prior
-written permission from the copyright holder.
+Copyright (c) 2026 Abu Taher / TRTT Voyage.
+All rights reserved except for the express permissions granted below.
 
-THIRD-PARTY MATERIALS
-Any third-party code, text, assets, examples, fonts, datasets, or other works
-remain under their respective owners' licenses and notices. This notice does
-not relicense third-party materials or establish ownership of imported work.
-Preserve upstream notices and verify provenance before reuse or redistribution.
+1. FREE PERMISSION
+The copyright holder grants every person a worldwide, royalty-free, non-exclusive
+permission to access, run, study, use, copy, and redistribute the original
+first-party materials in this repository, including for personal, educational,
+community, and commercial purposes, provided every condition in this license
+is followed. No fee or payment is required.
 
-Repository visibility does not transfer copyright or grant reuse rights.
-Where ownership or licensing is unclear, do not redistribute the material
-until reviewed.
+2. REQUIRED COMPLETE-PROJECT FORK AND ATTRIBUTION
+If you host a public GitHub project that uses, extends, or redistributes this
+project, you must fork the complete upstream repository
+https://github.com/TRTT-VOYAGE/TheRules
+and keep the fork relationship visible on GitHub. Do not present a detached
+copy as an independently created original project.
 
-This notice is not jurisdiction-specific legal advice or a signed commercial
-agreement.
+Keep the original author and source attribution visible in the fork's README:
+"Original project and first-party materials: TheRules — Abu Taher / TRTT Voyage.
+Upstream: https://github.com/TRTT-VOYAGE/TheRules"
+
+Do not remove, hide, falsify, or replace the original author, copyright,
+license, provenance, or upstream notices. You may add your own author and
+contributor credits, but they must be clearly distinguished from the original
+author's credit. Describe your own additions as your work.
+
+3. PRESERVE ORIGINAL FIRST-PARTY FILES
+You may use and redistribute original first-party files only in their
+unmodified form. You may not edit, translate, adapt, rebrand, delete, or create
+a distributed modified version of an original first-party file.
+
+You may extend a fork by adding your own independently authored code,
+documentation, configuration, tests, and other files in new files or clearly
+separate directories. Keep those additions separate from the original files.
+You may append a clearly separated section to the fork's README for your own
+project information, provided the complete original README content and the
+required attribution block remain intact and unaltered.
+
+4. NO FALSE AUTHORSHIP OR ENDORSEMENT
+You may not claim that Abu Taher or TRTT Voyage authored your additions,
+endorses your project, or is affiliated with your project unless you have
+separate written permission. This license does not grant trademark, logo,
+trade-name, or identity rights. Do not use branding in a misleading way.
+
+5. THIRD-PARTY MATERIALS
+This license applies only to original first-party materials owned by Abu Taher
+and expressly covered by this grant. Third-party code, text, assets, fonts,
+datasets, examples, and other imported materials are NOT relicensed by this
+document. Their original copyright, license, attribution, and redistribution
+conditions continue to apply. You must inspect and comply with each upstream
+license before reuse. If provenance or permission is unclear, do not
+redistribute that material.
+
+6. NO ADDITIONAL RESTRICTIONS ON THE ORIGINAL GRANT
+You must preserve this license and all copyright/provenance notices with every
+redistributed copy of covered first-party materials. You may not impose terms
+that remove or contradict the permissions granted here for those materials.
+
+7. TERMINATION
+Your permission ends automatically if you materially violate these conditions.
+It may be reinstated only if the copyright holder expressly agrees in writing.
+Termination does not affect rights held by people who received compliant
+copies before the violation, to the extent applicable law provides otherwise.
+
+8. NO WARRANTY
+The materials are provided "AS IS", without warranties or conditions of any
+kind, to the maximum extent permitted by applicable law. The copyright holder
+is not liable for claims or damages arising from use of the materials, except
+where liability cannot lawfully be excluded.
+
+9. SCOPE AND INTERPRETATION
+This is a custom permission license, not an OSI-approved open-source license.
+It is intended to permit free use and extension by adding separate files while
+preserving the original first-party files and attribution. It does not grant
+permission to modify the original first-party materials. Mandatory rights
+under applicable law are not excluded.
+
+For permissions beyond these terms, contact the copyright holder through the
+official TRTT Voyage GitHub profile.
