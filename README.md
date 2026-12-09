@@ -10,6 +10,80 @@
 
 </div>
 
+
+## 🌍 TRTT VOYAGE — Official Founder & Launch Hub
+
+> **Founder:** Abu Taher · **Public identity:** Diamond King / Ashes King
+> **TRTT:** Thinking · Roksana · Truth · Travel
+> **Mission:** BROTHERHOOD · VISION · INNOVATION · TRUTH
+> **Motto:** WE ARE NOT A USER. WE ARE THE OS! · RISE FROM ASHES
+
+This section is the public-facing launch directory for TRTT Voyage. It collects official destinations, first-party project repositories, the operating constitution, community channels and voluntary support details. It is a curated public profile—not a publication of private chats, family records, credentials or private vault contents.
+
+### Official destinations
+
+- **Main website:** [trttvoyage.com](https://trttvoyage.com/)
+- **Official GitHub organization/profile:** [github.com/TRTT-VOYAGE](https://github.com/TRTT-VOYAGE)
+- **TheRules repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+- **TheRules public site:** [GitHub Pages](https://trtt-voyage.github.io/TheRules/)
+- **Founder story:** [Humans Understand AI, AI Does Not Drive Humans](https://trttvoyage.com/2026/12/humans-understand-ai-ai-does-not-drive-humans-github-is-everything-human-is-the-craftsman.html)
+
+### Official community and social links
+
+- [WhatsApp — TRTT Voyage Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M)
+- [Telegram — TRTT News](https://t.me/trttnews24bd)
+- [LinkedIn — TRTT Voyage](https://www.linkedin.com/in/trttvoyage787950/)
+- [Facebook — Founder profile](https://www.facebook.com/profile.php?id=61595319351601)
+- [Pinterest — TRTT Voyage](https://pin.it/7DnLyFrIa)
+- [CodePen — Abu Taher](https://codepen.io/Abu-Taher-the-styleful)
+
+### First-party project directory
+
+These are the Owner's named TRTT Voyage project repositories. Private repositories remain access-controlled; linking a private repository does not make its contents public.
+
+| Project | Repository |
+|---|---|
+| Sovereign AI operating system | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) |
+| Constitution, governance and agent rules | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) |
+| Owner command and memory hub | [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) |
+| SaaS portfolio | [DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) |
+| Python learning and exercises | [TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) |
+| Learning platform | [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) |
+| Public utility tools | [Private Algorithm Free Utility Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) |
+| Founder profile repository | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) |
+| Publishing and editorial website | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) |
+| Ideas and research warehouse | [DK-IDEAS-GODOWN — Owner-controlled](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) |
+| Private archive | [Diamond King Private Vault — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) |
+
+**Repository boundary:** The backup repositories and Private Vault are not public product downloads. The Ideas Godown is a research/reference warehouse; third-party projects inside it are not automatically Owner-authored or approved for reuse. Always inspect provenance, licence, security and commercial-use rights before reuse.
+
+### Rules, standards and governance
+
+- [TheRules — complete GitHub Wiki](https://github.com/TRTT-VOYAGE/TheRules/wiki)
+- [Owner Memory & GitHub Operating Rules](docs/OWNER-MEMORY-AND-GITHUB-RULES.md)
+- [Human-First Engineering Philosophy](docs/HUMAN-FIRST-ENGINEERING.md)
+- [Master Blueprint](docs/MASTER-BLUEPRINT.md)
+- [Ideas & Knowledge Archive](docs/IDEAS-AND-KNOWLEDGE-ARCHIVE.md)
+- [Engineering and design system](docs/design-system/MASTER.md)
+- [GitHub Usage Policy](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md)
+- [Security Policy](SECURITY.md)
+- [Contribution Guide](CONTRIBUTING.md)
+- [License and attribution terms](LICENSE)
+
+**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current trigger freeze: **T-0 through T-99 only**. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
+
+### Voluntary support and Bangladesh payment options
+
+Support is optional and helps the Owner continue independent TRTT Voyage work. Never send money to an unverified person or account; confirm the displayed account name and details in the payment app before completing a transaction.
+
+- **Buy Me a Coffee:** [buymeacoffee.com/engrtaher20](https://buymeacoffee.com/engrtaher20)
+- **bKash:** +8801970456407
+- **Nagad:** +8801970456407
+
+Payment details are published at the Owner's explicit request. Payment availability, account ownership and transaction status are not verified by this README; check the provider app before sending funds.
+
+---
+
 ## 🕸️ All Files In This Repo — সব ফাইল একসাথে!
 
 > **GitHub is the factory, Human is the craftsman!**
