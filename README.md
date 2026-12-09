@@ -20,6 +20,37 @@
 
 This section is the public-facing launch directory for TRTT Voyage. It collects official destinations, first-party project repositories, the operating constitution, community channels and voluntary support details. It is a curated public profile—not a publication of private chats, family records, credentials or private vault contents.
 
+### 🌐 Official 10-Language Website Standard
+
+**Default / source language: English (`en`).** TRTT Voyage websites and publishing products will use English as the canonical source language, with all ten languages available together from the initial multilingual launch—not a staged rollout.
+
+| # | Language | Locale | Writing direction |
+|---:|---|---|---|
+| 1 | English | `en` | LTR — default/source |
+| 2 | Bengali (Bangladesh) | `bn` | LTR |
+| 3 | Italian | `it` | LTR |
+| 4 | Arabic | `ar` | RTL |
+| 5 | Hindi | `hi` | LTR |
+| 6 | Spanish | `es` | LTR |
+| 7 | French | `fr` | LTR |
+| 8 | German | `de` | LTR |
+| 9 | Chinese (Simplified) | `zh-CN` | LTR |
+| 10 | Japanese | `ja` | LTR |
+
+**Mandatory multilingual requirements**
+
+- Provide a visible language selector across the website; users can switch languages without losing the current page where a translation exists.
+- Use stable, language-specific URL paths: `/en/`, `/bn/`, `/it/`, `/ar/`, `/hi/`, `/es/`, `/fr/`, `/de/`, `/zh-CN/` and `/ja/`.
+- English is the canonical source for editorial content. Translation workflows must preserve meaning, names, links, images, dates and factual context.
+- Arabic pages must declare RTL direction and receive layout, navigation, typography and form testing; the other listed languages use LTR.
+- Add language-specific page titles, descriptions, canonical URLs and appropriate `hreflang` alternate links for SEO. Do not publish empty or misleading language pages.
+- Machine/AI translation must be identified as machine-assisted where appropriate and have a correction/review path. Human review is required for legal, financial, safety-critical and sensitive public statements; never label unchecked output as human-reviewed.
+- Check translated text for truncation, font coverage, accessibility, mobile layout and correct language metadata before release.
+- Prefer free/no-cost translation workflows. Any paid API, subscription or usage commitment requires separate Owner approval. Protect visitor content and credentials; do not send private or sensitive data to an external translation service without an approved privacy review.
+- This is the TRTT Voyage ecosystem's documentation standard. Each repository must adopt it through its own reviewed change; this README update does not claim that all websites are already translated or deployed.
+
+**TheRules website stack exception:** TheRules itself remains Vanilla HTML + CSS + JavaScript. This multilingual standard does not authorize React, TypeScript, Tailwind, a new build system or a framework migration for TheRules. Implement language support using the existing stack unless Abu Taher explicitly changes this rule.
+
 ### Official destinations
 
 - **Main website:** [trttvoyage.com](https://trttvoyage.com/)
@@ -397,7 +428,6 @@ Every governed code change follows this sequence:
 7. Open one coordinated Pull Request.
 8. Report exact test/workflow evidence and limitations.
 9. Wait for Owner review and merge authorization.
-
 Never push governed changes directly to `main`, silently replace existing work, or delete/overwrite important files without explicit authorization. AI may prepare a PR; the Owner decides whether to merge.
 
 ### 8. 🔐 Security & Privacy
@@ -797,7 +827,6 @@ flowchart TB
 `Tenant 001: TRTT-VOYAGE` is the first workspace represented by this ledger. The presentation and data contract keep account activity separate from repository PR metrics, retain source links and timestamps, and can be extended to tenant-scoped GitHub connections later.
 
 `Future expansion: GitHub OAuth → tenant/workspace identity → scoped encrypted credentials → tenant-isolated metrics/cache → scheduled refresh → dashboard/API`
-
 <sub><strong>Scope truth:</strong> This is a live, single-account GitHub README dashboard with an expansion-ready SaaS presentation—not a deployed multi-user SaaS application. OAuth onboarding, tenant database isolation, subscriptions and billing are NOT IMPLEMENTED here. Repository PR totals are not account-wide contribution totals; do not combine them. Metrics are metadata, not proof of code quality or production readiness.</sub>
 <!-- README-LIVE-METRICS:END -->
 
@@ -1197,8 +1226,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 227. [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules) · Public
 228. [TRTT-VOYAGE/three.js](https://github.com/TRTT-VOYAGE/three.js) · Public
 229. [TRTT-VOYAGE/transformers](https://github.com/TRTT-VOYAGE/transformers) · Public
-230. [TRTT-VOYAGE/TRTT-50-Projects](https://github.com/TRTT-VOYAGE/TRTT-50-Projects) · Public
-231. [TRTT-VOYAGE/TRTT-AI-Apps](https://github.com/TRTT-VOYAGE/TRTT-AI-Apps) · Public
+230. [TRTT-VOYAGE/TRTT-50-Projects](https://github.com/TRTT-VOYAGE/TRTT-50-Projects) · Public231. [TRTT-VOYAGE/TRTT-AI-Apps](https://github.com/TRTT-VOYAGE/TRTT-AI-Apps) · Public
 232. [TRTT-VOYAGE/Trtt-frok-from-skill](https://github.com/TRTT-VOYAGE/Trtt-frok-from-skill) · Public
 233. [TRTT-VOYAGE/TRTT-GSTACK](https://github.com/TRTT-VOYAGE/TRTT-GSTACK) · Public
 234. [TRTT-VOYAGE/TRTT-LANGCHIAN](https://github.com/TRTT-VOYAGE/TRTT-LANGCHIAN) · Public
