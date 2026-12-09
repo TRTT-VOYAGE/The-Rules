@@ -1,0 +1,33 @@
+import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+
+const page = readFileSync("app/page.tsx", "utf8");
+const css = readFileSync("app/globals.css", "utf8");
+const layout = readFileSync("app/layout.tsx", "utf8");
+
+for (const phrase of [
+  "THE RULES",
+  "WE ARE NOT A USER. WE ARE THE OS!",
+  "DR-DK SOVEREIGN AI OS",
+  "RISE FROM ASHES",
+  "FOUNDER: ABU TAHER"
+]) {
+  assert.ok(page.includes(phrase), `Missing required Hero copy: ${phrase}`);
+}
+
+assert.match(page, /src="\/hero-rules\.webp"/);
+assert.match(page, /alt="THE RULES"/);
+assert.match(page, /<main[\s>]/);
+assert.match(page, /<h1[\s>]/);
+assert.match(layout, /<html lang="en">/);
+assert.match(css, /@media \(max-width: 760px\)/);
+assert.ok(existsSync("public/hero-rules.webp"), "Hero image asset is missing");
+assert.ok(existsSync("site/index.html"), "Legacy Vanilla HTML is missing");
+assert.ok(existsSync("site/assets/dashboard.css"), "Legacy Vanilla CSS is missing");
+assert.ok(existsSync("site/assets/dashboard.js"), "Legacy Vanilla JS is missing");
+
+for (const forbidden of ["Code Standard", "Truth Gates", "Platform Map"]) {
+  assert.ok(!page.includes(forbidden), `Out-of-scope section found: ${forbidden}`);
+}
+
+console.log("Hero source, copy, asset, responsive breakpoint and legacy-presence checks: PASS");
