@@ -1,0 +1,51 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "name": "TRTT Voyage Royal Diamond",
+  "version": "1.0.0",
+  "color": {
+    "primitive": {
+      "royalNavy": { "$type": "color", "$value": "#11152D" },
+      "deepCanvas": { "$type": "color", "$value": "#0B0E1C" },
+      "panel": { "$type": "color", "$value": "#141A31" },
+      "elevated": { "$type": "color", "$value": "#1B2444" },
+      "gold": { "$type": "color", "$value": "#D6A542" },
+      "rose": { "$type": "color", "$value": "#E98BAF" },
+      "cyan": { "$type": "color", "$value": "#67E8F9" },
+      "success": { "$type": "color", "$value": "#67D9A1" },
+      "white": { "$type": "color", "$value": "#F7F8FF" },
+      "muted": { "$type": "color", "$value": "#AAB4D1" },
+      "line": { "$type": "color", "$value": "#303A60" }
+    },
+    "semantic": {
+      "canvas": { "$type": "color", "$value": "{color.primitive.deepCanvas}" },
+      "surface": { "$type": "color", "$value": "{color.primitive.panel}" },
+      "surfaceRaised": { "$type": "color", "$value": "{color.primitive.elevated}" },
+      "text": { "$type": "color", "$value": "{color.primitive.white}" },
+      "textMuted": { "$type": "color", "$value": "{color.primitive.muted}" },
+      "border": { "$type": "color", "$value": "{color.primitive.line}" },
+      "action": { "$type": "color", "$value": "{color.primitive.cyan}" },
+      "brand": { "$type": "color", "$value": "{color.primitive.gold}" },
+      "accent": { "$type": "color", "$value": "{color.primitive.rose}" },
+      "success": { "$type": "color", "$value": "{color.primitive.success}" }
+    }
+  },
+  "typography": {
+    "fontBody": { "$type": "fontFamily", "$value": ["DM Sans", "sans-serif"] },
+    "fontDisplay": { "$type": "fontFamily", "$value": ["Space Grotesk", "sans-serif"] }
+  },
+  "spacing": {
+    "1": { "$type": "dimension", "$value": "4px" },
+    "2": { "$type": "dimension", "$value": "8px" },
+    "3": { "$type": "dimension", "$value": "12px" },
+    "4": { "$type": "dimension", "$value": "16px" },
+    "6": { "$type": "dimension", "$value": "24px" },
+    "8": { "$type": "dimension", "$value": "32px" },
+    "12": { "$type": "dimension", "$value": "48px" },
+    "16": { "$type": "dimension", "$value": "64px" }
+  },
+  "radius": {
+    "control": { "$type": "dimension", "$value": "10px" },
+    "card": { "$type": "dimension", "$value": "16px" },
+    "pill": { "$type": "dimension", "$value": "999px" }
+  }
+}
