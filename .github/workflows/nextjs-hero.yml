@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - "app/**"
+      - "README.md"
+      - "docs/architecture/**"
       - "public/hero-rules.webp"
       - "package.json"
       - "tsconfig.json"
