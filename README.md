@@ -26,7 +26,7 @@
 | **Sovereign AI & GitOps** | Orchestration principles, feature branches, PRs and owner-controlled merges | [OS-AI](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) |
 | **Security Center** | Privacy, secrets, safe automation and responsible disclosure | [Security policy](SECURITY.md) |
 | **Engineering Standard** | Vanilla site rules, design tokens, accessibility and quality gates | [Design system](docs/design-system/MASTER.md) |
-| **Project Network** | Official TRTT Voyage repositories and product boundaries | [Project directory](#official-project-network) |
+| **Project Network** | Official TRTT Voyage repositories and product boundaries | [Project directory](#first-party-project-directory) |
 | **Knowledge Center** | Master blueprint, human-first principles and reusable knowledge | [Master Blueprint](docs/MASTER-BLUEPRINT.md) |
 
 ## Master Portal
