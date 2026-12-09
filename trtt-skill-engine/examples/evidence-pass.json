@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "task": "Example evidence record for validator tests",
+  "checks": [
+    {
+      "id": "source-readback",
+      "description": "Changed source was read back from the target branch",
+      "status": "PASS",
+      "evidence": ["GitHub file read-back: trtt-skill-engine/README.md"]
+    }
+  ]
+}
