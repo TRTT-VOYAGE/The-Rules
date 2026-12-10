@@ -1,9 +1,9 @@
 # T-6 — Archive Content Ownership & Destination Map
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`  
-**Source blob inspected:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
-**Crosswalk input:** `docs/archive/T-4-SECTION-CROSSWALK.md` (92 stable section IDs)  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`
+**Source blob inspected:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
+**Crosswalk input:** `docs/archive/T-4-SECTION-CROSSWALK.md` (92 stable section IDs)
 **Method:** read-only source review; ownership classification and preservation design only. No source paragraphs moved, rewritten or deleted.
 
 ## 1. Purpose and decision
