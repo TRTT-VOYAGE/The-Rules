@@ -462,5 +462,37 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Licence evidence: five linked root licence files in the table above.
 - Missing-file checks: the five exact root candidate paths returned not found for `JavaScript30`.
 
+### T-31 — Repository passport batch 26 (inventory #122–#127)
+
+**Scope:** Read-only repository metadata and root licence intake. No source code was copied, executed, or modified in any upstream repository.
+
+| Inventory # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 122 | [kubernetes](https://github.com/TRTT-VOYAGE/kubernetes) | 1475123154 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/kubernetes/blob/master/LICENSE): Apache-2.0 |
+| 123 | [kubevirt](https://github.com/TRTT-VOYAGE/kubevirt) | 1473804966 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/kubevirt/blob/main/LICENSE): Apache-2.0 |
+| 124 | [last30days-skill](https://github.com/TRTT-VOYAGE/last30days-skill) | 1473787884 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/last30days-skill/blob/main/LICENSE): MIT; copyright Matt Van Horn (2026) |
+| 125 | [lecture-reference](https://github.com/TRTT-VOYAGE/lecture-reference) | 1475056306 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 126 | [LibreTV](https://github.com/TRTT-VOYAGE/LibreTV) | 1475136418 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/LibreTV/blob/main/LICENSE): GNU AGPL-3.0 |
+| 127 | [linkedom](https://github.com/TRTT-VOYAGE/linkedom) | 1483224760 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/linkedom/blob/main/LICENSE): ISC; copyright Andrea Giammarchi (2021) |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each reported default branch. The no-file result for `lecture-reference` is limited to the five exact root candidate paths listed; it does not prove that no licence, notices or permissions exist elsewhere.
+
+### T-31 verification boundaries
+- **PASS —** six inventory names (#122–#127) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five root licence files fetched and identified: Apache-2.0 (two), MIT (one), AGPL-3.0 (one), and ISC (one).
+- **NOT VERIFIED —** `lecture-reference` reuse permission; no matching root licence file was found at the five tested candidate paths. Do not assume permission from public visibility.
+- **CAUTION —** `LibreTV` is marked AGPL-3.0. Assess source-offer obligations for modified network-accessible versions, distribution obligations, and the exact scope of covered code before incorporation or commercial deployment.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-31 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#122–#127).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: five linked root licence files in the table above.
+- Missing-file checks: the five exact root candidate paths returned not found for `lecture-reference`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
