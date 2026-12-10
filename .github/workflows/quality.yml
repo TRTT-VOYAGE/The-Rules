@@ -29,6 +29,22 @@ jobs:
           test -s README.md
           test -s SECURITY.md
           test -s CONTRIBUTING.md
+      - name: Set up Node.js for dependency audit
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - name: Audit root npm dependency graph
+        run: |
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          npm audit
+      - name: Verify governance, portal and all Python test suites
+        run: |
+          node --check scripts/verify-governance.mjs
+          node scripts/verify-governance.mjs
+          node scripts/verify-portal.mjs
+          python -m unittest discover -s gstack/tests -v
+          PYTHONPATH=ashes-diamond python -m unittest discover -s ashes-diamond/tests -v
+          PYTHONPATH=trtt-skill-engine python -m unittest discover -s trtt-skill-engine/tests -v
       - name: Check pull request patch whitespace
         if: github.event_name == 'pull_request'
         env:

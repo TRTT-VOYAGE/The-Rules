@@ -16,7 +16,7 @@ on:
       - "scripts/update-readme-live-metrics.mjs"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: github-profile-contribution-graph
@@ -36,6 +36,8 @@ jobs:
 
   refresh-graph:
     if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

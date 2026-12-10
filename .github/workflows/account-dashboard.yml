@@ -15,7 +15,7 @@ on:
       - ".github/workflows/account-dashboard.yml"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: live-account-dashboard
@@ -32,6 +32,8 @@ jobs:
 
   refresh:
     if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

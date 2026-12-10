@@ -205,6 +205,7 @@ This directory lists only public repositories designated for public discovery. O
 - [Security Policy](SECURITY.md)
 - [Contribution Guide](CONTRIBUTING.md)
 - [License and attribution terms](LICENSE)
+- [Third-party provenance and dependency register](docs/THIRD-PARTY-PROVENANCE-AND-DEPENDENCY-REGISTER.md)
 - [Quality & Readiness 10-Gate Scorecard](docs/QUALITY-AND-READINESS-RUBRIC-V1.md)
 
 **Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current trigger freeze: **T-0 through T-99 only**. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
@@ -1428,4 +1429,4 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 ## README history and recovery
 
 - [Original README before the Master Portal update (10 December 2026)](docs/archive/README-PRE-PORTAL-2026-12-10.md) — preserved verbatim from commit [13707bc](https://github.com/TRTT-VOYAGE/TheRules/commit/13707bc47f2bc586f54f1a254d7c94503090c559).
-- The original remains available in Git history; this archive file is an additional, byte-for-byte historical snapshot requested by the Owner. It predates the current public-directory privacy cleanup and may contain legacy directory entries. Use the current README and live portal as the authoritative public directory; the archive is historical only.
+- The original remains available in Git history; this archive file is an additional, byte-for-byte historical snapshot requested by the Owner. It predates the current public-directory privacy cleanup and contains historical private repository names and links. Those identifiers remain publicly visible in this verbatim archive because the Owner requested an exact backup; they are not current public project listings. Use the current README and live portal as the authoritative public directory; the archive is historical only.

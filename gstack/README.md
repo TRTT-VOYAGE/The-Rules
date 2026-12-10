@@ -100,7 +100,7 @@ Never include passwords, tokens, private keys, OTPs, service-role keys or person
 
 This first GSTACK release contains role charters, an evidence validator, automated unit tests and a focused GitHub Actions quality workflow. It does not create autonomous agents, grant new permissions, merge PRs, deploy applications or connect external services.
 
-**Current delivery status:** implementation proposed in a feature branch; activation on the default branch awaits Owner review and merge. GitHub Actions status must be read from the PR checks before claiming CI PASS.
+**Current delivery status:** GSTACK role charters, evidence validator, unit tests and the focused quality workflow are present on `main` as of 2026-12-10. TheRules PR #79 merged at `8f692572ee4b087c6e617d48171dea8e5d69d997`; this confirms repository delivery, not autonomous agent activation, new permissions, external integrations, merge authority or production deployment. Check the latest `GSTACK Quality Gate` run before claiming current test PASS.
 
 ---
 

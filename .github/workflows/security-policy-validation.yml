@@ -45,6 +45,10 @@ jobs:
           abort "Dependabot schema version must be 2" unless config.fetch("version") == 2
           updates = config.fetch("updates")
           abort "At least one update target is required" unless updates.is_a?(Array) && !updates.empty?
+          if File.file?("package.json")
+            npm_target = updates.any? { |entry| entry["package-ecosystem"] == "npm" && entry["directory"] == "/" }
+            abort "Root package.json requires a weekly npm Dependabot target" unless npm_target
+          end
           updates.each do |entry|
             ecosystem = entry.fetch("package-ecosystem")
             directory = entry.fetch("directory")
