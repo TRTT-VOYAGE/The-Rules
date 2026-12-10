@@ -21,7 +21,7 @@
 
 ## T-16 — Repository Passport Batch 08
 
-**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #32–#37.  
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #32–#37.
 **Snapshot scope:** live GitHub repository API metadata only.
 
 | Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Fork parent | API license metadata |
