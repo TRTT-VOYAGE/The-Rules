@@ -557,5 +557,37 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Licence evidence: five linked root licence files in the table above.
 - Missing-file checks: the five exact root candidate paths returned not found for `markdown-core`.
 
+### T-34 — Repository passport batch 29 (#140–#145)
+
+| # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 140 | [models](https://github.com/TRTT-VOYAGE/models) | 1475123388 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/models/blob/master/LICENSE): Apache-2.0 terms explicitly scoped to `/community`, `/official`, `/orbit`, `/research`, and `/tensorflow_models`; do not assume blanket coverage of the entire repository |
+| 141 | [MoonTV](https://github.com/TRTT-VOYAGE/MoonTV) | 1475139945 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/MoonTV/blob/main/LICENSE): MIT; copyright senshinya (2025) |
+| 142 | [n8n](https://github.com/TRTT-VOYAGE/n8n) | 1475084179 | `master` | public / false | [LICENSE.md](https://github.com/TRTT-VOYAGE/n8n/blob/master/LICENSE.md): Sustainable Use License 1.0; text says branches other than `main` (including `master`) are not licensed |
+| 143 | [nanoclaw](https://github.com/TRTT-VOYAGE/nanoclaw) | 1483240838 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/nanoclaw/blob/main/LICENSE): MIT; copyright Gavriel (2026) |
+| 144 | [newspaper-bot-tg](https://github.com/TRTT-VOYAGE/newspaper-bot-tg) | 1475777131 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/newspaper-bot-tg/blob/main/LICENSE): MIT; copyright Bootstrap Authors (2011–2025) |
+| 145 | [next.js](https://github.com/TRTT-VOYAGE/next.js) | 1475135459 | `canary` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each reported default branch. The no-file result for `next.js` is limited to the five exact root candidate paths listed; it does not prove that no licence, notices or permissions exist elsewhere.
+
+### T-34 verification boundaries
+- **PASS —** six inventory names (#140–#145) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five root licence files fetched and reviewed; one repository (`next.js`) had no file at the five tested root candidate paths.
+- **BLOCKED —** `n8n` reuse from the recorded default branch `master`: its own `LICENSE.md` says branches other than `main` (including `master`) are not licensed. Do not copy, adapt, distribute or deploy this branch as licensed material; first locate a properly licensed `main` branch snapshot and independently review its scope.
+- **CAUTION —** `models` Apache-2.0 grant is explicitly limited to five named folders. Do not treat it as a repository-wide licence; establish the applicable terms for every other file and third-party component.
+- **NOT VERIFIED —** `next.js` reuse permission; no matching root licence file was found at the five tested candidate paths. Do not assume permission from public visibility.
+- **CAUTION —** MIT root licences for `MoonTV`, `nanoclaw` and `newspaper-bot-tg` do not automatically clear every bundled asset, dependency, dataset, model, font, documentation item or other third-party component. Preserve required notices and assess each component's provenance and terms.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-34 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#140–#145).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: five linked root licence files in the table above.
+- Missing-file checks: the five exact root candidate paths returned not found for `next.js`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
