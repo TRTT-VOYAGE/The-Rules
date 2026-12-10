@@ -664,5 +664,48 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: six root `LICENSE` files fetched from each repository's recorded default branch.
 
+## T-37 — Repository passport batch 32
+
+**Inventory range:** #158–#163  
+**Scope:** repository metadata and selected root licence-file evidence only; not a source-code or production-readiness audit.
+
+| # | Repository | Repository ID | Owner | Visibility | Archived | Default branch |
+|---:|---|---:|---|---|---|---|
+| 158 | [openvino](https://github.com/TRTT-VOYAGE/openvino) | 1473787037 | TRTT-VOYAGE | public | false | `master` |
+| 159 | [paperclip](https://github.com/TRTT-VOYAGE/paperclip) | 1486974728 | TRTT-VOYAGE | public | false | `master` |
+| 160 | [patchwork](https://github.com/TRTT-VOYAGE/patchwork) | 1475125718 | TRTT-VOYAGE | public | false | `gh-pages` |
+| 161 | [plannotator](https://github.com/TRTT-VOYAGE/plannotator) | 1473795681 | TRTT-VOYAGE | public | false | `main` |
+| 162 | [plugins](https://github.com/TRTT-VOYAGE/plugins) | 1473785838 | TRTT-VOYAGE | public | false | `main` |
+| 163 | [pm-slop](https://github.com/TRTT-VOYAGE/pm-slop) | 1483236066 | TRTT-VOYAGE | public | false | `main` |
+
+### T-37 root licence evidence
+
+| Repository | Root file fetched | Observed licence | Evidence note |
+|---|---|---|---|
+| openvino | `LICENSE` | Apache-2.0 | Standard Apache License 2.0 text. |
+| paperclip | `LICENSE` | MIT | Copyright Paperclip AI (2025); retain copyright and permission notice. |
+| patchwork | `LICENSE.md` | BSD 2-Clause-style | Copyright Jessica Lord (2014); retain source/binary notices and disclaimer. |
+| plannotator | none found in tested candidates | NOT VERIFIED | `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` each returned not found. |
+| plugins | none found in tested candidates | NOT VERIFIED | `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` each returned not found. |
+| pm-slop | `LICENSE` | MIT | Copyright Jonas Porto (2026); retain copyright and permission notice. |
+
+### T-37 status and limits
+
+- **PASS —** all six repository metadata records fetched; owner, visibility, archived flag, repository ID and default branch recorded.
+- **PASS —** three root licence files fetched and reviewed.
+- **NOT VERIFIED —** reuse permission for `plannotator` and `plugins`; no matching file was found among the five tested root candidate paths. This is a limited path check, not proof that no licence exists elsewhere. Do not infer permission from public visibility.
+- **CAUTION —** Apache-2.0 requires preservation of applicable notices and compliance with its redistribution, patent and NOTICE-file terms; inspect repository-specific NOTICE files and component licences before reuse.
+- **CAUTION —** MIT and BSD grants are scoped to the covered work; preserve required notices and review third-party assets, dependencies, models, datasets and documentation separately.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, security, dependency health, build/runtime behavior, tests, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** complete licence compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence evidence alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-37 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#158–#163).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: `openvino/LICENSE`, `paperclip/LICENSE`, `patchwork/LICENSE.md`, `pm-slop/LICENSE`; missing-file checks on `plannotator` and `plugins` covered the five exact root candidate paths listed above.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
