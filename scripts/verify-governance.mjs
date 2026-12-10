@@ -21,6 +21,8 @@ const securityWorkflow = read(".github/workflows/security-policy-validation.yml"
 const accountWorkflow = read(".github/workflows/account-dashboard.yml");
 const contributionWorkflow = read(".github/workflows/github-profile-contributions.yml");
 const metricsWorkflow = read(".github/workflows/readme-live-metrics.yml");
+const publishedVerifier = read("scripts/verify-published-pages.mjs");
+const dashboardBuilder = read("scripts/build-pages-dashboard.mjs");
 
 assert.ok(agents.includes("docs/OWNER-MEMORY-AND-GITHUB-RULES.md"));
 assert.ok(agents.includes("ponytail/SKILL.md"));
@@ -48,8 +50,11 @@ assert.ok(metricsWorkflow.includes("permissions:\n  contents: read"));
 assert.ok(metricsWorkflow.includes("pull-requests: write"));
 assert.ok(!metricsWorkflow.includes("git push --force"));
 assert.ok(metricsWorkflow.includes("git merge --no-edit origin/main"));
-assert.ok(pagesWorkflow.includes("Verify published portal and dashboard freshness"));
-assert.ok(pagesWorkflow.includes("Date.now() - capturedAt > 2 * 60 * 60 * 1000"));
+assert.ok(pagesWorkflow.includes("run: node scripts/verify-published-pages.mjs"));
+assert.ok(publishedVerifier.includes("2 * 60 * 60 * 1000"));
+assert.ok(dashboardBuilder.includes("batch.filter(item=>!item.private)"));
+assert.ok(dashboardBuilder.includes("||item.private"));
+assert.ok(readme.includes("historical private repository names and links"));
 
 const workflowDir = ".github/workflows";
 for (const file of readdirSync(workflowDir).filter((name) => name.endsWith(".yml") || name.endsWith(".yaml"))) {
