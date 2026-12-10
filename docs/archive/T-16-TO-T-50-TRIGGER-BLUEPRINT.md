@@ -433,5 +433,34 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: six linked root licence files in the table above.
 
+### T-30 — Repository passport batch 24 (#116–#121)
+
+| Inventory # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 116 | [javascript-algorithms](https://github.com/TRTT-VOYAGE/javascript-algorithms) | 1475138604 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/javascript-algorithms/blob/master/LICENSE): MIT; copyright Oleksii Trekhleb (2018) |
+| 117 | [javascript-exercises](https://github.com/TRTT-VOYAGE/javascript-exercises) | 1475118447 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/javascript-exercises/blob/main/LICENSE): MIT; copyright The Odin Project (2023) |
+| 118 | [JavaScript30](https://github.com/TRTT-VOYAGE/JavaScript30) | 1475125295 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 119 | [jbbmo-Introduction-to-Git-and-GitHub](https://github.com/TRTT-VOYAGE/jbbmo-Introduction-to-Git-and-GitHub) | 1475143599 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/jbbmo-Introduction-to-Git-and-GitHub/blob/master/LICENSE): Apache-2.0 |
+| 120 | [jekyll-now](https://github.com/TRTT-VOYAGE/jekyll-now) | 1475132065 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/jekyll-now/blob/master/LICENSE): MIT; copyright Barry Clark (2015) |
+| 121 | [kickstart.nvim](https://github.com/TRTT-VOYAGE/kickstart.nvim) | 1475121581 | `master` | public / false | [LICENSE.md](https://github.com/TRTT-VOYAGE/kickstart.nvim/blob/master/LICENSE.md): MIT |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each reported default branch. The no-file result for `JavaScript30` is limited to the five exact root candidate paths listed; it does not prove that no licence, notices or permissions exist elsewhere.
+
+### T-30 verification boundaries
+- **PASS —** six inventory names (#116–#121) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five root licence files fetched and identified: MIT (four repositories) and Apache-2.0 (one repository).
+- **NOT VERIFIED —** `JavaScript30` reuse permission; no matching root licence file was found at the five tested candidate paths. Do not assume permission from public visibility.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-30 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#116–#121).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: five linked root licence files in the table above.
+- Missing-file checks: the five exact root candidate paths returned not found for `JavaScript30`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
