@@ -1,6 +1,6 @@
 # TRTT Voyage — Design System Master
 
-**Status:** Proposed family color-system update; visual QA is not claimed complete.
+**Status:** Family Diamond tokens are implemented in the public Vanilla portal and shared token files. Automated source checks are active; rendered visual QA at the five target widths and assistive-technology testing remain NOT TESTED.
 **Product:** TheRules / TRTT Voyage GitHub Intelligence dashboard
 **Implementation stack:** Vanilla HTML, CSS and JavaScript. No React, Tailwind, shadcn, build step or added runtime dependency.
 **Visual direction:** Family Diamond — expressive sky blue and rose tones, Diamond Royal purple, peaceful white, anchored by Royal Navy and restrained gold.
