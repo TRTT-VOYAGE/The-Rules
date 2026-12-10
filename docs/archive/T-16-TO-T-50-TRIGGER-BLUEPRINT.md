@@ -494,5 +494,38 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Licence evidence: five linked root licence files in the table above.
 - Missing-file checks: the five exact root candidate paths returned not found for `lecture-reference`.
 
+### T-32 — Repository passport batch 27 (inventory #128–#133)
+
+**Scope:** Read-only repository metadata and root licence intake. No source code was copied, executed, or modified in any upstream repository.
+
+| Inventory # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 128 | [linux](https://github.com/TRTT-VOYAGE/linux) | 1475083933 | `master` | public / false | [COPYING](https://github.com/TRTT-VOYAGE/linux/blob/master/COPYING): GPL-2.0-only WITH Linux-syscall-note; other licences may also apply (see the repository's licence rules) |
+| 129 | [llm-usage-bar](https://github.com/TRTT-VOYAGE/llm-usage-bar) | 1483228291 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/llm-usage-bar/blob/main/LICENSE): MIT; copyright Jonas Porto (2026) |
+| 130 | [lubanovic-python](https://github.com/TRTT-VOYAGE/lubanovic-python) | 1475060492 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 131 | [machine-learning](https://github.com/TRTT-VOYAGE/machine-learning) | 1475061227 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 132 | [machine-learning-for-software-engineers](https://github.com/TRTT-VOYAGE/machine-learning-for-software-engineers) | 1475059043 | `master` | public / false | [LICENSE.txt](https://github.com/TRTT-VOYAGE/machine-learning-for-software-engineers/blob/master/LICENSE.txt): Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
+| 133 | [magpie](https://github.com/TRTT-VOYAGE/magpie) | 1473797868 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/magpie/blob/main/LICENSE): MIT; copyright yetone (2026) |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each reported default branch. The no-file results for `lubanovic-python` and `machine-learning` are limited to the five exact root candidate paths listed; they do not prove that no licence, notices or permissions exist elsewhere.
+
+### T-32 verification boundaries
+- **PASS —** six inventory names (#128–#133) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** four root licence files fetched and identified: GPL-2.0-only with Linux syscall exception (one), MIT (two), and CC BY-SA 4.0 (one).
+- **NOT VERIFIED —** `lubanovic-python` and `machine-learning` reuse permission; no matching root licence file was found at the five tested candidate paths. Do not assume permission from public visibility.
+- **CAUTION —** the Linux `COPYING` file explicitly says other licences may also apply; inspect the kernel licence rules and per-file SPDX identifiers before any reuse. The syscall exception is scoped and is not a blanket relicensing.
+- **CAUTION —** CC BY-SA 4.0 is an attribution/share-alike licence; confirm the exact material it covers and compatibility before adapting or redistributing it. Do not assume it licenses every code file or third-party asset in the repository.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-32 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#128–#133).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: four linked root licence files in the table above.
+- Missing-file checks: the five exact root candidate paths returned not found for `lubanovic-python` and `machine-learning`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
