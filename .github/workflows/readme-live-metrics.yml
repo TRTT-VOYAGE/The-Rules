@@ -27,7 +27,19 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
-          fetch-depth: 1
+          fetch-depth: 0
+      - name: Prepare Owner-review branch without force-push
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          if git ls-remote --exit-code --heads origin automation/readme-live-metrics >/dev/null 2>&1; then
+            git fetch origin automation/readme-live-metrics
+            git switch --force-create automation/readme-live-metrics origin/automation/readme-live-metrics
+            git merge --no-edit origin/main
+          else
+            git switch --create automation/readme-live-metrics origin/main
+          fi
       - name: Validate generator syntax
         run: node --check scripts/update-readme-live-metrics.mjs
       - name: Generate live PR metrics and historical archive
@@ -35,7 +47,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: node scripts/update-readme-live-metrics.mjs
-      - name: Prepare metrics pull request
+      - name: Commit and publish metrics branch
         id: changes
         shell: bash
         run: |
@@ -46,7 +58,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B automation/readme-live-metrics
           git add README.md data/readme-metrics/history.json
           git commit -m "docs: refresh live README metrics and history"
           git push origin automation/readme-live-metrics
