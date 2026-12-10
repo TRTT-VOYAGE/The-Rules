@@ -23,6 +23,7 @@
 | T-20 | Repository inventory entries #56–#61; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; three licence files captured; three root licences unresolved; fork provenance NOT VERIFIED; deeper audits NOT TESTED |
 | T-21 | Repository inventory entries #62–#67; live GitHub metadata + root licence/terms passport | This document, section below | Metadata capture PASS; five licence/terms files captured; one root licence unresolved; developer-roadmap reuse BLOCKED; deeper audits NOT TESTED |
 | T-22 | Repository inventory entries #68–#73; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; four licence/notice files captured; two root licences unresolved; DK-IDEAS-GODOWN first-party reuse restricted; deeper audits NOT TESTED |
+| T-23 | Repository inventory entries #74–#79; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; three licence files captured; three root licences unresolved; DR-DK-SAAS-NEW first-party scope restricted; deeper audits NOT TESTED |
 
 ## T-16 — Repository Passport Batch 08
 
@@ -289,6 +290,45 @@ All six metadata responses identify `TRTT-VOYAGE` as owner and report `archived=
   - [django LICENSE](https://github.com/TRTT-VOYAGE/django/blob/main/LICENSE)
   - [DK-IDEAS-GODOWN LICENSE notice](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN/blob/main/LICENSE)
   - `digraph-degree-distribution` and `dio-lab-open-source`: the five exact root licence candidate paths listed in the table returned 404.
+
+## T-23 — Repository Passport Batch 16 (inventory #74–#79)
+
+**Execution date:** 2026-12-10  
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #74–#79.  
+**Snapshot scope:** live GitHub repository metadata via `get_repo`, plus root licence-file discovery/read on each repository's reported default branch.
+
+| Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 74 | `TRTT-VOYAGE/DO180-apps` | 1475125502 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 75 | `TRTT-VOYAGE/docker-ghost-template` | 1475059956 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 76 | `TRTT-VOYAGE/docker-nuke` | 1475057558 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 77 | `TRTT-VOYAGE/docs` | 1475081869 | Public | No | main | `LICENSE`: Creative Commons Attribution 4.0 International (CC BY 4.0) |
+| 78 | `TRTT-VOYAGE/dotfiles` | 1475141708 | Public | No | master | `LICENSE`: MIT; copyright La Loco SAS / Le Wagon Group (2023) |
+| 79 | `TRTT-VOYAGE/DR-DK-SAAS-NEW` | 1475402329 | Public | No | main | `LICENSE`: MIT applies only to original first-party work authored by Abu Taher or contributors granting those rights; third-party materials retain their own terms |
+
+All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. For `DO180-apps`, `docker-ghost-template` and `docker-nuke`, the finding is limited to the five exact root filenames tested; it does not prove that no licence, notices, or licensing metadata exist elsewhere.
+
+### T-23 verification boundaries
+
+- **PASS —** six inventory names (#74–#79) matched to six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** three root licence files fetched and identified: CC BY 4.0 (`docs`), MIT (`dotfiles`), and a scoped first-party MIT notice (`DR-DK-SAAS-NEW`).
+- **NOT VERIFIED —** root licence file not found at the five tested paths for `DO180-apps`, `docker-ghost-template` and `docker-nuke`. Do not infer public-domain status or permission to reuse.
+- **SCOPE RESTRICTION —** the `DR-DK-SAAS-NEW` MIT grant expressly applies only to eligible first-party work. It does not relicense third-party code, assets, templates, fonts, datasets or other materials. Verify provenance and upstream terms before reuse.
+- **NOT VERIFIED —** fork parent / upstream origin: the available `get_repo` response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- **Caution —** CC BY 4.0 is a Creative Commons attribution licence for material within its scope; do not assume it is a software licence for all code in the repository. Preserve attribution and other applicable notices. No upstream repository was modified and no upstream code was copied.
+
+### T-23 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#74–#79).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence:
+  - [docs LICENSE](https://github.com/TRTT-VOYAGE/docs/blob/main/LICENSE)
+  - [dotfiles LICENSE](https://github.com/TRTT-VOYAGE/dotfiles/blob/master/LICENSE)
+  - [DR-DK-SAAS-NEW LICENSE](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW/blob/main/LICENSE)
+  - `DO180-apps`, `docker-ghost-template` and `docker-nuke`: the five exact root licence candidate paths listed in the table returned 404.
 
 ## Accumulation log
 
