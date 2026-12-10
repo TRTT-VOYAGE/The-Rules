@@ -332,7 +332,7 @@ All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibi
 
 ### T-24 — Repository passport batch 17 (#80–#85)
 
-**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #80–#85.  
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #80–#85.
 **Snapshot:** 2026-12-10. Metadata and root licence files were read from each repository's reported default branch.
 
 | # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
