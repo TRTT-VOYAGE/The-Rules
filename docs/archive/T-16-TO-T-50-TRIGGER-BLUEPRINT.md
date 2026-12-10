@@ -330,6 +330,41 @@ All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibi
   - [DR-DK-SAAS-NEW LICENSE](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW/blob/main/LICENSE)
   - `DO180-apps`, `docker-ghost-template` and `docker-nuke`: the five exact root licence candidate paths listed in the table returned 404.
 
+### T-24 — Repository passport batch 17 (#80–#85)
+
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #80–#85.  
+**Snapshot:** 2026-12-10. Metadata and root licence files were read from each repository's reported default branch.
+
+| # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 80 | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | 1475803227 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/LICENSE): scoped MIT for eligible first-party work by Abu Taher / rights-granting contributors; third-party materials retain their own terms |
+| 81 | [dsh-our-free-model](https://github.com/TRTT-VOYAGE/dsh-our-free-model) | 1473796719 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/dsh-our-free-model/blob/main/LICENSE): MIT, copyright Ebony-Vinyl (2026); file also contains separately identified third-party provider/model metadata and licensing material |
+| 82 | [ECC](https://github.com/TRTT-VOYAGE/ECC) | 1475122697 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/ECC/blob/main/LICENSE): MIT, copyright Affaan Mustafa (2026) |
+| 83 | [edgetunnel](https://github.com/TRTT-VOYAGE/edgetunnel) | 1475092706 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/edgetunnel/blob/main/LICENSE): GNU GPL version 2 |
+| 84 | [element-bend-libs](https://github.com/TRTT-VOYAGE/element-bend-libs) | 1483230225 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/element-bend-libs/blob/main/LICENSE): Apache License 2.0 (SPDX: Apache-2.0) |
+| 85 | [enums](https://github.com/TRTT-VOYAGE/enums) | 1481034141 | Public | No | `master` | [`LICENSE`](https://github.com/TRTT-VOYAGE/enums/blob/master/LICENSE): MIT, copyright ArchTech Development, Inc. (2021) |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. All six exact root `LICENSE` files were fetched successfully from their default branches.
+
+### T-24 verification boundaries
+
+- **PASS —** six inventory names (#80–#85) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** all six root `LICENSE` files fetched and their declared licence families recorded.
+- **SCOPE RESTRICTION —** the `DR-DK-SOVEREIGN-AI-OS` MIT notice expressly scopes its grant to eligible first-party work; it does not relicense third-party code, assets, templates, fonts, datasets or other materials. Confirm provenance and upstream terms before reuse.
+- **PROVENANCE CAUTION —** `dsh-our-free-model`'s root licence includes additional third-party provider/model metadata and licensing material. The root MIT header alone is not blanket clearance for every model, provider, dataset, asset or bundled component.
+- **LICENCE OBLIGATION —** `edgetunnel` declares GPL-2.0; assess source availability, corresponding-source and distribution obligations before incorporating or distributing derivative work.
+- **NOT VERIFIED —** fork parent / upstream origin: the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, model terms, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-24 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#80–#85).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: the six linked root `LICENSE` files in the table above.
+
 ## Accumulation log
 
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
