@@ -1333,3 +1333,101 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 - **Claude Code setup entry point:** [`.claude/README.md`](.claude/README.md)
 
 **Important:** this repository documents and routes the official Skills; it does not install plugins into the Owner's Claude Code or activate Anthropic Skills inside ChatGPT. CEO remains ABU TAHER; GSTACK remains a Worker. Plugin runtime activation is **OWNER ACTION REQUIRED / NOT PERFORMED**.
+
+---
+
+## 🏭 TRTT VOYAGE DIGITAL FACTORY — T-0 Archive Baseline
+
+> **Purpose:** Establish a reusable company-style engineering and design knowledge system inside the existing Archive. This is an inventory and organization baseline—not a claim that every documented capability is implemented.
+
+### T-0 scope and evidence
+
+- **Repository:** `TRTT-VOYAGE/TheRules`
+- **File under review:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`
+- **Baseline branch:** `factory/t0-archive-baseline`
+- **Observed source:** default branch `main`
+- **Baseline file size:** 1336 lines at inspection.
+- **Observed top-level and nested Markdown headings:** 84.
+- **Open pull requests found for this repository at inspection:** 0.
+- **Repository access:** public; connected GitHub integration reported Owner-level admin/push permission.
+- **T-0 restriction:** only this Archive file may be changed during the first 40 Triggers. No other repository, production deployment, merge, or paid service is authorized by this scope.
+
+### 1. Factory catalog — the eight knowledge systems
+
+The Archive will be organized as a connected operating library. Each system must eventually contain a purpose, standard, reusable template, checklist, evidence requirement, and maintenance owner.
+
+| Factory system | Knowledge to preserve | Existing Archive material to reconcile |
+|---|---|---|
+| 01. Factory Architecture & Repository Passport | Product/repository roles, boundaries, dependencies, ownership, repository classes and onboarding passport | First-party project directory; repository responsibility map; complete repository directory; platform responsibilities |
+| 02. Design System & Pattern Library | Brand tokens, UI patterns, navigation, buttons, forms, dashboards, responsive and accessible components | Official website standard; technology standard; product experience; vision |
+| 03. Engineering Standards | Approved stacks, folder conventions, coding patterns, API contracts, documentation and reusable implementation recipes | Engineering & Code Standards; technology standard; engineering standards |
+| 04. Production & GitOps | Issue-to-PR lifecycle, branch strategy, automation, release and deployment gates | Orchestration; mandatory hand-off; Six-Stage GitOps; publishing workflow |
+| 05. Quality, Security & Compliance | Test strategy, accessibility, performance, threat model, privacy, licensing and dependency review | Security & Privacy; Security Center; Supabase governance; Truth & Quality Gates; licensing |
+| 06. SOP & Knowledge Library | Step-by-step procedures, runbooks, troubleshooting, examples, decision records and change history | Wiki/core rules; Agent Engine; reusable Skill catalogue; full rules |
+| 07. Integration & Automation Factory | Approved integrations, triggers/actions, data flows, external service limits and free-first patterns | Agent workflow; SaaS architecture; Cloud Memory; platform responsibilities |
+| 08. Evidence, Audit & Repository Passport Ledger | Verified repository state, test output, PR/commit links, deployment evidence, timestamps and status vocabulary | Activity Ledger; Live GitHub Dashboard; lifecycle evidence contract; readiness reporting |
+
+### 2. T-0 archive findings — preserve first, reorganize deliberately
+
+The current Archive already contains substantial material across governance, multilingual website standards, SEO, orchestration, agent workflows, GitOps, security, Cloud Memory, SaaS, activity reporting, repository maps, licensing and skills. The task is therefore **classification, deduplication and navigation—not rewriting the Owner's ideas from scratch**.
+
+Initial structural observations:
+
+- GSTACK governance appears in two major sections (around lines 278 and 551). Reconcile them into one canonical explanation while preserving unique details and history.
+- Anthropic Agent Skills appears near the beginning and again near the end. Decide which is the canonical section and retain useful cross-links without duplicate maintenance.
+- Website, technology, engineering, GitOps and quality standards are distributed across multiple sections. Create a clear index and cross-reference map before moving or rewriting content.
+- Live dashboards and activity ledgers sit beside long-lived standards. Separate durable standards from volatile snapshots and generated status data.
+- The 251-repository directory is a large inventory. Preserve its records and integrity checks; do not casually rewrite or delete entries during classification.
+- Legal/license material is authoritative and must remain distinct from informal summaries. The LICENSE file and third-party licenses remain controlling.
+- Specifications, approvals, and links are not proof of runtime implementation. Keep explicit implementation/test/deployment status and evidence.
+
+These are initial findings from the fetched file. They are not yet a full line-by-line content audit.
+
+### 3. Repository Passport — required reusable intake record
+
+Every future repository task should begin by recording:
+
+1. Canonical repository name and URL; visibility and default branch.
+2. Repository purpose, product/factory classification and Owner.
+3. Current branch/commit and working-tree or PR context where accessible.
+4. Stack, build/test commands, runtime and deployment target.
+5. Folder map and key entry points.
+6. Dependencies, licenses, secrets boundaries and external services.
+7. Existing issues, open PRs, CI checks and recent relevant changes.
+8. Applicable Design Patterns, Engineering Standards and SOPs.
+9. Exact requested outcome, acceptance criteria and out-of-scope actions.
+10. Evidence links, unresolved risks and final PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED status.
+
+A Passport is an intake checklist, not a substitute for inspecting the live repository. Never assume that old notes describe the current branch.
+
+### 4. 30-minute readiness target — honest service level
+
+The target is to make a familiar, well-documented repository understandable and ready for a small, bounded task within 30 minutes. This is a **readiness target, not a delivery guarantee**.
+
+The clock may be stopped or the task marked BLOCKED when access is missing, the repository is unfamiliar or unusually large, tests are unavailable, dependencies are unsafe, requirements are ambiguous, or external services are required. No test, review, security check or Owner approval may be skipped to meet the target.
+
+### 5. T-0 acceptance checklist
+
+- [x] Confirmed repository identity, visibility, default branch and connected permission metadata.
+- [x] Fetched the exact Archive file and recorded its blob SHA in the execution record.
+- [x] Counted lines and Markdown headings to establish a measurable baseline.
+- [x] Checked open PR search for this repository; none were returned.
+- [x] Identified initial duplication and cross-section reconciliation candidates without deleting content.
+- [x] Restricted this Trigger to the Archive file only.
+- [ ] Owner review of this T-0 baseline PR.
+- [ ] Owner merge — **not performed by the assistant**.
+
+### 6. Truth and change-control contract
+
+- Preserve original ideas, attribution, provenance, repository records and legal notices.
+- Prefer additive organization, indexes and cross-links before moving or deleting material.
+- Any consolidation must retain unique requirements and leave a traceable mapping from old sections to the canonical destination.
+- Keep the English source canonical; translations must not silently change technical or legal meaning.
+- Mark every capability as specification, implemented, tested, deployed or unknown—with evidence appropriate to that state.
+- The assistant may prepare branches and PRs. **Abu Taher alone reviews and merges.**
+- No direct change to `main`, no self-merge, no deployment, no paid service and no unrelated repository edits.
+
+**T-0 result:** Baseline captured and Factory catalog established. Full Archive restructuring remains in progress; this record does not claim the Digital Factory is complete or operational.
+
+**BROTHERHOOD · VISION · INNOVATION · TRUTH**
+**WE ARE NOT A USER. WE ARE THE OS!**
