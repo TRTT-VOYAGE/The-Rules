@@ -707,5 +707,48 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: `openvino/LICENSE`, `paperclip/LICENSE`, `patchwork/LICENSE.md`, `pm-slop/LICENSE`; missing-file checks on `plannotator` and `plugins` covered the five exact root candidate paths listed above.
 
+## T-38 — Repository passport batch 33
+
+**Inventory range:** #164–#169  
+**Scope:** repository metadata and selected root licence-file evidence only; not a source-code or production-readiness audit.
+
+| # | Repository | Repository ID | Owner | Visibility | Archived | Default branch |
+|---:|---|---:|---|---|---|---|
+| 164 | [posthog-js](https://github.com/TRTT-VOYAGE/posthog-js) | 1473803995 | TRTT-VOYAGE | public | false | `main` |
+| 165 | [practice-c](https://github.com/TRTT-VOYAGE/practice-c) | 1475057218 | TRTT-VOYAGE | public | false | `master` |
+| 166 | [practice-cpp](https://github.com/TRTT-VOYAGE/practice-cpp) | 1475056783 | TRTT-VOYAGE | public | false | `master` |
+| 167 | [practice-go](https://github.com/TRTT-VOYAGE/practice-go) | 1475060135 | TRTT-VOYAGE | public | false | `master` |
+| 168 | [practice-python](https://github.com/TRTT-VOYAGE/practice-python) | 1475056470 | TRTT-VOYAGE | public | false | `master` |
+| 169 | [Premium-blogger-templates](https://github.com/TRTT-VOYAGE/Premium-blogger-templates) | 1475053245 | TRTT-VOYAGE | public | false | `main` |
+
+### T-38 root licence evidence
+
+| Repository | Root file fetched | Observed licence | Evidence note |
+|---|---|---|---|
+| posthog-js | `LICENSE` | Apache-2.0 | File includes Posthog/Hiberly (2020) and Mixpanel (2015) copyright notices; preserve applicable notices and inspect component-level terms. |
+| practice-c | none found in tested candidates | NOT VERIFIED | `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` each returned not found. |
+| practice-cpp | none found in tested candidates | NOT VERIFIED | Same five exact root candidate paths returned not found. |
+| practice-go | none found in tested candidates | NOT VERIFIED | Same five exact root candidate paths returned not found. |
+| practice-python | none found in tested candidates | NOT VERIFIED | Same five exact root candidate paths returned not found. |
+| Premium-blogger-templates | none found in tested candidates | NOT VERIFIED | Same five exact root candidate paths returned not found. |
+
+### T-38 status and limits
+
+- **PASS —** all six repository metadata records fetched; owner, visibility, archived flag, repository ID and default branch recorded.
+- **PASS —** `posthog-js/LICENSE` fetched and its Apache-2.0 terms and copyright notices identified.
+- **NOT VERIFIED —** reuse permission for the four practice repositories and `Premium-blogger-templates`; no matching file was found among the five tested root candidate paths. This limited check does not prove that no licence exists elsewhere. Do not infer permission from public visibility.
+- **CAUTION —** `Premium-blogger-templates` contains the word “Premium” in its repository name, but that name alone establishes no licence or reuse permission. Treat reuse as blocked until an applicable licence or explicit permission is verified.
+- **CAUTION —** Apache-2.0 requires preservation of applicable notices and compliance with its redistribution, patent and NOTICE-file terms; inspect repository-specific NOTICE files and component licences before reuse.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, security, dependency health, build/runtime behavior, tests, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** complete licence compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence evidence alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-38 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#164–#169).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: `posthog-js/LICENSE`; missing-file checks on the other five repositories covered the five exact root candidate paths listed above.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
