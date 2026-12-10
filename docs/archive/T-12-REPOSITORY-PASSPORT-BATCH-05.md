@@ -1,9 +1,9 @@
 # T-12 — Repository Passport Batch 05
 
-**Snapshot date:** 2026-12-10  
-**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` (inventory snapshot dated 2026-12-08)  
-**Inventory positions:** 14–19  
-**Baseline `main` commit:** `19809812e9879b4e626074ef6991bfc9ba44119c`  
+**Snapshot date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` (inventory snapshot dated 2026-12-08)
+**Inventory positions:** 14–19
+**Baseline `main` commit:** `19809812e9879b4e626074ef6991bfc9ba44119c`
 **Branch:** `factory/t12-repository-passport-batch-05`
 
 ## Purpose
