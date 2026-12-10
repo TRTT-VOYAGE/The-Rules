@@ -1,9 +1,9 @@
 # T-8 — Independent Fingerprint & Repository Passport Reconciliation
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Baseline main commit:** `b3c4771030ea675b9fb1d794089d312ef2599701`  
-**T-7 register:** `docs/archive/T-7-ATOMIC-BLOCK-REGISTER.md` · blob `158f444f181221eacef28a8be379eddd812c0060`  
-**Canonical Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` · blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Baseline main commit:** `b3c4771030ea675b9fb1d794089d312ef2599701`
+**T-7 register:** `docs/archive/T-7-ATOMIC-BLOCK-REGISTER.md` · blob `158f444f181221eacef28a8be379eddd812c0060`
+**Canonical Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` · blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
 **Scope:** Independent verification of all T-7 fingerprints and boundaries; live GitHub metadata spot-check of three public repository-directory entries.
 
 ## 1. Outcome
