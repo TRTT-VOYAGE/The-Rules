@@ -750,5 +750,39 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: `posthog-js/LICENSE`; missing-file checks on the other five repositories covered the five exact root candidate paths listed above.
 
+
+## T-39 — Repository passport batch 34
+
+**Inventory range:** #170–#175  
+**Scope:** live repository metadata and selected root licence-file evidence only; not a source-code, security or production-readiness audit.
+
+| # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 170 | [pretender](https://github.com/TRTT-VOYAGE/pretender) | 1483226649 | `master` | public / false | [LICENSE.txt](https://github.com/TRTT-VOYAGE/pretender/blob/master/LICENSE.txt): MIT; copyright Andrew Kane (2013–2026) |
+| 171 | [prettier](https://github.com/TRTT-VOYAGE/prettier) | 1483250314 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/prettier/blob/main/LICENSE): MIT; copyright James Long and contributors |
+| 172 | [Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) | 1478704611 | `main` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 173 | [ProgrammingAssignment2](https://github.com/TRTT-VOYAGE/ProgrammingAssignment2) | 1475064345 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 174 | [project-based-learning](https://github.com/TRTT-VOYAGE/project-based-learning) | 1475129361 | `master` | public / false | [LICENSE.md](https://github.com/TRTT-VOYAGE/project-based-learning/blob/master/LICENSE.md): MIT; copyright practical-tutorials (2021) |
+| 175 | [prompt-eng-interactive-tutorial](https://github.com/TRTT-VOYAGE/prompt-eng-interactive-tutorial) | 1487691925 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each recorded default branch. The three no-file results are limited to the five exact root candidate paths listed; they do not prove that no licence, notices or permissions exist elsewhere.
+
+### T-39 status and limits
+
+- **PASS —** six inventory names (#170–#175) matched six live GitHub repository metadata records; owner, repository ID, visibility, archived flag and default branch were captured.
+- **PASS —** three root licence files fetched and reviewed: `pretender/LICENSE.txt`, `prettier/LICENSE` and `project-based-learning/LICENSE.md`; each states MIT terms and its respective copyright notice.
+- **NOT VERIFIED —** reuse permission for `Private-Algorithm-Free-Utility-Hub`, `ProgrammingAssignment2` and `prompt-eng-interactive-tutorial`; no matching file was found among the five tested root candidate paths. Do not infer permission from public visibility.
+- **CAUTION —** MIT terms require preservation of the applicable copyright and permission notices. The root licence does not automatically clear third-party assets, dependencies, datasets, documentation or other separately licensed components.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, security, dependency health, build/runtime behavior, tests, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** complete licence compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence evidence alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-39 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#170–#175).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: `pretender/LICENSE.txt`, `prettier/LICENSE`, `project-based-learning/LICENSE.md`; missing-file checks on the other three repositories covered the five exact root candidate paths listed above.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
