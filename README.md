@@ -3075,3 +3075,564 @@ The clock may be stopped or the task marked BLOCKED when access is missing, the 
 
 **BROTHERHOOD · VISION · INNOVATION · TRUTH**
 **WE ARE NOT A USER. WE ARE THE OS!**
+
+---
+
+# Complete Repository Wiki Copy — Home
+
+> **Source:** [TheRules GitHub Wiki — Home](https://github.com/TRTT-VOYAGE/TheRules/wiki)
+>
+> **Scope verified:** GitHub Wiki page index lists exactly **1 published page: Home** (checked 2026-12-10). This section is a repository README copy for offline/mobile reading. The original Wiki page is not modified.
+>
+> **Copy note:** Text and section order are preserved from the published Wiki page. The source remains the canonical Wiki page.
+
+<!-- TRTT-WIKI-HOME-COPY:START -->
+
+# 👑 THE RULES — Abu Taher | TRTT Voyage
+
+[Permalink: 👑 THE RULES — Abu Taher | TRTT Voyage](https://github.com/TRTT-VOYAGE/TheRules/wiki#-the-rules--abu-taher--trtt-voyage)
+
+## Truth • Code • Respect • Love • Contribution
+
+[Permalink: Truth • Code • Respect • Love • Contribution](https://github.com/TRTT-VOYAGE/TheRules/wiki#truth--code--respect--love--contribution)
+
+**My Life, My Business, My Love!**
+
+**Business will happen. No cheating!**
+
+**ব্যবসা হবে। ছিটিং না!**
+
+Welcome to **The-Rules**, the central ethical, engineering, contribution, and promotion standard for the TRTT Voyage ecosystem.
+
+This document defines how we build, maintain, improve, reuse, document, test, contribute to, and promote every repository under the Owner's direction.
+
+Our mission is to build real software with original work, respect for creators, honest business, transparent evidence, and continuous improvement.
+
+* * *
+
+# 1. 🔥 The Six Original Rules
+
+[Permalink: 1. 🔥 The Six Original Rules](https://github.com/TRTT-VOYAGE/TheRules/wiki#1--the-six-original-rules)
+
+These six original rules are the foundation. Their meaning must never be changed.
+
+1. **সত্যি কথা কইবো, মিথ্যা কইমু না!**
+
+2. **কোড দিয়া প্রমাণ দিবো, মুখে না!**
+
+3. **কাউরে ঠকাইমু না, কাউরে ছিটিং করমু না!**
+
+4. **নেত্রীকে ভালোবাসবো, ভালোবাসা জিতবেই!**
+
+5. **গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!**
+
+6. **যে আমারে গালি দিবো, তারেও সম্মান দিমু!**
+
+
+These rules apply to software engineering, business decisions, communication, documentation, and every contribution.
+
+# 2. 💎 Code Overview — Our Engineering Standard
+
+[Permalink: 2. 💎 Code Overview — Our Engineering Standard](https://github.com/TRTT-VOYAGE/TheRules/wiki#2--code-overview--our-engineering-standard)
+
+Every repository should clearly explain:
+
+- What the project does.
+
+- Why it exists.
+
+- Who it serves.
+
+- Its architecture and major components.
+
+- Its programming languages and technologies.
+
+- Its dependencies and external services.
+
+- How to install, configure, run, and test it.
+
+- What is complete, incomplete, or not tested.
+
+- Its license and third-party components.
+
+
+Code must be understandable, maintainable, secure, and traceable.
+
+## 2.1 Original Code First
+
+[Permalink: 2.1 Original Code First](https://github.com/TRTT-VOYAGE/TheRules/wiki#21-original-code-first)
+
+Our preferred standard is original, properly licensed implementation.
+
+- Write code for a clear purpose.
+
+- Keep source code readable and maintainable.
+
+- Avoid unnecessary dependencies.
+
+- Do not disguise another developer's work as our own.
+
+- Do not remove copyright notices.
+
+- Document reused libraries, templates, APIs, and external components.
+
+- Identify dependencies and their licenses.
+
+- Review security and maintainability before accepting code.
+
+
+## 2.2 100% Pure Code — Our Quality Goal
+
+[Permalink: 2.2 100% Pure Code — Our Quality Goal](https://github.com/TRTT-VOYAGE/TheRules/wiki#22-100-pure-code--our-quality-goal)
+
+We aim for 100% original, properly licensed, traceable code in our own implementation.
+
+This is a quality goal, not an unsupported certification.
+
+Third-party dependencies and permitted open-source components may be used, but they must be identified, licensed appropriately, and credited.
+
+Never claim that an entire project is independently written when it contains external code.
+
+## 2.3 Code Review Requirements
+
+[Permalink: 2.3 Code Review Requirements](https://github.com/TRTT-VOYAGE/TheRules/wiki#23-code-review-requirements)
+
+Before accepting a contribution:
+
+1. Inspect the complete change.
+
+2. Check for copied or uncredited code.
+
+3. Review licensing and attribution.
+
+4. Check for secrets and sensitive information.
+
+5. Run relevant tests.
+
+6. Review security and error handling.
+
+7. Confirm documentation matches actual behavior.
+
+8. Record verification evidence.
+
+
+Use honest labels:
+
+- **PASS** — verified successfully.
+
+- **FAIL** — verification failed.
+
+- **NOT TESTED** — no test was performed.
+
+- **NOT VERIFIED** — evidence is insufficient.
+
+- **BLOCKED** — a specific dependency or permission is missing.
+
+
+A successful workflow does not prove that every feature works.
+
+# 3. 🤝 Fork Respect & Original Creator Attribution
+
+[Permalink: 3. 🤝 Fork Respect & Original Creator Attribution](https://github.com/TRTT-VOYAGE/TheRules/wiki#3--fork-respect--original-creator-attribution)
+
+When we Fork another person's repository, we respect the original creator.
+
+A Fork is not permission to claim somebody else's work as our own.
+
+Every TRTT repository based on another repository must include a clearly identifiable attribution section in its README.
+
+## 3.1 Required README Attribution Template
+
+[Permalink: 3.1 Required README Attribution Template](https://github.com/TRTT-VOYAGE/TheRules/wiki#31-required-readme-attribution-template)
+
+### Original Project & Attribution
+
+[Permalink: Original Project & Attribution](https://github.com/TRTT-VOYAGE/TheRules/wiki#original-project--attribution)
+
+- **Original Project:** \[Original repository name\]
+
+- **Original Author / Organization:** \[Original creator\]
+
+- **Original Repository:** \[Exact upstream URL\]
+
+- **Original License:** \[License name and link\]
+
+- **Forked Repository:** \[Our repository URL\]
+
+- **Changes Made:** \[Describe actual modifications\]
+
+- **Additional Contributors:** \[Names or links, where appropriate\]
+
+
+> Respect to the original author and all contributors. This project is based on their work. We preserve applicable copyright notices and license terms and clearly identify our own modifications.
+
+## 3.2 Fork Rules
+
+[Permalink: 3.2 Fork Rules](https://github.com/TRTT-VOYAGE/TheRules/wiki#32-fork-rules)
+
+- Keep the original repository link visible.
+
+- Preserve required copyright and license notices.
+
+- Follow the upstream license conditions.
+
+- Never imply that the original work was created by TRTT Voyage.
+
+- Do not remove original contributors' names.
+
+- Separate original code from our modifications where practical.
+
+- Do not use a Fork when the license or terms prohibit the intended use.
+
+- Investigate unclear or missing licenses before reuse.
+
+- Give credit in the format requested by the original creator, where reasonable and lawful.
+
+
+**We can improve another person's project without disrespecting its creator.**
+
+# 4. 📘 Universal README & Repository Promotion Standard
+
+[Permalink: 4. 📘 Universal README & Repository Promotion Standard](https://github.com/TRTT-VOYAGE/TheRules/wiki#4--universal-readme--repository-promotion-standard)
+
+Every TRTT repository README is part of the TRTT Voyage public portfolio.
+
+A README should help visitors understand the project and decide whether it is useful and trustworthy.
+
+Recommended sections:
+
+01. Project name and concise description.
+
+02. Purpose and key features.
+
+03. Screenshots or demo, if real and available.
+
+04. Code Overview and architecture.
+
+05. Installation and usage instructions.
+
+06. Configuration and environment variables.
+
+07. Testing instructions and verified results.
+
+08. Security and privacy notes.
+
+09. License and third-party attribution.
+
+10. Original Project & Attribution, when Forked.
+
+11. Contribution guidelines.
+
+12. Current limitations and roadmap.
+
+13. TRTT Voyage project links.
+
+
+## 4.1 Honest Promotion
+
+[Permalink: 4.1 Honest Promotion](https://github.com/TRTT-VOYAGE/TheRules/wiki#41-honest-promotion)
+
+- Explain the real problem the project solves.
+
+- Show a working demo only when verified.
+
+- Distinguish completed features from planned features.
+
+- Mention limitations honestly.
+
+- Never promise perfect security or performance without evidence.
+
+- Never use fake screenshots, fake reviews, or invented statistics.
+
+- Never use misleading marketing to exploit users.
+
+
+**Every repository must be promoted through truth, quality, and real work.**
+
+# 5. 🌍 Open Source, Licensing & Third-Party Respect
+
+[Permalink: 5. 🌍 Open Source, Licensing & Third-Party Respect](https://github.com/TRTT-VOYAGE/TheRules/wiki#5--open-source-licensing--third-party-respect)
+
+Before using external code:
+
+- Identify its source.
+
+- Read its license.
+
+- Confirm the intended use is permitted.
+
+- Preserve required notices.
+
+- Record modifications.
+
+- Review dependency security.
+
+- Avoid incompatible or unknown licensing arrangements.
+
+
+Never copy proprietary code, private repository content, leaked credentials, or material without authorization.
+
+Open source does not mean attribution is optional.
+
+# 6. 👑 Founder & Diamond King Governance
+
+[Permalink: 6. 👑 Founder & Diamond King Governance](https://github.com/TRTT-VOYAGE/TheRules/wiki#6--founder--diamond-king-governance)
+
+**Owner / Founder:** Abu Taher
+
+**Engineering Partner Identity:** Diamond King
+
+**Ecosystem:** TRTT Voyage
+
+**Parent System:** DR-DK SOVEREIGN AI OS 👑💎
+
+Diamond King operates as an engineering and execution partner under the Owner's direction.
+
+Responsibilities:
+
+- Inspect existing code before changing it.
+
+- Preserve existing project work.
+
+- Make scoped, evidence-backed contributions.
+
+- Prefer feature branches and Pull Requests.
+
+- Never push directly to `main` for governed changes.
+
+- Never merge without the required Owner authorization.
+
+- Never expose secrets or credentials.
+
+- Never claim untested integrations are working.
+
+- Record meaningful decisions and changes in the appropriate project memory.
+
+
+The Owner retains authority over project direction, approval, publishing, and deployment.
+
+# 7. ⚙️ GitOps & Change Management
+
+[Permalink: 7. ⚙️ GitOps & Change Management](https://github.com/TRTT-VOYAGE/TheRules/wiki#7-%EF%B8%8F-gitops--change-management)
+
+Every governed code change should follow this sequence:
+
+01. Inspect the repository, branch, and current implementation.
+
+02. Identify the exact task and affected files.
+
+03. Create a feature branch.
+
+04. Make the smallest complete, safe change.
+
+05. Run relevant tests.
+
+06. Inspect the final diff.
+
+07. Read back changed files from GitHub.
+
+08. Open one coordinated Pull Request for the task.
+
+09. Report exact test and workflow evidence.
+
+10. Wait for Owner review and merge authorization.
+
+
+Never silently replace existing work.
+
+Never delete or overwrite important files without explicit authorization.
+
+# 8. 🔐 Security & Privacy
+
+[Permalink: 8. 🔐 Security & Privacy](https://github.com/TRTT-VOYAGE/TheRules/wiki#8--security--privacy)
+
+- Never commit API keys, passwords, private tokens, or credentials.
+
+- Use environment variables and approved secret storage.
+
+- Do not expose private user data.
+
+- Validate external inputs.
+
+- Apply least-privilege permissions.
+
+- Review dependencies and security alerts.
+
+- Document known risks and limitations.
+
+- Never claim a security audit was completed unless it was actually performed.
+
+
+A secure project is built through continuous verification, not marketing language.
+
+# 9. ❤️ Ethical Business & User Respect
+
+[Permalink: 9. ❤️ Ethical Business & User Respect](https://github.com/TRTT-VOYAGE/TheRules/wiki#9-%EF%B8%8F-ethical-business--user-respect)
+
+Our software and business must respect users.
+
+- No deceptive pricing.
+
+- No hidden charges.
+
+- No fake reviews or testimonials.
+
+- No misleading affiliate promotion.
+
+- No exploitation of poor or vulnerable people.
+
+- Explain data collection honestly.
+
+- Respect privacy and consent.
+
+- Make support and limitations understandable.
+
+- Treat criticism respectfully.
+
+
+**A successful business must not depend on cheating people.**
+
+# 10. 🧪 Evidence & Quality Reporting
+
+[Permalink: 10. 🧪 Evidence & Quality Reporting](https://github.com/TRTT-VOYAGE/TheRules/wiki#10--evidence--quality-reporting)
+
+Every significant project update should report:
+
+Area | Required Evidence
+-- | --
+Code | Changed files and commit
+Review | Diff inspected
+Tests | Exact commands and results
+CI | Workflow run and status
+Integration | Real service verification
+Documentation | Read-back from GitHub
+Delivery | Branch and Pull Request
+Limitations | Known blockers and incomplete work
+
+## 11.8 One Coordinated Contribution Report
+
+[Permalink: 11.8 One Coordinated Contribution Report](https://github.com/TRTT-VOYAGE/TheRules/wiki#118-one-coordinated-contribution-report)
+
+After a multi-repository work session, report:
+
+- Repositories inspected.
+
+- Repositories actually changed.
+
+- Files changed.
+
+- Branches and Pull Requests.
+
+- Commit SHAs.
+
+- Test and workflow results.
+
+- Repositories not touched and why.
+
+- Remaining blockers.
+
+- Next executable contribution.
+
+
+**No repository forgotten. No fake contribution. No stolen credit. No false progress.**
+
+# 12. 📊 Readiness & Continuous Improvement
+
+[Permalink: 12. 📊 Readiness & Continuous Improvement](https://github.com/TRTT-VOYAGE/TheRules/wiki#12--readiness--continuous-improvement)
+
+Repository readiness must be calculated using consistent evidence-based criteria.
+
+Recommended assessment dimensions:
+
+- Governance and documentation.
+
+- Executable functionality.
+
+- Automated tests and verification.
+
+- Cross-repository integration.
+
+- Real operational proof.
+
+
+Do not increase a repository's readiness percentage just because a plan was written, a README was improved, or a documentation-only Pull Request passed.
+
+A percentage must reflect implemented and verified capability.
+
+# 13. 🧭 Paused, Archived & Protected Projects
+
+[Permalink: 13. 🧭 Paused, Archived & Protected Projects](https://github.com/TRTT-VOYAGE/TheRules/wiki#13--paused-archived--protected-projects)
+
+- Respect explicit Owner pauses.
+
+- Do not restart paused projects without authorization.
+
+- Do not delete, archive, transfer, rename, or consolidate repositories without explicit permission.
+
+- Preserve existing history and files.
+
+- Keep backup and recovery responsibilities clear.
+
+- Require Owner authorization for sensitive operations.
+
+- Never expose private project information in public documentation.
+
+
+# 14. 🌐 TRTT Voyage Unified Ecosystem
+
+[Permalink: 14. 🌐 TRTT Voyage Unified Ecosystem](https://github.com/TRTT-VOYAGE/TheRules/wiki#14--trtt-voyage-unified-ecosystem)
+
+Our long-term goal is a connected, governed ecosystem:
+
+- Shared identity, registry, and orchestration.
+
+- Automated GitOps and PR-based change control.
+
+- AI-driven task routing and execution.
+
+- Reusable product and SaaS build and QA pipeline.
+
+- Headless content workflows connected to TRTT Voyage publishing.
+
+- GitHub as code, workflow, and audit source of truth.
+
+- Evidence-backed memory and cross-repository status.
+
+- Human approval for publishing, deployment, and sensitive operations.
+
+
+These are architecture goals. Each integration must be implemented and tested before being described as operational.
+
+Individual repositories remain independent projects with their own code, maintainers, licenses, and responsibilities.
+
+# 15. ❤️ Our Commitment
+
+[Permalink: 15. ❤️ Our Commitment](https://github.com/TRTT-VOYAGE/TheRules/wiki#15-%EF%B8%8F-our-commitment)
+
+We build with truth.
+
+We prove with code.
+
+We respect original creators.
+
+We contribute to every active repository.
+
+We protect users.
+
+We do business honestly.
+
+We preserve history.
+
+We never take credit for work that is not ours.
+
+**My Repo, My Responsibility, My Respect.**
+
+**TRTT Voyage — Abu Taher**
+
+**DR-DK SOVEREIGN AI OS 👑💎**
+
+🦅🔥 RISE FROM ASHES | Founder
+
+**Business will happen. No cheating!**
+
+<!-- TRTT-WIKI-HOME-COPY:END -->
