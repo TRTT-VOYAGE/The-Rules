@@ -1,7 +1,7 @@
 # T-4 — Archive Section Crosswalk & Link Inventory
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` on `main`  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` on `main`
 **Audit mode:** additive, read-only source inspection; no source sections moved, renamed, rewritten or deleted.
 
 ## 1. Purpose
