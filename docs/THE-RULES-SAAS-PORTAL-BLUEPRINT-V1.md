@@ -22,6 +22,7 @@ TheRules is the constitution and master knowledge portal for TRTT Voyage. It is 
 - GitHub Pages source remains site/.
 - Stack remains Vanilla HTML, CSS and JavaScript.
 - Existing dashboard.js data contract, dashboard element IDs, generated snapshot and 15-minute workflow schedule are preserved.
+- GitHub Pages deploys only `site/`. The root `app/` Next.js Hero is a separate build/QA surface; its workflow runs source checks and `next build` but has no deployment step.
 - Portal card search is client-side and filters only the six visible portal cards.
 - Ten locale labels communicate the ecosystem standard; they do not claim translated page content is published.
 - The public project directory must contain only Owner-designated public repositories. Private repository names, links and contents are excluded from the current public README and portal.
