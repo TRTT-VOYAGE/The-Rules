@@ -30,6 +30,36 @@ The repository earns **10/10 only when all ten gates below are PASS with current
 | 9 | Responsive experience | The actual rendered page is checked at 360, 390, 768, 1024 and 1440 pixels; no unintended page overflow, clipping or inaccessible controls remain. |
 | 10 | Public discovery and operations | Titles, descriptions, canonical/OG metadata, public links and language claims are accurate; the actual published Pages URL and data freshness are verified after Owner-authorized merge/deployment. |
 
+## Current evidence snapshot — 2026-12-10
+
+This is a strict gate score, not a subjective design rating. It records the last fully verified merged baseline before the current hardening PR; the new PR checks must be evaluated separately.
+
+**Baseline commit:** `8f692572ee4b087c6e617d48171dea8e5d69d997` (PR #79 merge).
+
+| # | Gate | Baseline result | Evidence / remaining gap |
+|---:|---|---|---|
+| 1 | Owner governance | **PASS** | Owner authority, feature-branch/PR workflow, T-0..T-99 freeze and no-AI-merge rules read from AGENTS.md, Owner Memory and Master Blueprint. |
+| 2 | Truth and evidence | **PASS** | PR #79 and its main-branch CI/deployment records are linked below; this scorecard preserves explicit NOT VERIFIED / NOT TESTED boundaries. |
+| 3 | Public privacy | **NOT VERIFIED** | Current README and site source passed the exact public-repository allowlist check in PR #79. The deployed artifact and generated public dashboard payload were not independently fetched and inspected in this baseline. The archived pre-portal README is intentionally preserved as a labelled historical snapshot. |
+| 4 | Security controls | **NOT VERIFIED** | Security Policy Validation passed, but branch-protection API access returned 403; repository rulesets endpoint returned an empty list. Secret scanning, push protection, Dependabot alerts and code-scanning settings were not independently verified. |
+| 5 | License and provenance | **NOT VERIFIED** | Custom license scope is clear and the README correctly calls it non-OSI. Complete provenance for local media, fonts, imported skills, Action SHAs and transitive packages was not established. See the provenance register. |
+| 6 | Engineering and stack integrity | **PASS** | Pages source is Vanilla HTML/CSS/JS; the root Next.js Hero is explicitly separate and has no deployment step. Main Pages build/deploy workflow succeeded. |
+| 7 | Automated verification | **NOT VERIFIED** | Main Repository Quality, Security Policy Validation, Pages build/deploy and Next.js Hero QA succeeded, but dependency vulnerability coverage and a unified set of automated regression tests were incomplete at this baseline. |
+| 8 | Accessibility | **NOT TESTED** | Source hooks exist; rendered keyboard-only and screen-reader testing was not performed. |
+| 9 | Responsive experience | **NOT TESTED** | Source media queries exist; rendered checks at 360, 390, 768, 1024 and 1440 pixels were not performed. |
+| 10 | Public discovery and operations | **NOT VERIFIED** | Canonical/OG/Twitter metadata exists and the main Pages deployment workflow succeeded; browser-level public reachability and current dashboard freshness were not verified. |
+
+**Strict baseline score: 3/10 gates PASS.** This does not mean the repository is only 30% complete; it means only three of the ten release gates had sufficient evidence to earn a point under this deliberately strict rubric. No partial credit is awarded.
+
+### Baseline evidence links
+
+- [PR #79 — privacy and quality hardening](https://github.com/TRTT-VOYAGE/TheRules/pull/79)
+- [Main Pages deployment workflow run](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48484112253)
+- [Repository Quality run](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48484113325)
+- [Security Policy Validation run](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48484113491)
+- [Pages build/deploy workflow run](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48484113519)
+- [Next.js Hero QA run history](https://github.com/TRTT-VOYAGE/TheRules/actions/workflows/nextjs-hero.yml)
+
 ## Evidence still required beyond source inspection
 
 - Manual browser QA at all five widths.
