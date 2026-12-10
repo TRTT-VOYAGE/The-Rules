@@ -820,5 +820,37 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: `proot-distro/LICENSE`, `public-apis/LICENSE`, `pwt/LICENSE`, `Python/LICENSE.md`, `pytorch/LICENSE`; missing-file checks on `Python-100-Days` covered the five exact root candidate paths listed above.
 
+## T-41 — Repository passport batch 36 (inventory #182–#187)
+
+**Snapshot:** 2026-12-10  
+**Scope:** metadata and root licence-path reconnaissance only. No source code was copied, modified, or executed in the six inventoried repositories.
+
+| Inventory | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 182 | [qmk_firmware](https://github.com/TRTT-VOYAGE/qmk_firmware) | 1475123545 | `master` | public / false | `LICENSE` — GNU GPL-2.0 |
+| 183 | [rails](https://github.com/TRTT-VOYAGE/rails) | 1483210947 | `main` | public / false | No file at tested root paths: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` (404); licence status NOT VERIFIED |
+| 184 | [rails-jsdom](https://github.com/TRTT-VOYAGE/rails-jsdom) | 1483209141 | `main` | public / false | `LICENSE` — MIT, copyright Jake Howerton (2026) |
+| 185 | [rea](https://github.com/TRTT-VOYAGE/rea) | 1475064704 | `main` | public / false | `LICENSE` — MIT, copyright morluto (2026) |
+| 186 | [react](https://github.com/TRTT-VOYAGE/react) | 1475093231 | `main` | public / false | `LICENSE` — MIT, copyright Meta Platforms, Inc. and affiliates |
+| 187 | [reactionview](https://github.com/TRTT-VOYAGE/reactionview) | 1483207826 | `main` | public / false | `LICENSE.txt` — MIT, copyright Marco Roth (2025) |
+
+### T-41 findings and limits
+
+- All six repository metadata responses identify owner `TRTT-VOYAGE`; all six are public and not archived at snapshot time.
+- `qmk_firmware`: the root GPL-2.0 text signals copyleft obligations for covered software. Before distributing modified or combined covered code, assess corresponding-source, licence-text, notice, and derivative-work requirements; inspect file-level notices and bundled components rather than assuming one root file covers everything.
+- `rails`: no matching licence file was found at the five exact root paths listed above. This is a limited path check, **not** proof that no licence exists elsewhere. Reuse permission is NOT VERIFIED; do not copy, adapt, or commercially incorporate until the applicable licence/permission is established.
+- `rails-jsdom`, `rea`, `react`, and `reactionview`: the observed root MIT texts require retention of applicable copyright and permission notices. These root files do not independently clear third-party dependencies, bundled assets, trademarks, patents, or other separately licensed components.
+- Fork parent/upstream provenance: NOT VERIFIED by the metadata fields returned in this pass.
+- Source-level review, security, dependency inventory, build/runtime, workflow, deployment, data handling, and business readiness: NOT TESTED.
+- Full licence-scope compatibility, third-party notices/assets, transitive dependency licences, and commercial-use obligations: NOT TESTED.
+- No upstream repository was modified and no upstream source was copied.
+
+### T-41 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #182–#187.
+- Metadata source: GitHub repository metadata for the exact six `TRTT-VOYAGE/{name}` repositories.
+- Licence paths inspected: `qmk_firmware/LICENSE`; `rails/LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING`; `rails-jsdom/LICENSE`; `rea/LICENSE`; `react/LICENSE`; `reactionview/LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING`.
+- All evidence is a snapshot, not a legal opinion or a source-readiness approval.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
