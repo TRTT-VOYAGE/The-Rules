@@ -1,9 +1,9 @@
 # T-14 — Repository Passport Batch 07
 
-**Inventory range:** #26–#31  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Baseline:** `dfd2de263f7028c39e33a12b66e72f8a191d1781` (main, after T-12 merge)  
-**Prepared:** 2026-12-10  
+**Inventory range:** #26–#31
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Baseline:** `dfd2de263f7028c39e33a12b66e72f8a191d1781` (main, after T-12 merge)
+**Prepared:** 2026-12-10
 **Method:** Read-only GitHub REST repository metadata lookup; no source repository was modified.
 
 ## Scope and evidence boundary
