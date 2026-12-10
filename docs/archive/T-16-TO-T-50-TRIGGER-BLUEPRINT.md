@@ -365,6 +365,43 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner, report
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: the six linked root `LICENSE` files in the table above.
 
+### T-25 — Repository passport batch 18 (#86–#91)
+
+**Execution date:** 2026-12-10  
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #86–#91.  
+**Snapshot scope:** live GitHub repository metadata and root licence-file checks on each reported default branch.
+
+| # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 86 | [ExData_Plotting1](https://github.com/TRTT-VOYAGE/ExData_Plotting1) | 1475091552 | Public | No | `master` | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 87 | [financial-services](https://github.com/TRTT-VOYAGE/financial-services) | 1487691632 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/financial-services/blob/main/LICENSE): Apache License 2.0 |
+| 88 | [firecrawl](https://github.com/TRTT-VOYAGE/firecrawl) | 1473786347 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/firecrawl/blob/main/LICENSE): GNU Affero General Public License v3 (AGPL-3.0) |
+| 89 | [flirextractor](https://github.com/TRTT-VOYAGE/flirextractor) | 1483257155 | Public | No | `master` | [`LICENSE.md`](https://github.com/TRTT-VOYAGE/flirextractor/blob/master/LICENSE.md): GNU General Public License v3 (GPL-3.0) |
+| 90 | [flutter](https://github.com/TRTT-VOYAGE/flutter) | 1475136122 | Public | No | `master` | [`LICENSE`](https://github.com/TRTT-VOYAGE/flutter/blob/master/LICENSE): BSD 3-Clause-style terms; copyright 2014 The Flutter Authors |
+| 91 | [flutter_login_ui](https://github.com/TRTT-VOYAGE/flutter_login_ui) | 1483253400 | Public | No | `master` | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+
+All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. For `ExData_Plotting1` and `flutter_login_ui`, the finding is limited to the five exact root filenames tested; it does not prove that no licence, notices or licensing metadata exist elsewhere.
+
+### T-25 verification boundaries
+
+- **PASS —** six inventory names (#86–#91) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** four root licence files fetched and identified: Apache-2.0 (`financial-services`), AGPL-3.0 (`firecrawl`), GPL-3.0 (`flirextractor`) and BSD 3-Clause-style terms (`flutter`).
+- **NOT VERIFIED —** no matching root licence file found at the five tested paths for `ExData_Plotting1` and `flutter_login_ui`. Do not infer public-domain status or permission to reuse.
+- **LICENCE OBLIGATION —** `firecrawl` declares AGPL-3.0, which has network-use source-offer obligations for modified versions used to provide network services; assess the exact scope and compliance before integrating or operating a modified version.
+- **LICENCE OBLIGATION —** `flirextractor` declares GPL-3.0; assess corresponding-source, notice and distribution obligations before incorporating or distributing derivative work.
+- **NOT VERIFIED —** fork parent / upstream origin: the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-25 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#86–#91).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: the four linked root licence files in the table above.
+- Missing-file checks: the five exact root candidate paths listed above returned 404 for `ExData_Plotting1` and `flutter_login_ui`.
+
 ## Accumulation log
 
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
