@@ -205,6 +205,7 @@ This directory lists only public repositories designated for public discovery. O
 - [Security Policy](SECURITY.md)
 - [Contribution Guide](CONTRIBUTING.md)
 - [License and attribution terms](LICENSE)
+- [Third-party provenance and dependency register](docs/THIRD-PARTY-PROVENANCE-AND-DEPENDENCY-REGISTER.md)
 - [Quality & Readiness 10-Gate Scorecard](docs/QUALITY-AND-READINESS-RUBRIC-V1.md)
 
 **Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current trigger freeze: **T-0 through T-99 only**. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
