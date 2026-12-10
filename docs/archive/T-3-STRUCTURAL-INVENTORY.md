@@ -1,10 +1,10 @@
 # T-3 — Archive Structural Inventory & Deduplication Audit
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Source file:** [docs/archive/README-PRE-PORTAL-2026-12-10.md](README-PRE-PORTAL-2026-12-10.md)  
-**Observed source branch:** `main`  
-**Observed source blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
-**Audit type:** Read-only structural inspection; this report is additive.  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Source file:** [docs/archive/README-PRE-PORTAL-2026-12-10.md](README-PRE-PORTAL-2026-12-10.md)
+**Observed source branch:** `main`
+**Observed source blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
+**Audit type:** Read-only structural inspection; this report is additive.
 **Scope:** TheRules Archive only. No other repository, production system, paid service or live website was accessed or changed.
 
 > **Purpose:** Turn the T-0 initial observations into an evidence-backed structural map before any archive content is moved, rewritten, consolidated or deleted.
@@ -105,5 +105,5 @@ The current monolithic Archive remains the source of truth until a separately re
 
 **T-3 result:** Structural inventory and exact duplicate detection are documented. The source Archive remains unchanged. This is not a completed Archive migration, not a live SEO audit, and not proof that the Digital Factory is fully operational.
 
-**BROTHERHOOD · VISION · INNOVATION · TRUTH**  
+**BROTHERHOOD · VISION · INNOVATION · TRUTH**
 **WE ARE NOT A USER. WE ARE THE OS!**
