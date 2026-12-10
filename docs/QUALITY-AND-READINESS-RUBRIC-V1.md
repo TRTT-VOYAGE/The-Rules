@@ -62,7 +62,7 @@ This is a strict gate score, not a subjective design rating. It records the last
 
 ## Current PR candidate evidence — PR #80
 
-**Candidate head:** 0f22111be3bed2ebb9d883caeea25e86b2fa90aa  
+**Code-bearing candidate commit (all listed checks passed):** 0f22111be3bed2ebb9d883caeea25e86b2fa90aa. This scorecard update is documentation-only.  
 **PR:** [#80 — TheRules 10-gate hardening](https://github.com/TRTT-VOYAGE/TheRules/pull/80)  
 **State:** OPEN · Owner review required · not merged.
 
