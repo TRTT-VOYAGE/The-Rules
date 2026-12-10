@@ -1,6 +1,6 @@
 # TheRules — Quality & Readiness 10-Gate Scorecard
 
-**Owner:** Abu Taher · TRTT Voyage  
+**Owner:** Abu Taher · TRTT Voyage
 **Scope:** TheRules repository, its public GitHub Pages portal and its documented governance role.
 
 ## Scoring rule
@@ -46,5 +46,5 @@ The repository earns **10/10 only when all ten gates below are PASS with current
 - **Below 10/10:** report the exact gate(s) not yet PASS and the evidence or Owner action needed.
 - The Owner alone decides merge, production deployment, publication, paid services and protected settings changes.
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **CEO = ABU TAHER · GSTACK = WORKER · THE RULES = CONSTITUTION**
