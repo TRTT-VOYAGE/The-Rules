@@ -62,7 +62,7 @@ This is a strict gate score, not a subjective design rating. It records the last
 
 ## Current PR candidate evidence — PR #80
 
-**Code-bearing candidate commit (all listed checks passed):** 0f22111be3bed2ebb9d883caeea25e86b2fa90aa. This scorecard update is documentation-only.
+**Code-bearing candidate commit (all listed checks passed):** 2843f8edf7be9b521cfaff3fb8ee5bb88b6a0db6. The evidence below is from this exact commit.
 **PR:** [#80 — TheRules 10-gate hardening](https://github.com/TRTT-VOYAGE/TheRules/pull/80)
 **State:** OPEN · Owner review required · not merged.
 
@@ -74,29 +74,29 @@ This is a strict gate score, not a subjective design rating. It records the last
 | 4 | Security controls | **FAIL** | Main branch is unprotected; required status checks are disabled. The workflow permission scopes are narrower and force-push was removed, but those code changes do not replace branch protection. |
 | 5 | License and provenance | **NOT VERIFIED** | Custom license scope and known upstream notices documented. Full image/font provenance and committed lockfile/package-license inventory remain incomplete. |
 | 6 | Engineering and stack integrity | **PASS** | Vanilla Pages source and separate Next.js build boundary preserved; Pages artifact and Next.js build succeeded. |
-| 7 | Automated verification | **PASS** | Repository Quality includes npm audit (0 vulnerabilities), governance verifier, portal verifier and 10 GSTACK unit tests; Security Policy Validation and Pages artifact build passed on candidate head. |
+| 7 | Automated verification | **PASS** | Repository Quality includes npm audit (0 vulnerabilities), governance verifier, portal verifier and 35 Python unit tests across GSTACK, Ashes Diamond and TRTT Skill Engine; Security Policy Validation, GSTACK Quality Gate, Pages artifact build and Next.js production build all passed on this candidate commit. |
 | 8 | Accessibility | **NOT TESTED** | Rendered keyboard-only and screen-reader testing still needs to be performed. |
 | 9 | Responsive experience | **NOT TESTED** | Rendered five-width checks still need to be performed. |
-| 10 | Public discovery and operations | **NOT VERIFIED** | PR artifact build succeeded; actual public Pages URL reachability and live dashboard freshness could not be independently confirmed in browser. |
+| 10 | Public discovery and operations | **NOT VERIFIED** | PR artifact build succeeded. A post-deploy URL and dashboard-freshness smoke check is now part of the deployment workflow, but it is skipped for PRs and awaits Owner merge/deployment. |
 
 **Strict PR candidate score: 5/10 PASS, 1 FAIL, 2 NOT VERIFIED, 2 NOT TESTED.** The candidate is materially stronger, but it is not 10/10 and must not be described as fully hardened.
 
 ### Candidate evidence links
 
-- [Repository Quality — npm audit, governance, portal and 10 unit tests](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696005)
-- [Security Policy Validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696037)
-- [GSTACK Quality Gate](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486695973)
-- [Pages build and privacy-checked artifact](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696027) — deploy intentionally skipped for PR
-- [Next.js Hero QA and production build](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696101)
-- [Account dashboard PR validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696030)
-- [Contribution graph PR validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696010)
+- [Repository Quality — npm audit, governance, portal and 10 unit tests](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48487220752)
+- [Security Policy Validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48487220671)
+- [GSTACK Quality Gate](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48487220746)
+- [Pages build and privacy-checked artifact](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48487220614) — deploy intentionally skipped for PR
+- [Next.js Hero QA and production build](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48487220579)
+- [Account dashboard PR validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48487220698)
+- [Contribution graph PR validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48487220796)
 
 ### Owner actions required for 10/10
 
 1. Protect main in GitHub Settings: require pull requests, require the always-running Repository Quality check, block force pushes and branch deletion. Keep Owner review/merge authority; do not require a self-approval review from the sole Owner.
 2. Perform and record keyboard-only and screen-reader testing.
 3. Perform and record actual rendered checks at 360, 390, 768, 1024 and 1440 pixels.
-4. Open the public Pages URL in a real browser and verify the current dashboard timestamp/data freshness.
+4. Merge only after Owner review; the new post-deploy smoke check must pass for public URL reachability and dashboard freshness.
 5. Confirm the creator/source and rights for local media and font assets; add and commit a reproducible npm lockfile with package-license review.
 
 ## Evidence still required beyond source inspection
