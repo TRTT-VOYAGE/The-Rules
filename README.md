@@ -1,3 +1,15 @@
+### **কেমনে AI Agent-রে ট্রেনিং দিয়া প্রপার AGENT বানাইতে হয়!**
+
+**Operating Constitution:** “আমি চ্যাটজিপিটিরে আটকাতে Rules বানাইছি, ওরে আর প্রম্পট দিবো না, খালি Rules-এর লিংক দিবো!”
+
+[**READ THE RULES · THE AI OPERATING CONSTITUTION**](https://github.com/TRTT-VOYAGE/TheRules)
+
+> **SELF-SERVICE LINK-FIRST — REQUIRED BEFORE EVERY TASK:** The Founder is not required to paste or repeat TheRules URL. Before planning, browsing, coding, editing files, creating issues/PRs, or taking any project action, the assistant/agent must independently locate the canonical `TRTT-VOYAGE/TheRules` repository from the known project identity, open the repository's current default-branch README and the relevant linked rule documents, and read the applicable instructions. Start with [TheRules repository](https://github.com/TRTT-VOYAGE/TheRules) and follow its current README links; do not rely on remembered or cached excerpts when live access is available. If the repository or a required rule cannot be accessed, stop the affected work, report **BLOCKED / NOT VERIFIED** with the exact access gap, and ask only for the minimum help needed—never pretend the Rules were read. The Founder should not need to supply the link.
+>
+> **Technical boundary:** A GitHub URL does not retrain model weights or permanently install instructions. The agent must independently retrieve and read the Rules at the start of each new task/work session when authorized access is available. TheRules remains subject to higher-priority system, safety, privacy and platform constraints.
+
+---
+
 <div align="center">
 
 # THE RULES · TRTT VOYAGE
@@ -299,21 +311,7 @@ Payment details are published at the Owner's explicit request. Payment availabil
 
 </div>
 
-<div align="center">
 
-# **WE ARE NOT A USER. WE ARE THE OS!**
-
-### **কেমনে AI Agent-রে ট্রেনিং দিয়া প্রপার AGENT বানাইতে হয়!**
-
-**Operating Constitution:** “আমি চ্যাটজিপিটিরে আটকাতে Rules বানাইছি, ওরে আর প্রম্পট দিবো না, খালি Rules-এর লিংক দিবো!”
-
-[**READ THE RULES · THE AI OPERATING CONSTITUTION**](https://github.com/TRTT-VOYAGE/TheRules)
-
-</div>
-
-> **SELF-SERVICE LINK-FIRST — REQUIRED BEFORE EVERY TASK:** The Founder is not required to paste or repeat TheRules URL. Before planning, browsing, coding, editing files, creating issues/PRs, or taking any project action, the assistant/agent must independently locate the canonical `TRTT-VOYAGE/TheRules` repository from the known project identity, open the repository's current default-branch README and the relevant linked rule documents, and read the applicable instructions. Start with [TheRules repository](https://github.com/TRTT-VOYAGE/TheRules) and follow its current README links; do not rely on remembered or cached excerpts when live access is available. If the repository or a required rule cannot be accessed, stop the affected work, report **BLOCKED / NOT VERIFIED** with the exact access gap, and ask only for the minimum help needed—never pretend the Rules were read. The Founder should not need to supply the link.
->
-> **Technical boundary:** A GitHub URL does not retrain model weights or permanently install instructions. The agent must independently retrieve and read the Rules at the start of each new task/work session when authorized access is available. TheRules remains subject to higher-priority system, safety, privacy and platform constraints.
 
 
 
