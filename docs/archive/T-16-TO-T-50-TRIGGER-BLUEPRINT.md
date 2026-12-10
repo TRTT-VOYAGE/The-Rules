@@ -19,6 +19,7 @@
 | T-16 | Repository inventory entries #32–#37; GitHub API metadata passport | This document, section below | Metadata capture PASS; deeper audits NOT TESTED |
 | T-17 | Repository inventory entries #38–#43; live GitHub metadata + root LICENSE passport | This document, section below | Metadata/license capture PASS; fork provenance and deeper audits NOT VERIFIED / NOT TESTED |
 | T-18 | Repository inventory entries #44–#49; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; five licence files captured; one root licence unresolved; fork provenance NOT VERIFIED; deeper audits NOT TESTED |
+| T-19 | Repository inventory entries #50–#55; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; two licence files captured; four root licences unresolved; fork provenance NOT VERIFIED; deeper audits NOT TESTED |
 
 ## T-16 — Repository Passport Batch 08
 
@@ -131,6 +132,45 @@ All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibi
   - [codex-autorunner LICENSE](https://github.com/TRTT-VOYAGE/codex-autorunner/blob/main/LICENSE)
   - [coding-interview-university LICENSE.txt](https://github.com/TRTT-VOYAGE/coding-interview-university/blob/main/LICENSE.txt)
   - `code-catalog-python`: root candidates `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` returned 404.
+
+
+
+## T-19 — Repository Passport Batch 11
+
+**Execution date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #50–#55.
+**Snapshot scope:** live GitHub repository metadata via `get_repo`, plus root licence-file discovery/read on each repository's reported default branch.
+
+| Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 50 | `TRTT-VOYAGE/COMP3206MachineLearningLabs` | 1483258098 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 51 | `TRTT-VOYAGE/Complete-Python-3-Bootcamp` | 1475073235 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 52 | `TRTT-VOYAGE/computer-science-flash-cards` | 1475055592 | Public | No | main | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 53 | `TRTT-VOYAGE/convert2mermaid` | 1483263763 | Public | No | main | `LICENSE`: MIT; copyright Tyler Long (2017–2020) |
+| 54 | `TRTT-VOYAGE/core` | 1475127591 | Public | No | dev | `LICENSE.md`: Apache License 2.0 |
+| 55 | `TRTT-VOYAGE/courses` | 1475139151 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+
+All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. For the four repositories with no matching file, the finding is limited to the five exact root filenames tested; it does not prove that no licence, notices, or licensing metadata exist elsewhere.
+
+### T-19 verification boundaries
+
+- **PASS —** six inventory names (#50–#55) matched to six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** two root licence files fetched and identified: `convert2mermaid` MIT and `core` Apache License 2.0.
+- **NOT VERIFIED —** root licence file not found at the five tested paths for `COMP3206MachineLearningLabs`, `Complete-Python-3-Bootcamp`, `computer-science-flash-cards`, and `courses`. Do not infer public-domain status or permission to reuse.
+- **NOT VERIFIED —** fork parent / upstream origin: the available `get_repo` response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- **Caution —** preserve original copyright and licence notices. No upstream repository was modified and no upstream code was copied.
+
+### T-19 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#50–#55).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence:
+  - [convert2mermaid LICENSE](https://github.com/TRTT-VOYAGE/convert2mermaid/blob/main/LICENSE)
+  - [core LICENSE.md](https://github.com/TRTT-VOYAGE/core/blob/dev/LICENSE.md)
+  - Four other repositories: the five exact root licence candidate paths listed in the table returned 404.
 
 ## Accumulation log
 
