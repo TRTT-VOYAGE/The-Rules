@@ -1,8 +1,8 @@
 # Third-Party Provenance & Dependency Register
 
-**Repository:** TRTT-VOYAGE/TheRules  
-**Owner:** Abu Taher · TRTT Voyage  
-**Register status:** Partial inventory; completeness is NOT VERIFIED.  
+**Repository:** TRTT-VOYAGE/TheRules
+**Owner:** Abu Taher · TRTT Voyage
+**Register status:** Partial inventory; completeness is NOT VERIFIED.
 **Last reviewed:** 2026-12-10
 
 ## Purpose and scope
