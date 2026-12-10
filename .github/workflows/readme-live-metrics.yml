@@ -28,7 +28,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Prepare Owner-review branch without force-push
+      - name: Prepare Owner-review branch with fast-forward-only push
         shell: bash
         run: |
           set -euo pipefail
