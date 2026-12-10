@@ -1,14 +1,14 @@
 # T-5 — Archive Inbound-Link & Heading-Anchor Audit
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Audited branch:** `main`  
-**Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`  
-**Archive blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Audited branch:** `main`
+**Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`
+**Archive blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
 **Method:** read-only GitHub tree inventory and file-content inspection; no links or source content changed.
 
 ## 1. Coverage
 
-- **43/43 Markdown files** in the repository tree were fetched and searched.
+- **50/50 Markdown files** in the repository tree were fetched and searched.
 - **24 additional text/source files** were sampled across HTML, JavaScript/TypeScript, Python, workflow YAML and scripts.
 - Binary assets, SVG/CSS assets and every remaining non-Markdown file were not exhaustively scanned. Therefore this is a complete Markdown-reference audit plus a targeted source-file sample—not a claim of exhaustive byte-for-byte repository-wide scanning.
 - GitHub code search was also queried, but returned no usable indexed results for the Archive paths. The audit relies on fetched file contents, not code-search absence.
@@ -23,12 +23,12 @@
 | `docs/archive/T-4-SECTION-CROSSWALK.md` | 4 | Source path to original Archive | Crosswalk source declaration |
 | `docs/archive/T-4-SECTION-CROSSWALK.md` | 122 | Textual record of README inbound link | Inventory evidence, not a second live link |
 
-**Unique live inbound file links from outside the Archive:** 2 (README and T-3 report).  
-**Self-reference:** 1.  
-**T-4 recorded references:** 2 textual records; one describes the README link.  
+**Unique live inbound file links from outside the Archive:** 2 (README and T-3 report).
+**Self-reference:** 1.
+**T-4 recorded references:** 2 textual records; one describes the README link.
 **Inbound Markdown links with a heading fragment (`#anchor`):** 0 found.
 
-No matching Archive-file or Archive-folder references were found in the other 42 Markdown files. The 24 sampled non-Markdown source files also contained no matching Archive-path references.
+No matching Archive-file or Archive-folder references were found in the other 49 Markdown files. The 24 sampled non-Markdown source files also contained no matching Archive-path references.
 
 ## 3. Heading and anchor collision audit
 
@@ -57,7 +57,7 @@ These are duplicate-anchor risks if the Archive is ever split, reordered or link
 | Check | Result | Evidence |
 |---|---|---|
 | Fetch current Archive from main | PASS | Blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`, 1,434 lines |
-| Enumerate Markdown files | PASS | 43 files from the recursive repository tree |
+| Enumerate Markdown files | PASS | 50 files from the recursive repository tree |
 | Search Markdown for Archive path references | PASS | 5 matching lines in 4 Markdown files |
 | Count unique external inbound file links | PASS | 2 (README and T-3 report) |
 | Search Markdown for Archive fragment links | PASS | 0 matches |
