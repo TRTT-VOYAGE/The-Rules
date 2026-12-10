@@ -1421,3 +1421,9 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 
 
 </details>
+
+
+## README history and recovery
+
+- [Original README before the Master Portal update (10 December 2026)](docs/archive/README-PRE-PORTAL-2026-12-10.md) — preserved verbatim from commit [13707bc](https://github.com/TRTT-VOYAGE/TheRules/commit/13707bc47f2bc586f54f1a254d7c94503090c559).
+- The original remains available in Git history; this archive file is an additional, easy-to-find snapshot. The current README remains the active landing page.
