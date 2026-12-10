@@ -58,7 +58,7 @@ The public GitHub Pages experience brings the constitution, project directory, s
 | TRTTVOYAGE | Main website and ecosystem entry point |
 | DR-DK-SAAS-NEW | SaaS product portfolio |
 | TRTT Voyage Publishing Website | Publishing and editorial platform |
-| DK-IDEAS-GODOWN | Owner-controlled ideas and research warehouse |
+| Owner-controlled research archive | Private reference materials; intentionally excluded from the public directory |
 
 ## Technology & Experience Standards
 
@@ -86,6 +86,8 @@ Use only evidence-backed labels: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLO
 ## Current Product Boundary
 
 The portal is a static GitHub Pages experience with a GitHub account intelligence dashboard. It is **not** a multi-tenant SaaS product: customer OAuth onboarding, tenant isolation, billing, subscriptions and private customer workspaces are not implemented by this change.
+
+**Two separate code surfaces:** GitHub Pages publishes only the Vanilla HTML/CSS/JavaScript site from `site/` through `.github/workflows/github-pages-dashboard.yml`. The root `app/` Next.js Hero is a separate build/QA surface: `.github/workflows/nextjs-hero.yml` runs source checks and a production build, but it does not deploy the app. It is not the GitHub Pages runtime and does not override TheRules' Vanilla stack lock.
 
 ---
 
@@ -174,12 +176,13 @@ GitHub SEO Spider Web is the proposed, Owner-approved SEO crawler and evidence-r
 
 ### First-party project directory
 
-These are the Owner's named TRTT Voyage project repositories. Private repositories remain access-controlled; linking a private repository does not make its contents public.
+This directory lists only public repositories designated for public discovery. Owner-controlled private archives and backups are intentionally excluded; their names, links and contents are not part of this directory.
 
 | Project | Repository |
 |---|---|
 | Sovereign AI operating system | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) |
 | Constitution, governance and agent rules | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) |
+| Main website and ecosystem hub | [TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE) |
 | Owner command and memory hub | [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) |
 | SaaS portfolio | [DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) |
 | Python learning and exercises | [TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) |
@@ -187,10 +190,8 @@ These are the Owner's named TRTT Voyage project repositories. Private repositori
 | Public utility tools | [Private Algorithm Free Utility Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) |
 | Founder profile repository | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) |
 | Publishing and editorial website | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) |
-| Ideas and research warehouse | [DK-IDEAS-GODOWN — Owner-controlled](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) |
-| Private archive | [Diamond King Private Vault — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) |
 
-**Repository boundary:** The backup repositories and Private Vault are not public product downloads. The Ideas Godown is a research/reference warehouse; third-party projects inside it are not automatically Owner-authored or approved for reuse. Always inspect provenance, licence, security and commercial-use rights before reuse.
+**Repository boundary:** Public links do not imply that every feature is deployed or that every file is Owner-authored. Research materials and third-party projects require independent provenance, licence, security and commercial-use review before reuse.
 
 ### Rules, standards and governance
 
@@ -204,6 +205,7 @@ These are the Owner's named TRTT Voyage project repositories. Private repositori
 - [Security Policy](SECURITY.md)
 - [Contribution Guide](CONTRIBUTING.md)
 - [License and attribution terms](LICENSE)
+- [Quality & Readiness 10-Gate Scorecard](docs/QUALITY-AND-READINESS-RUBRIC-V1.md)
 
 **Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current trigger freeze: **T-0 through T-99 only**. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
 
@@ -261,8 +263,9 @@ Payment details are published at the Owner's explicit request. Payment availabil
 
 👉 [Humans Understand AI, AI Does Not Drive Humans!](https://trttvoyage.com/2026/12/humans-understand-ai-ai-does-not-drive-humans-github-is-everything-human-is-the-craftsman.html)
 
-### 🕸️ My Other 10 Factories
+### 🕸️ Other Public TRTT Voyage Projects
 
+- [TRTTVOYAGE — Main website hub](https://github.com/TRTT-VOYAGE/TRTTVOYAGE)
 - [SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
 - [TRTT-Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
 - [SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
@@ -270,10 +273,7 @@ Payment details are published at the Owner's explicit request. Payment availabil
 - [JOURNEY](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 - [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)
 - [Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)
-- [ALL-BACK-UP — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)
-- [VAULT — Private](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)
-- [IDEAS-GODOWN — Private](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
-
+- [Free Utility Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub)
 ---
 
 <div align="center">
@@ -1175,7 +1175,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 70. [TRTT-VOYAGE/digraph-degree-distribution](https://github.com/TRTT-VOYAGE/digraph-degree-distribution) · Public
 71. [TRTT-VOYAGE/dio-lab-open-source](https://github.com/TRTT-VOYAGE/dio-lab-open-source) · Public
 72. [TRTT-VOYAGE/django](https://github.com/TRTT-VOYAGE/django) · Public
-73. [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) · **PRIVATE — Owner access only**
+73. [Owner-controlled private repository omitted from this public index] · **PRIVATE — name and URL intentionally withheld**
 74. [TRTT-VOYAGE/DO180-apps](https://github.com/TRTT-VOYAGE/DO180-apps) · Public
 75. [TRTT-VOYAGE/docker-ghost-template](https://github.com/TRTT-VOYAGE/docker-ghost-template) · Public
 76. [TRTT-VOYAGE/docker-nuke](https://github.com/TRTT-VOYAGE/docker-nuke) · Public
@@ -1340,10 +1340,10 @@ This directory is generated from the repository inventory snapshot dated **08 De
 235. [TRTT-VOYAGE/TRTT-OS](https://github.com/TRTT-VOYAGE/TRTT-OS) · Public
 236. [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) · Public
 237. [TRTT-VOYAGE/TRTT-README](https://github.com/TRTT-VOYAGE/TRTT-README) · Public
-238. [TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) · **PRIVATE — Owner access only**
+238. [Owner-controlled private repository omitted from this public index] · **PRIVATE — name and URL intentionally withheld**
 239. [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) · Public
-240. [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) · **PRIVATE — Owner access only**
-241. [TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE) · **PRIVATE — Owner access only**
+240. [Owner-controlled private repository omitted from this public index] · **PRIVATE — name and URL intentionally withheld**
+241. [Owner-controlled private repository omitted from this public index] · **PRIVATE — name and URL intentionally withheld**
 242. [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) · Public
 243. [TRTT-VOYAGE/TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) · Public
 244. [TRTT-VOYAGE/tutorials](https://github.com/TRTT-VOYAGE/tutorials) · Public
@@ -1378,6 +1378,8 @@ This directory is generated from the repository inventory snapshot dated **08 De
 
 
 **TheRules is free to use — no payment or license fee is required.**
+
+**License classification:** The repository uses a custom permission license, not an OSI-approved open-source license. GitHub may therefore display `Other` / `NOASSERTION`; this is expected for the current custom terms. The license covers only original first-party materials expressly identified in the file. Third-party materials retain their own licenses.
 
 This repository is shared under the custom **TRTT Voyage Free Use, Attribution
 & Original-Materials Preservation License** in the [LICENSE](LICENSE) file.
@@ -1426,4 +1428,4 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 ## README history and recovery
 
 - [Original README before the Master Portal update (10 December 2026)](docs/archive/README-PRE-PORTAL-2026-12-10.md) — preserved verbatim from commit [13707bc](https://github.com/TRTT-VOYAGE/TheRules/commit/13707bc47f2bc586f54f1a254d7c94503090c559).
-- The original remains available in Git history; this archive file is an additional, easy-to-find snapshot. The current README remains the active landing page.
+- The original remains available in Git history; this archive file is an additional, byte-for-byte historical snapshot requested by the Owner. It predates the current public-directory privacy cleanup and may contain legacy directory entries. Use the current README and live portal as the authoritative public directory; the archive is historical only.
