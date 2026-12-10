@@ -858,74 +858,38 @@ flowchart TB
 
 | CONTRIBUTION INTELLIGENCE | PR OPERATIONS | DATA FRESHNESS |
 |:---:|:---:|:---:|
-| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **09 Dec 2026, 08:28 CET**<br>Europe/Rome · auto-refresh |
+| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **10 Dec 2026, 07:02:18 CET**<br>Europe/Rome · auto-refresh |
 
 ### 📈 Account activity · rolling 12 months
 
 [![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
 
-<div align="center">
-
-### 💎 ACCOUNT ACTIVITY · TENANT 001
-
-**TRTT VOYAGE GITHUB ANALYTICS WORKSPACE**
-
-<sub>Account-level contribution intelligence · Rolling 12-month reporting period</sub>
-
-</div>
-
-| WORKSPACE FEATURE | LIVE DATA CONTRACT |
-|:---|:---|
-| **Connected account** | [@TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) |
-| **Primary metric view** | Official GitHub contribution calendar · rolling 12 months |
-| **Source artifact** | [Generated contribution SVG](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg) |
-| **Refresh schedule** | Every 15 minutes target · scheduled GitHub Actions workflow |
-| **Delivery surface** | Tenant workspace · README dashboard · cached SVG |
-| **Data ownership** | GitHub calculates contribution eligibility; this workspace displays the returned calendar |
-
-<div align="center">
-
-**ACCOUNT ACTIVITY HEATMAP · LIVE SVG**
-
-[![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
-
-[Open GitHub Account](https://github.com/TRTT-VOYAGE) · [Contribution Workflow](.github/workflows/github-profile-contributions.yml)
-
-</div>
-
-**Data source & refresh behavior:** The heatmap uses GitHub's official GraphQL contribution calendar. GitHub determines which commits, pull requests, issues and reviews count. The scheduled workflow targets a 15-minute refresh; GitHub image/CDN caching may delay what a visitor sees. A refresh target is not a guarantee of instant visual updates.
-
-**Privacy & access tier:** The default workflow token may show public contributions only. Private contribution counts require the optional `PROFILE_READ_TOKEN` Actions secret with `read:user` scope and the account's profile visibility setting. Never expose the token in README content, SVGs, logs or committed files.
-
-**Metric integrity:** No contribution total is hard-coded. The displayed calendar is GitHub-sourced account activity, not the repository PR totals shown in the separate PR ledger below.
-
-<sub><strong>SaaS scope truth:</strong> This is the live account dashboard for Tenant 001 inside a SaaS-style, expansion-ready workspace. Multi-user OAuth onboarding, customer-managed tenant isolation, hosted subscriptions and billing are not implemented by this README presentation.</sub>
 <sub>Official GitHub GraphQL contribution calendar. GitHub determines which commits, pull requests, issues and reviews count. Refresh target: every 15 minutes; GitHub image/CDN caching may delay display. The default workflow token may show public contributions only. Private contribution counts require the optional <code>PROFILE_READ_TOKEN</code> secret with <code>read:user</code> scope and the account's profile visibility setting. No contribution total is hard-coded.</sub>
 
 ### 🔀 Repository PR & merge operations
 
 | TOTAL PRs | OPEN | MERGED | CLOSED · NOT MERGED |
 |---:|---:|---:|---:|
-| **34** | **0** | **33** | **1** |
+| **79** | **0** | **65** | **14** |
 
 | LATEST PR | LATEST MERGE | TODAY · OPENED | TODAY · MERGED |
 |:---|:---|---:|---:|
-| [#34](https://github.com/TRTT-VOYAGE/TheRules/pull/34) | [#34](https://github.com/TRTT-VOYAGE/TheRules/pull/34) · 09 Dec 2026, 08:01 CET | **12** | **12** |
+| [#79](https://github.com/TRTT-VOYAGE/TheRules/pull/79) | [#79](https://github.com/TRTT-VOYAGE/TheRules/pull/79) · 10 Dec 2026, 07:02:10 CET | **3** | **3** |
 
 ### 🧾 Recent PR activity · Italy time
 
 | PR | OPENED | MERGED | STATE |
 |:---|:---|:---|:---:|
-| [#34](https://github.com/TRTT-VOYAGE/TheRules/pull/34) | 09 Dec 2026, 07:46 CET | 09 Dec 2026, 08:01 CET | MERGED |
-| [#33](https://github.com/TRTT-VOYAGE/TheRules/pull/33) | 09 Dec 2026, 01:39 CET | 09 Dec 2026, 01:40 CET | MERGED |
-| [#32](https://github.com/TRTT-VOYAGE/TheRules/pull/32) | 09 Dec 2026, 01:35 CET | 09 Dec 2026, 01:37 CET | MERGED |
-| [#31](https://github.com/TRTT-VOYAGE/TheRules/pull/31) | 09 Dec 2026, 01:30 CET | 09 Dec 2026, 01:31 CET | MERGED |
-| [#30](https://github.com/TRTT-VOYAGE/TheRules/pull/30) | 09 Dec 2026, 01:25 CET | 09 Dec 2026, 01:27 CET | MERGED |
-| [#29](https://github.com/TRTT-VOYAGE/TheRules/pull/29) | 09 Dec 2026, 01:20 CET | 09 Dec 2026, 01:20 CET | MERGED |
-| [#28](https://github.com/TRTT-VOYAGE/TheRules/pull/28) | 09 Dec 2026, 00:59 CET | 09 Dec 2026, 01:03 CET | MERGED |
-| [#27](https://github.com/TRTT-VOYAGE/TheRules/pull/27) | 09 Dec 2026, 00:58 CET | 09 Dec 2026, 01:09 CET | MERGED |
+| [#79](https://github.com/TRTT-VOYAGE/TheRules/pull/79) | 10 Dec 2026, 06:20:51 CET | 10 Dec 2026, 07:02:10 CET | MERGED |
+| [#78](https://github.com/TRTT-VOYAGE/TheRules/pull/78) | 10 Dec 2026, 05:49:56 CET | 10 Dec 2026, 05:50:59 CET | MERGED |
+| [#77](https://github.com/TRTT-VOYAGE/TheRules/pull/77) | 10 Dec 2026, 00:48:27 CET | 10 Dec 2026, 05:41:34 CET | MERGED |
+| [#76](https://github.com/TRTT-VOYAGE/TheRules/pull/76) | 09 Dec 2026, 23:39:52 CET | 09 Dec 2026, 23:42:50 CET | MERGED |
+| [#75](https://github.com/TRTT-VOYAGE/TheRules/pull/75) | 09 Dec 2026, 23:30:06 CET | 09 Dec 2026, 23:33:08 CET | MERGED |
+| [#74](https://github.com/TRTT-VOYAGE/TheRules/pull/74) | 09 Dec 2026, 23:23:34 CET | 09 Dec 2026, 23:24:27 CET | MERGED |
+| [#73](https://github.com/TRTT-VOYAGE/TheRules/pull/73) | 09 Dec 2026, 23:16:37 CET | 09 Dec 2026, 23:22:54 CET | MERGED |
+| [#72](https://github.com/TRTT-VOYAGE/TheRules/pull/72) | 09 Dec 2026, 23:01:10 CET | 09 Dec 2026, 23:07:55 CET | MERGED |
 
-**History:** [Machine-readable PR history](data/readme-metrics/history.json) · [Refresh workflow](.github/workflows/readme-live-metrics.yml) · refresh target: 15 minutes
+**History:** 1 daily snapshot(s) · [Machine-readable PR history](data/readme-metrics/history.json) · [Workflow](.github/workflows/readme-live-metrics.yml)
 
 ### 🧩 SaaS tenant architecture · expansion-ready
 
