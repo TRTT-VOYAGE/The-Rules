@@ -1429,6 +1429,5 @@ The clock may be stopped or the task marked BLOCKED when access is missing, the 
 
 **T-0 result:** Baseline captured and Factory catalog established. Full Archive restructuring remains in progress; this record does not claim the Digital Factory is complete or operational.
 
-**BROTHERHOOD · VISION · INNOVATION · TRUTH**  
+**BROTHERHOOD · VISION · INNOVATION · TRUTH**
 **WE ARE NOT A USER. WE ARE THE OS!**
-
