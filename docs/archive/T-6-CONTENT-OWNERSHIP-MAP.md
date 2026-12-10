@@ -40,7 +40,7 @@ This is a **section-level ownership map v1**, not a claim that every paragraph h
 
 ## 4. Section ownership register — 92 stable IDs
 
-**Interpretation:** T-4's first destination is treated as the provisional canonical owner. Where T-4 listed multiple systems, the first is the primary owner and the remaining systems are cross-reference facets—not duplicate owners. Rows marked PROVISIONAL require paragraph-level semantic confirmation. IDs 00 are structural wrappers.
+**Interpretation:** T-4 supplies the source IDs and candidate destinations. T-6 applies a semantic owner override where the subject matter clearly belongs to a different canonical system (for example, security, licensing, evidence or change control). Remaining systems are cross-reference facets—not duplicate owners. Rows marked PROVISIONAL require paragraph-level semantic confirmation. IDs 00 are structural wrappers.
 
 | Stable ID | Source lines | Level | Original heading | Canonical owner | Cross-system references | Classification |
 |---|---:|---|---|---|---|---|
@@ -64,7 +64,7 @@ This is a **section-level ownership map v1**, not a claim that every paragraph h
 | AR-018 | 229–277 | H2 | ♟️ DR-DK ORCHESTRATION — CHECKMATE GOVERNANCE | 04 · Production & GitOps | — | FIRST-PASS |
 | AR-019 | 243–248 | H3 | The orchestra and chess metaphors | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-020 | 249–263 | H3 | Mandatory hand-off sequence | 06 · SOP & Knowledge Library | — | PROVISIONAL |
-| AR-021 | 264–277 | H3 | Truth-first status labels | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-021 | 264–277 | H3 | Truth-first status labels | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-022 | 278–313 | H2 | 👑 TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel | 02 · Design System & Pattern Library | 06 · SOP & Knowledge Library | FIRST-PASS |
 | AR-023 | 301–313 | H3 | Current implementation status | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-024 | 314–323 | H2 | 🧠 Anthropic Official Agent Skills | 02 · Design System & Pattern Library | 06 · SOP & Knowledge Library | FIRST-PASS |
@@ -74,28 +74,28 @@ This is a **section-level ownership map v1**, not a claim that every paragraph h
 | AR-028 | 354–496 | H2 | 🌐 TRTT Voyage Technology Standard — Website, SaaS, ERP/EPM & CRM | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-029 | 369–381 | H3 | Architecture principles | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-030 | 382–399 | H3 | Suggested product architecture | 06 · SOP & Knowledge Library | — | PROVISIONAL |
-| AR-031 | 400–409 | H3 | 3. 🤝 Fork Respect & Original Creator Attribution | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-031 | 400–409 | H3 | 3. 🤝 Fork Respect & Original Creator Attribution | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-032 | 410–423 | H3 | 4. 📘 Universal README & Honest Promotion | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-033 | 424–427 | H3 | 5. 🌍 Open Source, Licensing & Third-Party Respect | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-034 | 428–436 | H3 | 6. 👑 Founder & Diamond King Governance | 04 · Production & GitOps | — | FIRST-PASS |
 | AR-035 | 437–452 | H3 | 7. ⚙️ GitOps & Change Management | 04 · Production & GitOps | — | FIRST-PASS |
-| AR-036 | 453–496 | H3 | 8. 🔐 Security & Privacy | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
-| AR-037 | 455–474 | H4 | 🛡️ Security Center | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-036 | 453–496 | H3 | 8. 🔐 Security & Privacy | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
+| AR-037 | 455–474 | H4 | 🛡️ Security Center | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-038 | 475–496 | H4 | Supabase & Database Access Governance | 04 · Production & GitOps | — | FIRST-PASS |
 | AR-039 | 497–550 | H2 | 🤖 DR-DK Agent Engine | 02 · Design System & Pattern Library | 06 · SOP & Knowledge Library | FIRST-PASS |
 | AR-040 | 503–511 | H3 | Agent workflow | 04 · Production & GitOps | — | FIRST-PASS |
 | AR-041 | 512–525 | H3 | Reusable Skill catalogue | 02 · Design System & Pattern Library | 06 · SOP & Knowledge Library | FIRST-PASS |
 | AR-042 | 526–535 | H3 | Non-negotiable execution gates | 06 · SOP & Knowledge Library | — | PROVISIONAL |
-| AR-043 | 536–550 | H3 | Lifecycle evidence contract | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-043 | 536–550 | H3 | Lifecycle evidence contract | 08 · Evidence, Audit & Repository Passport Ledger | 03 · Engineering Standards; 05 · Quality, Security & Compliance | FIRST-PASS |
 | AR-044 | 551–678 | H2 | 👑 TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel | 02 · Design System & Pattern Library | 06 · SOP & Knowledge Library | FIRST-PASS |
 | AR-045 | 574–586 | H3 | Current implementation status | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-046 | 587–626 | H3 | Supabase Cloud Memory — Operational Reference | 07 · Integration & Automation Factory | — | FIRST-PASS |
-| AR-047 | 595–603 | H4 | Security architecture | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-047 | 595–603 | H4 | Security architecture | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-048 | 604–617 | H4 | Verified implementation and honest status | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-049 | 618–626 | H4 | Operating rules | 06 · SOP & Knowledge Library | — | FIRST-PASS |
 | AR-050 | 627–630 | H3 | 9. ❤️ Ethical Business & User Respect | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-051 | 631–651 | H3 | 10. 🧪 Evidence & Quality Reporting | 01 · Factory Architecture & Repository Passport | — | FIRST-PASS |
-| AR-052 | 652–655 | H3 | 11. 📊 Readiness & Continuous Improvement | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-052 | 652–655 | H3 | 11. 📊 Readiness & Continuous Improvement | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-053 | 656–659 | H3 | 12. 🧭 Paused, Archived & Protected Projects | 06 · SOP & Knowledge Library | — | FIRST-PASS |
 | AR-054 | 660–663 | H3 | 13. 🌐 TRTT Voyage Unified Ecosystem | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-055 | 664–678 | H3 | 14. ❤️ Our Commitment | 06 · SOP & Knowledge Library | — | FIRST-PASS |
@@ -104,7 +104,7 @@ This is a **section-level ownership map v1**, not a claim that every paragraph h
 | AR-058 | 710–716 | H3 | Product experience | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-059 | 717–734 | H3 | SaaS architecture | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-060 | 735–743 | H3 | Data lifecycle & trust boundaries | 06 · SOP & Knowledge Library | — | PROVISIONAL |
-| AR-061 | 744–752 | H3 | Privacy, access & scaling | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-061 | 744–752 | H3 | Privacy, access & scaling | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-062 | 753–760 | H3 | Workspace links | 06 · SOP & Knowledge Library | — | PROVISIONAL |
 | AR-063 | 761–853 | H2 | 📊 Live GitHub Account Activity & PR Ledger | 08 · Evidence, Audit & Repository Passport Ledger | — | FIRST-PASS |
 | AR-064 | 766–777 | H3 | 💎 TRTT VOYAGE · GITHUB INTELLIGENCE | 06 · SOP & Knowledge Library | — | PROVISIONAL |
@@ -118,7 +118,7 @@ This is a **section-level ownership map v1**, not a claim that every paragraph h
 | AR-072 | 884–911 | H2 | ⚡ The Six-Stage GitOps | 04 · Production & GitOps | — | FIRST-PASS |
 | AR-073 | 912–940 | H2 | 🧱 Engineering Standards | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
 | AR-074 | 931–940 | H3 | Repository classes | 01 · Factory Architecture & Repository Passport | — | FIRST-PASS |
-| AR-075 | 941–955 | H2 | 🛡️ Truth & Quality Gates | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-075 | 941–955 | H2 | 🛡️ Truth & Quality Gates | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-076 | 956–970 | H2 | 🌐 Platform Responsibilities | 01 · Factory Architecture & Repository Passport | — | FIRST-PASS |
 | AR-077 | 971–997 | H2 | 📰 Publishing & Build Journey · 👑 Owner Governance | 04 · Production & GitOps | — | FIRST-PASS |
 | AR-078 | 978–986 | H3 | Publishing workflow | 04 · Production & GitOps | — | FIRST-PASS |
@@ -126,7 +126,7 @@ This is a **section-level ownership map v1**, not a claim that every paragraph h
 | AR-080 | 998–1003 | H2 | 📚 Read the full rules | 06 · SOP & Knowledge Library | — | FIRST-PASS |
 | AR-081 | 1004–1009 | H2 | 🗺️ 12-Repository Responsibility Map | 01 · Factory Architecture & Repository Passport | — | FIRST-PASS |
 | AR-082 | 1010–1287 | H2 | 🗂️ Complete TRTT Voyage Repository Directory — 251 Repositories | 01 · Factory Architecture & Repository Passport | — | FIRST-PASS |
-| AR-083 | 1288–1326 | H2 | 🛡️ Free Use, Mandatory Attribution & Original Project Preservation | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-083 | 1288–1326 | H2 | 🛡️ Free Use, Mandatory Attribution & Original Project Preservation | 05 · Quality, Security & Compliance | 03 · Engineering Standards | FIRST-PASS |
 | AR-084 | 1327–1338 | H2 | 🧠 Anthropic Official Agent Skills | 02 · Design System & Pattern Library | 06 · SOP & Knowledge Library | FIRST-PASS |
 | AR-085 | 1339–1434 | H2 | 🏭 TRTT VOYAGE DIGITAL FACTORY — T-0 Archive Baseline | 06 · SOP & Knowledge Library | — | FIRST-PASS |
 | AR-086 | 1343–1354 | H3 | T-0 scope and evidence | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
@@ -135,7 +135,7 @@ This is a **section-level ownership map v1**, not a claim that every paragraph h
 | AR-089 | 1386–1402 | H3 | 3. Repository Passport — required reusable intake record | 01 · Factory Architecture & Repository Passport | — | FIRST-PASS |
 | AR-090 | 1403–1408 | H3 | 4. 30-minute readiness target — honest service level | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
 | AR-091 | 1409–1419 | H3 | 5. T-0 acceptance checklist | 06 · SOP & Knowledge Library | — | FIRST-PASS |
-| AR-092 | 1420–1434 | H3 | 6. Truth and change-control contract | 03 · Engineering Standards | 05 · Quality, Security & Compliance | FIRST-PASS |
+| AR-092 | 1420–1434 | H3 | 6. Truth and change-control contract | 04 · Production & GitOps | 05 · Quality, Security & Compliance | FIRST-PASS |
 
 ## 5. Paragraph/block-level record format
 
@@ -179,13 +179,13 @@ Each block record must contain:
 
 ## 7. Conflict-resolution rules
 
-- **Security vs Engineering:** system 05 owns the security requirement; system 03 owns the secure implementation pattern. Link both ways; do not restate the policy as a second authority.
+- **Security vs Engineering:** system 05 owns the security requirement; system 03 owns the secure implementation pattern. This owner rule is reflected in AR-036, AR-037 and AR-047. Link both ways; do not restate the policy as a second authority.
 - **GitOps vs SOP:** system 04 owns the controlled workflow and gates; system 06 owns human-readable step-by-step runbooks.
 - **Architecture vs Evidence:** system 01 owns what a repository is; system 08 owns when and how its facts were verified.
 - **Integration vs Security:** system 07 owns the integration contract; system 05 owns the trust boundary and approval requirements.
 - **Design vs Engineering:** system 02 owns intended visual/interaction patterns; system 03 owns implementation conventions; system 05 owns accessibility acceptance checks.
 - **Duplicate GSTACK / Anthropic material:** no automatic winner is declared. Preserve both source ranges and provenance; compare block-by-block before choosing a canonical record.
-- **Legal text:** the controlling LICENSE/upstream license wins over summaries, archive prose or diagrams.
+- **Legal text:** system 05 owns the compliance/provenance control, but the controlling LICENSE/upstream license wins over summaries, archive prose or diagrams.
 
 ## 8. Coverage, acceptance and limits
 
