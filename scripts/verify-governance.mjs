@@ -23,7 +23,8 @@ const contributionWorkflow = read(".github/workflows/github-profile-contribution
 const metricsWorkflow = read(".github/workflows/readme-live-metrics.yml");
 const contributionGenerator = read("scripts/update-github-profile-contributions.mjs");
 const publishedVerifier = read("scripts/verify-published-pages.mjs");
-const packageJson = JSON.parse(read("package.json"));
+const packageJsonSource = read("package.json");
+const packageJson = JSON.parse(packageJsonSource);
 const dashboardBuilder = read("scripts/build-pages-dashboard.mjs");
 
 assert.ok(agents.includes("docs/OWNER-MEMORY-AND-GITHUB-RULES.md"));
@@ -57,6 +58,8 @@ assert.ok(publishedVerifier.includes("45 * 60 * 1000"));
 assert.ok(publishedVerifier.includes('src="./assets/dashboard.js"'));
 assert.ok(publishedVerifier.includes('src="./assets/portal.js"'));
 assert.equal(packageJson.dependencies.react, packageJson.dependencies["react-dom"], "React and React DOM must use the same exact version.");
+assert.equal((packageJsonSource.match(/"react"\s*:/g) || []).length, 1, "package.json must declare React exactly once.");
+assert.equal((packageJsonSource.match(/"react-dom"\s*:/g) || []).length, 1, "package.json must declare React DOM exactly once.");
 assert.ok(publishedVerifier.includes("expectedCanonical"));
 assert.ok(pagesWorkflow.includes("Checkout source for post-deploy verification"));
 assert.ok(contributionGenerator.includes("process.env.PROFILE_READ_TOKEN || process.env.GITHUB_TOKEN"));
