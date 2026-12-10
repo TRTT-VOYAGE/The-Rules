@@ -4,6 +4,15 @@
 > **Purpose:** A navigable, preservation-first index for the engineering and design knowledge archive.
 > **Status:** Portal/index prepared; source-material extraction and full classification remain in progress.
 
+## Download the original blueprint to Android / Redmi
+
+The original file remains preserved and unchanged at [README-PRE-PORTAL-2026-12-10.md](./README-PRE-PORTAL-2026-12-10.md).
+
+- **Direct file link:** [Open the original Markdown file](./README-PRE-PORTAL-2026-12-10.md)
+- **Raw file link:** [Open the raw blueprint for saving](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/docs/archive/README-PRE-PORTAL-2026-12-10.md)
+
+**On a Redmi phone:** open the raw file link in Chrome, then use the browser menu to download/save the page or use the GitHub file page's **Raw** / **Download raw file** control. Keep the .md extension when saving so it can be edited as Markdown. This is a download/navigation aid; it does not change the blueprint's content or claim that a file has already been saved on the phone.
+
 ## Source of truth
 
 The original Owner blueprint and baseline remain preserved here:
