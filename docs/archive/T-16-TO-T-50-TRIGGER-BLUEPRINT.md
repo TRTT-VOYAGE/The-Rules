@@ -172,6 +172,42 @@ All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibi
   - [core LICENSE.md](https://github.com/TRTT-VOYAGE/core/blob/dev/LICENSE.md)
   - Four other repositories: the five exact root licence candidate paths listed in the table returned 404.
 
+## T-20 — Repository Passport Batch 13 (inventory #56–#61)
+
+**Scope:** six repositories from the live archive inventory. Metadata was read from GitHub repository records; licence checks were performed against each reported default branch.
+
+| Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 56 | `TRTT-VOYAGE/cpp-experiments` | 1475061424 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 57 | `TRTT-VOYAGE/cpp-practice` | 1475060967 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 58 | `TRTT-VOYAGE/cpython` | 1475129991 | Public | No | main | `LICENSE`: Python Software Foundation License Version 2; historical per-release CWI/CNRI/BeOpen/Zope terms also included; Python documentation dual-licensed PSF-2.0 and Zero-Clause BSD; some incorporated components have separate licences |
+| 59 | `TRTT-VOYAGE/CS-Notes` | 1475118152 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 60 | `TRTT-VOYAGE/css-exercises` | 1475072109 | Public | No | main | `LICENSE`: MIT; copyright The Odin Project (2023) |
+| 61 | `TRTT-VOYAGE/daily_stock_analysis` | 1475087596 | Public | No | main | `LICENSE`: MIT; copyright ZhuLinsen (2026) |
+
+All six metadata records identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. For the three repositories with no matching file, the finding is limited to the five exact root filenames tested; it does not prove that no licence, notices, or licensing metadata exist elsewhere.
+
+### T-20 verification boundaries
+
+- **PASS —** six inventory names (#56–#61) matched to six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** three root licence files fetched: `cpython`, `css-exercises`, and `daily_stock_analysis`.
+- **NOT VERIFIED —** root licence file not found at the five tested paths for `cpp-experiments`, `cpp-practice`, and `CS-Notes`. Do not infer public-domain status or permission to reuse.
+- **NOT VERIFIED —** fork parent / upstream origin: the available `get_repo` response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- **Caution —** `cpython`'s root licence explicitly describes multiple historical and component-specific licence regimes; review the applicable version and component notices before any reuse. Preserve original copyright and licence notices. No upstream repository was modified and no upstream code was copied.
+
+### T-20 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#56–#61).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence:
+  - [cpython LICENSE](https://github.com/TRTT-VOYAGE/cpython/blob/main/LICENSE)
+  - [css-exercises LICENSE](https://github.com/TRTT-VOYAGE/css-exercises/blob/main/LICENSE)
+  - [daily_stock_analysis LICENSE](https://github.com/TRTT-VOYAGE/daily_stock_analysis/blob/main/LICENSE)
+  - Three other repositories: the five exact root licence candidate paths listed in the table returned 404.
+
 ## Accumulation log
 
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
