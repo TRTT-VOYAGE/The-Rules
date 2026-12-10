@@ -1,11 +1,11 @@
 # T-7 — Atomic Content Block Register
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`  
-**Source commit:** `a602520b8f50e1077fe7d7b47b84d47e7543523a`  
-**Source blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
-**Source size:** 1434 lines  
-**T-6 owner map:** [T-6 Content Ownership Map](T-6-CONTENT-OWNERSHIP-MAP.md)  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`
+**Source commit:** `a602520b8f50e1077fe7d7b47b84d47e7543523a`
+**Source blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
+**Source size:** 1434 lines
+**T-6 owner map:** [T-6 Content Ownership Map](T-6-CONTENT-OWNERSHIP-MAP.md)
 **Scope:** 14 bounded ranges across Governance, GitOps, Security, Evidence and Repository Passport.
 
 ## 1. Outcome
@@ -42,7 +42,7 @@ This is a lossless locator/register, not a second canonical copy of the Archive.
 | AR-081 — Repository responsibility map | 1004–1009 | Factory Architecture & Repository Passport | 3 |
 | AR-092 — Truth and change-control contract | 1420–1434 | Production & GitOps | 10 |
 
-**Record types:** HEADING: 16 · PARAGRAPH: 23 · TABLE ROW: 55 · LIST ITEM: 53 · IMAGE/ASSET REFERENCE: 2 · CODE: 1.  
+**Record types:** HEADING: 16 · PARAGRAPH: 23 · TABLE ROW: 55 · LIST ITEM: 53 · IMAGE/ASSET REFERENCE: 2 · CODE: 1.
 **Total:** 150 unique child IDs; 150 SHA-256 fingerprints generated.
 
 ## 4. Atomic block register
