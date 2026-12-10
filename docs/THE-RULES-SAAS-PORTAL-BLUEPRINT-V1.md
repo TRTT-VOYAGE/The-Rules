@@ -2,7 +2,7 @@
 
 **Repository:** TRTT-VOYAGE/TheRules
 **Owner:** Abu Taher
-**Status:** Implemented in this PR as a static public portal; Owner review and merge required.
+**Status:** Static public portal implemented and merged via PR #77. Follow-up privacy and quality hardening is tracked separately through a reviewable PR.
 
 ## Product intent
 
@@ -24,6 +24,7 @@ TheRules is the constitution and master knowledge portal for TRTT Voyage. It is 
 - Existing dashboard.js data contract, dashboard element IDs, generated snapshot and 15-minute workflow schedule are preserved.
 - Portal card search is client-side and filters only the six visible portal cards.
 - Ten locale labels communicate the ecosystem standard; they do not claim translated page content is published.
+- The public project directory must contain only Owner-designated public repositories. Private repository names, links and contents are excluded from the current public README and portal.
 - The public dashboard remains single-account/static. OAuth, tenant isolation, subscriptions, billing and customer workspaces are out of scope and not implemented.
 - No DNS, custom domain, deployment target, paid API, new runtime package or production integration is changed.
 
@@ -36,7 +37,7 @@ TheRules is the constitution and master knowledge portal for TRTT Voyage. It is 
 
 ## Acceptance checks
 
-The Pages workflow runs JavaScript syntax checks and scripts/verify-portal.mjs, which asserts required dashboard IDs, portal navigation areas, all ten locale labels, responsive/reduced-motion CSS and dashboard script integration.
+The Pages workflow runs JavaScript syntax checks and scripts/verify-portal.mjs, which asserts required dashboard IDs, portal navigation areas, the ten public-repository allowlist, privacy boundaries, canonical/social metadata, skip navigation, touch-target CSS, all ten locale labels, responsive/reduced-motion CSS and dashboard script integration.
 
 Manual browser QA at 360, 390, 768, 1024 and 1440 pixels, real GitHub Pages deployment, screen-reader testing and live-data freshness remain NOT TESTED until performed after Owner merge/deployment.
 
