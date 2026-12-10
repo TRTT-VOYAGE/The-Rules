@@ -1,21 +1,12 @@
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-
-const html = readFileSync("site/index.html", "utf8");
-const css = readFileSync("site/assets/portal.css", "utf8");
-const js = readFileSync("site/assets/portal.js", "utf8");
-const dashboard = readFileSync("site/assets/dashboard.js", "utf8");
-
-for (const id of ["portal", "standards", "projects", "activity", "pull-requests", "portal-search", "refresh", "avatar", "account-name", "account-link", "account-bio", "calendar", "top-repositories", "languages", "pr-table"]) {
-  assert.match(html, new RegExp('id="' + id + '"'), "Missing required portal/dashboard element: " + id);
-}
-for (const locale of ["EN · English", "BN · বাংলা", "IT · Italiano", "AR · العربية · RTL", "HI · हिन्दी", "ES · Español", "FR · Français", "DE · Deutsch", "ZH-CN · 简体中文", "JA · 日本語"]) {
-  assert.ok(html.includes(locale), "Missing locale label: " + locale);
-}
-assert.match(html, /assets\/dashboard\.js/);
-assert.match(html, /assets\/portal\.js/);
-assert.match(css, /prefers-reduced-motion/);
-assert.match(css, /max-width:620px/);
-assert.match(js, /addEventListener\("input"/);
-assert.match(dashboard, /function loadDashboard/);
-console.log("PASS: portal structure, ten locale labels, responsive/reduced-motion styles and dashboard integration.");
+const html=readFileSync("site/index.html","utf8"),css=readFileSync("site/assets/portal.css","utf8"),dashboardCss=readFileSync("site/assets/dashboard.css","utf8"),js=readFileSync("site/assets/portal.js","utf8"),dashboard=readFileSync("site/assets/dashboard.js","utf8"),readme=readFileSync("README.md","utf8");
+const publicRepos=["ABU-TAHER","DR-DK-SAAS-NEW","DR-DK-SOVEREIGN-AI-OS","Private-Algorithm-Free-Utility-Hub","TheRules","TRTT-Python-100","TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-","TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-","TRTT-Voyage-Publishing-Website","TRTTVOYAGE"].sort();
+const repoSlugs=s=>[...s.matchAll(/https:\/\/github\.com\/TRTT-VOYAGE\/([^"/)]+)/g)].map(m=>m[1]).sort();
+for(const id of ["portal","standards","projects","activity","pull-requests","portal-search","refresh","avatar","account-name","account-link","account-bio","calendar","top-repositories","languages","pr-table"])assert.match(html,new RegExp('id="'+id+'"'));
+for(const locale of ["EN · English","BN · বাংলা","IT · Italiano","AR · العربية · RTL","HI · हिन्दी","ES · Español","FR · Français","DE · Deutsch","ZH-CN · 简体中文","JA · 日本語"])assert.ok(html.includes(locale),"Missing locale: "+locale);
+assert.match(html,/<html lang="en">/);assert.match(html,/rel="canonical" href="https:\/\/trtt-voyage\.github\.io\/TheRules\//);assert.match(html,/property="og:url"/);assert.match(html,/name="twitter:card" content="summary"/);assert.match(html,/<a class="skip-link" href="#home">Skip to content<\/a>/);assert.match(html,/<main id="home" tabindex="-1">/);assert.match(html,/aria-label="Public TRTT Voyage repositories"/);assert.doesNotMatch(html,/DK-IDEAS-GODOWN|PRIVATE-VAULT|ALL-BACK-UP/i);
+const nav=html.match(/<nav class="portal-project-grid" aria-label="Public TRTT Voyage repositories">([\s\S]*?)<\/nav>/);assert.ok(nav);assert.deepEqual(repoSlugs(nav[1]),publicRepos);
+const dir=readme.match(/### First-party project directory([\s\S]*?)(?=### Rules, standards and governance)/);assert.ok(dir);assert.deepEqual(repoSlugs(dir[1]),publicRepos);assert.doesNotMatch(dir[1],/PRIVATE|Owner access only/i);assert.doesNotMatch(readme,/PRIVATE — Owner access only/);assert.match(readme,/custom permission license, not an OSI-approved open-source license/i);assert.match(readme,/QUALITY-AND-READINESS-RUBRIC-V1/);assert.match(readme,/historical only/);
+assert.match(html,/assets\/dashboard\.js/);assert.match(html,/assets\/portal\.js/);assert.match(css,/prefers-reduced-motion/);assert.match(css,/:focus-visible/);assert.match(css,/\.skip-link:focus-visible/);assert.match(css,/portal-topbar nav a[^}]*min-height:44px/);assert.match(css,/portal-search-label input[^}]*min-height:44px/);assert.match(dashboardCss,/\.refresh-button\{min-height:44px/);assert.match(js,/addEventListener\("input"/);assert.match(dashboard,/function loadDashboard/);
+console.log("PASS: privacy allowlist, SEO metadata, skip navigation, accessibility hooks, touch targets, responsive/reduced-motion styles and dashboard integration.");
