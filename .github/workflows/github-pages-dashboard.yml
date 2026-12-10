@@ -122,7 +122,7 @@ jobs:
           }
           const pageResponse = await get(root);
           const html = await pageResponse.text();
-          for (const marker of ["<title>", "rel=\\"canonical\\"", "portal-search", "assets/dashboard.js"]) {
+          for (const marker of ["<title>", 'rel="canonical"', "portal-search", "assets/dashboard.js"]) {
             if (!html.includes(marker)) throw new Error("Published portal is missing marker: " + marker);
           }
           const dataResponse = await get(new URL("data/dashboard.json", root));
