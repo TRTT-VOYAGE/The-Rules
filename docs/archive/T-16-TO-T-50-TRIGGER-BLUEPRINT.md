@@ -372,5 +372,39 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner, report
 - Licence evidence: the four linked root licence/terms files in the table above.
 - Missing-file checks: the five exact root candidate paths listed above returned 404 for `gatherpress` and `genomic-read-matching`.
 
+## T-28 — Repository passport batch 21 (#104–#109)
+**Execution date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #104–#109.
+**Snapshot scope:** live GitHub repository metadata and root licence-file discovery/read on each reported default branch.
+
+| # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 104 | [gitignore](https://github.com/TRTT-VOYAGE/gitignore) | 1475082518 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/gitignore/blob/main/LICENSE): Creative Commons CC0 1.0 Universal |
+| 105 | [hallmark](https://github.com/TRTT-VOYAGE/hallmark) | 1473793329 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/hallmark/blob/main/LICENSE): MIT; copyright Hallmark contributors (2026) |
+| 106 | [herb](https://github.com/TRTT-VOYAGE/herb) | 1483231287 | Public | No | `main` | [`LICENSE.txt`](https://github.com/TRTT-VOYAGE/herb/blob/main/LICENSE.txt): MIT; copyright Marco Roth (2024–2025) |
+| 107 | [hermes-agent](https://github.com/TRTT-VOYAGE/hermes-agent) | 1475084851 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/hermes-agent/blob/main/LICENSE): MIT; copyright Nous Research (2025) |
+| 108 | [HTMLpaper](https://github.com/TRTT-VOYAGE/HTMLpaper) | 1483245013 | Public | No | `master` | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 109 | [immers](https://github.com/TRTT-VOYAGE/immers) | 1486224792 | Public | No | `master` | [`LICENSE`](https://github.com/TRTT-VOYAGE/immers/blob/master/LICENSE): GNU Affero General Public License v3 (AGPL-3.0) |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. For `HTMLpaper`, the no-file finding is limited to the five exact root candidate paths listed above; it does not prove that no licence or notices exist elsewhere.
+
+### T-28 verification boundaries
+- **PASS —** six inventory names (#104–#109) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five root licence/terms files fetched and identified: CC0 1.0, MIT (three repositories) and AGPL-3.0.
+- **NOT VERIFIED —** no matching root licence file found at the five tested paths for `HTMLpaper`; do not infer public-domain status or permission to reuse.
+- **SCOPE CAUTION —** CC0 applies only to the work and rights actually covered by its dedication; verify ownership, third-party content, trademarks and other rights before reuse.
+- **LICENCE OBLIGATION —** `immers` declares AGPL-3.0; assess network-use source-offer, modification and distribution obligations before incorporating or operating a modified version.
+- **NOT VERIFIED —** fork parent / upstream origin: the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-28 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#104–#109).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: the five linked root licence/terms files in the table above.
+- Missing-file checks: the five exact root candidate paths listed above returned 404 for `HTMLpaper`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
