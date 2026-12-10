@@ -47,6 +47,9 @@ assert.ok(contributionWorkflow.includes("refresh-graph:\n    if: github.event_na
 assert.ok(metricsWorkflow.includes("permissions:\n  contents: read"));
 assert.ok(metricsWorkflow.includes("pull-requests: write"));
 assert.ok(!metricsWorkflow.includes("git push --force"));
+assert.ok(metricsWorkflow.includes("git merge --no-edit origin/main"));
+assert.ok(pagesWorkflow.includes("Verify published portal and dashboard freshness"));
+assert.ok(pagesWorkflow.includes("Date.now() - capturedAt > 2 * 60 * 60 * 1000"));
 
 const workflowDir = ".github/workflows";
 for (const file of readdirSync(workflowDir).filter((name) => name.endsWith(".yml") || name.endsWith(".yaml"))) {
