@@ -97,3 +97,40 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Verify published portal and dashboard freshness
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          node --input-type=module <<'NODE'
+          const base = process.env.PAGE_URL;
+          if (!base) throw new Error("GitHub Pages did not return a deployment URL");
+          const root = base.endsWith("/") ? base : base + "/";
+          const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+          async function get(url) {
+            let lastError;
+            for (let attempt = 1; attempt <= 12; attempt += 1) {
+              try {
+                const response = await fetch(url, { cache: "no-store" });
+                if (response.ok) return response;
+                lastError = new Error("HTTP " + response.status + " for " + url);
+              } catch (error) {
+                lastError = error;
+              }
+              await pause(5000);
+            }
+            throw lastError ?? new Error("Published URL unavailable: " + url);
+          }
+          const pageResponse = await get(root);
+          const html = await pageResponse.text();
+          for (const marker of ["<title>", "rel=\\"canonical\\"", "portal-search", "assets/dashboard.js"]) {
+            if (!html.includes(marker)) throw new Error("Published portal is missing marker: " + marker);
+          }
+          const dataResponse = await get(new URL("data/dashboard.json", root));
+          const data = await dataResponse.json();
+          if (data.account?.login !== "TRTT-VOYAGE") throw new Error("Published dashboard account mismatch");
+          const capturedAt = Date.parse(data.capturedAt);
+          if (!Number.isFinite(capturedAt) || Date.now() - capturedAt > 2 * 60 * 60 * 1000) {
+            throw new Error("Published dashboard data is stale or has an invalid timestamp");
+          }
+          console.log("PASS: published portal is reachable and dashboard data is current.", JSON.stringify({ page: root, capturedAt: data.capturedAt, publicRepositories: data.repositories?.total }));
+          NODE
