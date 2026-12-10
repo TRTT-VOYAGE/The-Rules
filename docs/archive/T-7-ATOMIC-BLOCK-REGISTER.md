@@ -230,9 +230,9 @@ No passwords, tokens, private keys, cookies or privileged credentials were extra
 |---|---|---|
 | Current README and Owner Rules read | PASS | Current main-branch source reviewed before editing |
 | T-6 PR #98 merge state | MERGED | Merge commit `a602520b8f50e1077fe7d7b47b84d47e7543523a` |
-| T-6 pre-merge required CI | PASS | Run [#292](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547178035) |
-| T-6 post-merge PR automation | FAIL | Run [#293](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547981423); `update-ledger` fast-forward-only push step failed |
-| T-6 merge-commit main workflows | PASS | Runs [#294](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547980344) and [#295](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547980224) completed successfully |
+| T-6 pre-merge required CI | PASS | Repository Quality run #293 ([run details](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547178035)) |
+| T-6 post-merge PR automation | FAIL | README Live PR and Merge Metrics run #77 ([run details](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547981423)); `update-ledger` fast-forward-only push step failed |
+| T-6 merge-commit main workflows | PASS | Security Policy Validation run #119 ([run details](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547980344)) and Repository Quality run #294 ([run details](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48547980224)) completed successfully |
 | Source ranges fetched | PASS | 14 bounded ranges; 14 parent sections |
 | Atomic block extraction | PASS | 150 records; six block types |
 | Child ID uniqueness | PASS | No duplicate child IDs in this register |
