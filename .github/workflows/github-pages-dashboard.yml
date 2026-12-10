@@ -37,7 +37,9 @@ jobs:
           node --check scripts/build-pages-dashboard.mjs
           node --check site/assets/dashboard.js
           node --check site/assets/portal.js
+          node --check scripts/verify-governance.mjs
           node scripts/verify-portal.mjs
+          node scripts/verify-governance.mjs
       - name: Generate fresh GitHub account and PR data
         env:
           GITHUB_TOKEN: ${{ github.token }}
