@@ -89,6 +89,8 @@ assert.ok(portalBlueprint.includes("privacy and quality hardening merged via PR 
 assert.ok(rubric.includes("Current evidence snapshot"));
 assert.ok(qualityWorkflow.includes("verify-governance.mjs"));
 assert.ok(pagesWorkflow.includes("verify-governance.mjs"));
+assert.ok(pagesWorkflow.includes("Checkout source for post-deploy verification"));
+assert.ok(pagesWorkflow.includes("scripts/verify-published-pages.mjs"));
 
 console.log("PASS: owner authority, trigger freeze, stack lock, custom-license boundary, Dependabot coverage, immutable Action pins, portal semantics, accessibility hooks, responsive rules and current delivery-state consistency.");
 
