@@ -176,7 +176,7 @@ GitHub SEO Spider Web is the proposed, Owner-approved SEO crawler and evidence-r
 
 ### First-party project directory
 
-This directory lists only public repositories designated for public discovery. Owner-controlled private archives and backups are intentionally excluded; their names, links and contents are not part of this directory.
+This directory lists public repositories designated for public discovery. Private repositories are not part of the public directory; an Owner-authorized private reference, if listed separately below, does not make the repository or its contents public.
 
 | Project | Repository |
 |---|---|
@@ -190,8 +190,13 @@ This directory lists only public repositories designated for public discovery. O
 | Public utility tools | [Private Algorithm Free Utility Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) |
 | Founder profile repository | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) |
 | Publishing and editorial website | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) |
+| SEO audit crawler and evidence-reporting module | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) |
 
-**Repository boundary:** Public links do not imply that every feature is deployed or that every file is Owner-authored. Research materials and third-party projects require independent provenance, licence, security and commercial-use review before reuse.
+**Owner-controlled private repository reference**
+
+- **Private backup repository:** [TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) — verified as **PRIVATE** on GitHub. This is a link reference supplied by the Owner; repository contents remain access-controlled and are not published by this README.
+
+**Repository boundary:** Public links do not imply that every feature is deployed or that every file is Owner-authored. Private references do not disclose repository contents. Research materials and third-party projects require independent provenance, licence, security and commercial-use review before reuse.
 
 ### Rules, standards and governance
 
