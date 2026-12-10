@@ -252,8 +252,8 @@ All six metadata records identify `TRTT-VOYAGE` as owner, report public visibili
 
 ## T-22 — Repository Passport Batch 15 (inventory #68–#73)
 
-**Execution date:** 2026-12-10  
-**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #68–#73.  
+**Execution date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #68–#73.
 **Snapshot scope:** live GitHub repository metadata via `get_repo`, plus root licence-file discovery/read on each repository's reported default branch.
 
 | Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
