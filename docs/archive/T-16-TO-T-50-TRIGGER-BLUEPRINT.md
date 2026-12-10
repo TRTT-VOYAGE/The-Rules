@@ -54,8 +54,8 @@ All six API responses identify `TRTT-VOYAGE` as owner and each repository as a p
 
 ## T-17 — Repository Passport Batch 09
 
-**Execution date:** 2026-12-10  
-**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #38–#43.  
+**Execution date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #38–#43.
 **Snapshot scope:** live GitHub repository metadata via `get_repo`, plus direct read of each repository's root `LICENSE` file.
 
 | Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root LICENSE file |
