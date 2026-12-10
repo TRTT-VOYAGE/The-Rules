@@ -87,6 +87,8 @@ Use only evidence-backed labels: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLO
 
 The portal is a static GitHub Pages experience with a GitHub account intelligence dashboard. It is **not** a multi-tenant SaaS product: customer OAuth onboarding, tenant isolation, billing, subscriptions and private customer workspaces are not implemented by this change.
 
+**Two separate code surfaces:** GitHub Pages publishes only the Vanilla HTML/CSS/JavaScript site from `site/` through `.github/workflows/github-pages-dashboard.yml`. The root `app/` Next.js Hero is a separate build/QA surface: `.github/workflows/nextjs-hero.yml` runs source checks and a production build, but it does not deploy the app. It is not the GitHub Pages runtime and does not override TheRules' Vanilla stack lock.
+
 ---
 
 ## Full Constitution, Founder Directory & Knowledge Archive
