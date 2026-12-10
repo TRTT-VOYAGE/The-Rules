@@ -527,5 +527,35 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Licence evidence: four linked root licence files in the table above.
 - Missing-file checks: the five exact root candidate paths returned not found for `lubanovic-python` and `machine-learning`.
 
+### T-33 — Repository passport batch 28 (#134–#139)
+
+| # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 134 | [mall](https://github.com/TRTT-VOYAGE/mall) | 1475140169 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/mall/blob/master/LICENSE): Apache License 2.0 |
+| 135 | [markdown-core](https://github.com/TRTT-VOYAGE/markdown-core) | 1483260401 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 136 | [material-ui](https://github.com/TRTT-VOYAGE/material-ui) | 1475135879 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/material-ui/blob/master/LICENSE): MIT; copyright Call-Em-All (2014) |
+| 137 | [mermaid](https://github.com/TRTT-VOYAGE/mermaid) | 1483246231 | `develop` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/mermaid/blob/develop/LICENSE): MIT; copyright Knut Sveidqvist (2014–2022) |
+| 138 | [mermaid-v13](https://github.com/TRTT-VOYAGE/mermaid-v13) | 1483248897 | `mermaid-v13` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/mermaid-v13/blob/mermaid-v13/LICENSE): MIT; copyright Knut Sveidqvist (2014–2022) |
+| 139 | [minimind](https://github.com/TRTT-VOYAGE/minimind) | 1473785392 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/minimind/blob/master/LICENSE): Apache License 2.0 |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each reported default branch. The no-file result for `markdown-core` is limited to the five exact root candidate paths listed; it does not prove that no licence, notices or permissions exist elsewhere.
+
+### T-33 verification boundaries
+- **PASS —** six inventory names (#134–#139) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five root licence files fetched and identified: Apache-2.0 (two) and MIT (three).
+- **NOT VERIFIED —** `markdown-core` reuse permission; no matching root licence file was found at the five tested candidate paths. Do not assume permission from public visibility.
+- **CAUTION —** Apache-2.0 and MIT root licence files do not automatically clear every bundled asset, dependency, dataset, model, font, documentation item or other third-party component. Preserve required notices and assess each component's provenance and terms.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-33 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#134–#139).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: five linked root licence files in the table above.
+- Missing-file checks: the five exact root candidate paths returned not found for `markdown-core`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
