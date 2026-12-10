@@ -1,9 +1,9 @@
 # T-9 — Repository Passport Reconciliation · Batch 02
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Baseline main commit:** `17177b8946a763e1c2463c65844295f14324084f` (T-8 merge commit)  
-**Canonical Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` · blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
-**Scope:** Live metadata reconciliation of six additional first-party directory entries not included in the T-8 three-repository spot-check.  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Baseline main commit:** `17177b8946a763e1c2463c65844295f14324084f` (T-8 merge commit)
+**Canonical Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` · blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
+**Scope:** Live metadata reconciliation of six additional first-party directory entries not included in the T-8 three-repository spot-check.
 **Observation date:** 2026-12-10 (GitHub API point-in-time snapshot).
 
 ## 1. Outcome
