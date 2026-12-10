@@ -29,6 +29,12 @@ jobs:
           test -s README.md
           test -s SECURITY.md
           test -s CONTRIBUTING.md
+      - name: Verify governance, portal and GSTACK tests
+        run: |
+          node --check scripts/verify-governance.mjs
+          node scripts/verify-governance.mjs
+          node scripts/verify-portal.mjs
+          python -m unittest discover -s gstack/tests -v
       - name: Check pull request patch whitespace
         if: github.event_name == 'pull_request'
         env:
