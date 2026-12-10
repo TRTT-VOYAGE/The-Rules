@@ -8,11 +8,13 @@ on:
     paths:
       - "site/**"
       - "scripts/build-pages-dashboard.mjs"
+      - "scripts/verify-published-pages.mjs"
       - ".github/workflows/github-pages-dashboard.yml"
   pull_request:
     paths:
       - "site/**"
       - "scripts/build-pages-dashboard.mjs"
+      - "scripts/verify-published-pages.mjs"
       - ".github/workflows/github-pages-dashboard.yml"
 permissions:
   contents: read
@@ -23,7 +25,6 @@ jobs:
   build:
     permissions:
       contents: read
-      pages: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -92,9 +93,15 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     permissions:
+      contents: read
       pages: write
       id-token: write
     steps:
+      - name: Checkout source for post-deploy verification
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,29 +1,38 @@
 const pageUrl = process.env.PAGE_URL;
 if (!pageUrl) throw new Error("PAGE_URL is required");
 const root = new URL(pageUrl);
-if (root.protocol !== "https:") throw new Error("Published Pages URL must use HTTPS");
+if (root.protocol !== "https:" || root.hostname !== "trtt-voyage.github.io") {
+  throw new Error("Unexpected GitHub Pages deployment URL");
+}
 if (!root.pathname.endsWith("/")) root.pathname += "/";
+const expectedCanonical = root.href;
 
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 async function get(url) {
   let lastError;
   for (let attempt = 1; attempt <= 12; attempt += 1) {
     try {
-      const response = await fetch(url, { cache: "no-store" });
+      const response = await fetch(url, { cache: "no-store", headers: { "User-Agent": "TheRules-Pages-Smoke-Check" } });
       if (response.ok) return response;
       lastError = new Error("HTTP " + response.status + " for " + url);
     } catch (error) {
       lastError = error;
     }
-    await pause(5000);
+    if (attempt < 12) await pause(5000);
   }
   throw lastError ?? new Error("Published URL unavailable: " + url);
 }
 
 const pageResponse = await get(root.href);
 const html = await pageResponse.text();
-for (const marker of ["<title>", 'rel="canonical"', "portal-search", "assets/dashboard.js"]) {
-  if (!html.includes(marker)) throw new Error("Published portal is missing marker: " + marker);
+for (const marker of [
+  `<link rel="canonical" href="${expectedCanonical}">`,
+  "<title>TheRules · TRTT Voyage Master Portal</title>",
+  'id="portal-search"',
+  'src="assets/dashboard.js"',
+  'src="assets/portal.js"',
+]) {
+  if (!html.includes(marker)) throw new Error("Published portal is missing or has stale marker: " + marker);
 }
 
 const dataResponse = await get(new URL("data/dashboard.json", root));
@@ -57,10 +66,10 @@ inspectPublicKeys(data);
 
 const capturedAt = Date.parse(data.capturedAt);
 const age = Date.now() - capturedAt;
-if (!Number.isFinite(capturedAt) || age > 2 * 60 * 60 * 1000 || age < -5 * 60 * 1000) {
+if (!Number.isFinite(capturedAt) || age > 45 * 60 * 1000 || age < -5 * 60 * 1000) {
   throw new Error("Published dashboard data is stale or has an invalid timestamp");
 }
-console.log("PASS: published portal is reachable; dashboard schema, public data and freshness verified.", JSON.stringify({
+console.log("PASS: published portal reachable; canonical URL, dashboard schema, public data and freshness verified.", JSON.stringify({
   page: root.href,
   capturedAt: data.capturedAt,
   ageMinutes: Math.round(age / 60000),

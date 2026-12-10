@@ -3,7 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
 const login = process.env.GITHUB_PROFILE_LOGIN ?? "TRTT-VOYAGE";
-const token = process.env.PROFILE_READ_TOKEN ?? process.env.GITHUB_TOKEN;
+const token = process.env.PROFILE_READ_TOKEN || process.env.GITHUB_TOKEN;
 const outputPath = process.env.OUTPUT_FILE ?? "assets/activity/github-contributions.svg";
 if (!token) throw new Error("PROFILE_READ_TOKEN or GITHUB_TOKEN is required");
 

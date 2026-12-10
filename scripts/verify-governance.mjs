@@ -21,6 +21,7 @@ const securityWorkflow = read(".github/workflows/security-policy-validation.yml"
 const accountWorkflow = read(".github/workflows/account-dashboard.yml");
 const contributionWorkflow = read(".github/workflows/github-profile-contributions.yml");
 const metricsWorkflow = read(".github/workflows/readme-live-metrics.yml");
+const contributionGenerator = read("scripts/update-github-profile-contributions.mjs");
 const publishedVerifier = read("scripts/verify-published-pages.mjs");
 const dashboardBuilder = read("scripts/build-pages-dashboard.mjs");
 
@@ -51,7 +52,10 @@ assert.ok(metricsWorkflow.includes("pull-requests: write"));
 assert.ok(!metricsWorkflow.includes("git push --force"));
 assert.ok(metricsWorkflow.includes("git merge --no-edit origin/main"));
 assert.ok(pagesWorkflow.includes("run: node scripts/verify-published-pages.mjs"));
-assert.ok(publishedVerifier.includes("2 * 60 * 60 * 1000"));
+assert.ok(publishedVerifier.includes("45 * 60 * 1000"));
+assert.ok(publishedVerifier.includes("expectedCanonical"));
+assert.ok(pagesWorkflow.includes("Checkout source for post-deploy verification"));
+assert.ok(contributionGenerator.includes("process.env.PROFILE_READ_TOKEN || process.env.GITHUB_TOKEN"));
 assert.ok(dashboardBuilder.includes("batch.filter(item=>!item.private)"));
 assert.ok(dashboardBuilder.includes("||item.private"));
 assert.ok(readme.includes("historical private repository names and links"));
@@ -88,5 +92,9 @@ assert.ok(portalBlueprint.includes("privacy and quality hardening merged via PR 
 assert.ok(rubric.includes("Current evidence snapshot"));
 assert.ok(qualityWorkflow.includes("verify-governance.mjs"));
 assert.ok(pagesWorkflow.includes("verify-governance.mjs"));
+assert.ok(pagesWorkflow.includes("Checkout source for post-deploy verification"));
+assert.ok(pagesWorkflow.includes("scripts/verify-published-pages.mjs"));
 
 console.log("PASS: owner authority, trigger freeze, stack lock, custom-license boundary, Dependabot coverage, immutable Action pins, portal semantics, accessibility hooks, responsive rules and current delivery-state consistency.");
+
+assert.ok(contributionGenerator.includes("process.env.PROFILE_READ_TOKEN || process.env.GITHUB_TOKEN"));
