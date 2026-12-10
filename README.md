@@ -1435,3 +1435,196 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 
 - [Original README before the Master Portal update (10 December 2026)](docs/archive/README-PRE-PORTAL-2026-12-10.md) — preserved verbatim from commit [13707bc](https://github.com/TRTT-VOYAGE/TheRules/commit/13707bc47f2bc586f54f1a254d7c94503090c559).
 - The original remains available in Git history; this archive file is an additional, byte-for-byte historical snapshot requested by the Owner. It predates the current public-directory privacy cleanup and contains historical private repository names and links. Those identifiers remain publicly visible in this verbatim archive because the Owner requested an exact backup; they are not current public project listings. Use the current README and live portal as the authoritative public directory; the archive is historical only.
+
+---
+
+## 🏭 Complete Digital Factory Archive — Restored to the Main README
+
+> **Owner:** Abu Taher · **Source of truth:** the preserved files in `docs/archive/`.
+> This section makes the archive index and T-0 baseline directly visible in the repository's main README. It does not replace or delete the original archive files.
+
+### Preserved archive source files
+
+- [Archive Portal and eight-system index](docs/archive/README.md)
+- [Original pre-portal README and full historical blueprint](docs/archive/README-PRE-PORTAL-2026-12-10.md)
+- [Original README recovery commit](https://github.com/TRTT-VOYAGE/TheRules/commit/13707bc47f2bc586f54f1a254d7c94503090c559)
+
+### Full archive index
+
+> **Owner:** Abu Taher · **Repository:** `TRTT-VOYAGE/TheRules`
+> **Purpose:** A navigable, preservation-first index for the engineering and design knowledge archive.
+> **Status:** Portal/index prepared; source-material extraction and full classification remain in progress.
+
+## Source of truth
+
+The original Owner blueprint and baseline remain preserved here:
+
+- [Pre-Portal Blueprint and T-0 Baseline](./README-PRE-PORTAL-2026-12-10.md)
+
+This portal does not replace, rewrite, or delete that source. It gives the archive a stable entry point while future Triggers classify the existing material.
+
+## Archive operating rules
+
+1. Preserve original ideas, authorship, attribution, provenance, repository records, and legal notices.
+2. Inventory before moving, renaming, deduplicating, or deleting anything.
+3. Prefer additive indexes and cross-links. Do not remove unique material during consolidation.
+4. Every extracted item must record its source heading or line range, destination, change rationale, and verification status.
+5. Keep specifications distinct from implemented, tested, deployed, and independently verified capabilities.
+6. Keep volatile snapshots and activity reports separate from durable standards.
+7. Do not copy third-party material into first-party standards without checking its source, licence, and attribution requirements.
+8. No production changes, paid services, secret handling, or deployment are authorized by this archive portal.
+9. AI may prepare focused branches and pull requests. **Abu Taher reviews and merges.**
+10. Never claim an archive section is complete until its source-to-destination reconciliation is evidenced.
+
+## The eight archive systems
+
+| ID | System | Scope | Current status | Next archive action |
+|---|---|---|---|---|
+| 01 | Factory Architecture & Repository Passport | Repository roles, ownership, boundaries, dependencies, onboarding records | INVENTORIED — not yet extracted | Build a canonical repository passport template and reconcile existing repository maps |
+| 02 | Design System & Pattern Library | Brand tokens, UI patterns, navigation, responsive and accessible components | INVENTORIED — not yet extracted | Inventory design references and create a source-linked pattern index |
+| 03 | Engineering Standards | Approved stacks, folder conventions, coding patterns, API contracts and recipes | INVENTORIED — not yet extracted | Group standards by stack and identify conflicts without deleting source material |
+| 04 | Production & GitOps | Issue-to-PR lifecycle, branch strategy, automation, release and deployment gates | INVENTORIED — not yet extracted | Create one canonical lifecycle map and link supporting procedures |
+| 05 | Quality, Security & Compliance | Testing, accessibility, performance, threat model, privacy, licensing and dependencies | INVENTORIED — not yet extracted | Create a control/evidence matrix; retain legal source documents as authoritative |
+| 06 | SOP & Knowledge Library | Runbooks, troubleshooting, examples, decision records and change history | INVENTORIED — not yet extracted | Create a reusable SOP template and source-to-destination register |
+| 07 | Integration & Automation Factory | Approved integrations, triggers, data flows, service limits and free-first patterns | INVENTORIED — not yet extracted | Inventory integrations and record cost, permission, privacy and failure boundaries |
+| 08 | Evidence, Audit & Repository Passport Ledger | Repository state, tests, PRs, commits, deployment evidence and status vocabulary | INVENTORIED — not yet extracted | Define an evidence record with timestamp, source URL, exact result and status |
+
+**Status meaning:** INVENTORIED means the blueprint identifies the knowledge area. It does not mean the content has been extracted, consolidated, tested, or operationalized.
+
+## Preservation and reconciliation workflow
+
+For each source section:
+
+1. Record the source file, heading, and exact line range.
+2. Classify it under one or more of the eight systems.
+3. Mark it as durable standard, reusable template, SOP, reference, legal source, or volatile snapshot.
+4. Identify overlap and unique requirements. Similar wording is not sufficient reason to delete either source.
+5. Propose a canonical destination and add a source link.
+6. Review technical accuracy, licensing, privacy, and security implications.
+7. Prepare a focused PR with a mapping table and a complete diff.
+8. Verify links, Markdown formatting, and relevant repository checks.
+9. Leave merge and any deployment decision to the Owner.
+
+## Archive change ledger
+
+| Date | Change | Evidence | Status |
+|---|---|---|---|
+| 2026-12-10 | T-0 baseline and eight-system catalog recorded in the preserved blueprint | [T-0 source](./README-PRE-PORTAL-2026-12-10.md) | RECORDED — source document |
+| 2026-12-10 | Added this navigable archive portal without modifying the source blueprint | This pull request | PROPOSED — Owner review required |
+
+## Readiness boundary
+
+The 30-minute repository-readiness objective is a target, not a delivery guarantee. Stop and report BLOCKED when access, provenance, licence, tests, requirements, or dependencies cannot be verified. Do not skip review or evidence to meet a time target.
+
+## Next steps
+
+- [ ] Owner review and merge of the archive portal PR.
+- [ ] Inventory source headings and map them to the eight systems.
+- [ ] Create the source-to-destination reconciliation ledger.
+- [ ] Extract one bounded system per reviewed PR, preserving source history and unique content.
+- [ ] Run link, Markdown, and repository-specific checks after each change.
+- [ ] Publish completion status only when the mapping and verification evidence are available.
+
+---
+
+**BROTHERHOOD · VISION · INNOVATION · TRUTH**
+
+**WE ARE NOT A USER. WE ARE THE OS!** · **RISE FROM ASHES**
+
+---
+
+## 🏭 TRTT VOYAGE DIGITAL FACTORY — T-0 Archive Baseline
+
+> **Purpose:** Establish a reusable company-style engineering and design knowledge system inside the existing Archive. This is an inventory and organization baseline—not a claim that every documented capability is implemented.
+
+### T-0 scope and evidence
+
+- **Repository:** `TRTT-VOYAGE/TheRules`
+- **File under review:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`
+- **Baseline branch:** `factory/t0-archive-baseline`
+- **Observed source:** default branch `main`
+- **Baseline file size:** 1336 lines at inspection.
+- **Observed top-level and nested Markdown headings:** 84.
+- **Open pull requests found for this repository at inspection:** 0.
+- **Repository access:** public; connected GitHub integration reported Owner-level admin/push permission.
+- **T-0 restriction:** only this Archive file may be changed during the first 40 Triggers. No other repository, production deployment, merge, or paid service is authorized by this scope.
+
+### 1. Factory catalog — the eight knowledge systems
+
+The Archive will be organized as a connected operating library. Each system must eventually contain a purpose, standard, reusable template, checklist, evidence requirement, and maintenance owner.
+
+| Factory system | Knowledge to preserve | Existing Archive material to reconcile |
+|---|---|---|
+| 01. Factory Architecture & Repository Passport | Product/repository roles, boundaries, dependencies, ownership, repository classes and onboarding passport | First-party project directory; repository responsibility map; complete repository directory; platform responsibilities |
+| 02. Design System & Pattern Library | Brand tokens, UI patterns, navigation, buttons, forms, dashboards, responsive and accessible components | Official website standard; technology standard; product experience; vision |
+| 03. Engineering Standards | Approved stacks, folder conventions, coding patterns, API contracts, documentation and reusable implementation recipes | Engineering & Code Standards; technology standard; engineering standards |
+| 04. Production & GitOps | Issue-to-PR lifecycle, branch strategy, automation, release and deployment gates | Orchestration; mandatory hand-off; Six-Stage GitOps; publishing workflow |
+| 05. Quality, Security & Compliance | Test strategy, accessibility, performance, threat model, privacy, licensing and dependency review | Security & Privacy; Security Center; Supabase governance; Truth & Quality Gates; licensing |
+| 06. SOP & Knowledge Library | Step-by-step procedures, runbooks, troubleshooting, examples, decision records and change history | Wiki/core rules; Agent Engine; reusable Skill catalogue; full rules |
+| 07. Integration & Automation Factory | Approved integrations, triggers/actions, data flows, external service limits and free-first patterns | Agent workflow; SaaS architecture; Cloud Memory; platform responsibilities |
+| 08. Evidence, Audit & Repository Passport Ledger | Verified repository state, test output, PR/commit links, deployment evidence, timestamps and status vocabulary | Activity Ledger; Live GitHub Dashboard; lifecycle evidence contract; readiness reporting |
+
+### 2. T-0 archive findings — preserve first, reorganize deliberately
+
+The current Archive already contains substantial material across governance, multilingual website standards, SEO, orchestration, agent workflows, GitOps, security, Cloud Memory, SaaS, activity reporting, repository maps, licensing and skills. The task is therefore **classification, deduplication and navigation—not rewriting the Owner's ideas from scratch**.
+
+Initial structural observations:
+
+- GSTACK governance appears in two major sections (around lines 278 and 551). Reconcile them into one canonical explanation while preserving unique details and history.
+- Anthropic Agent Skills appears near the beginning and again near the end. Decide which is the canonical section and retain useful cross-links without duplicate maintenance.
+- Website, technology, engineering, GitOps and quality standards are distributed across multiple sections. Create a clear index and cross-reference map before moving or rewriting content.
+- Live dashboards and activity ledgers sit beside long-lived standards. Separate durable standards from volatile snapshots and generated status data.
+- The 251-repository directory is a large inventory. Preserve its records and integrity checks; do not casually rewrite or delete entries during classification.
+- Legal/license material is authoritative and must remain distinct from informal summaries. The LICENSE file and third-party licenses remain controlling.
+- Specifications, approvals, and links are not proof of runtime implementation. Keep explicit implementation/test/deployment status and evidence.
+
+These are initial findings from the fetched file. They are not yet a full line-by-line content audit.
+
+### 3. Repository Passport — required reusable intake record
+
+Every future repository task should begin by recording:
+
+1. Canonical repository name and URL; visibility and default branch.
+2. Repository purpose, product/factory classification and Owner.
+3. Current branch/commit and working-tree or PR context where accessible.
+4. Stack, build/test commands, runtime and deployment target.
+5. Folder map and key entry points.
+6. Dependencies, licenses, secrets boundaries and external services.
+7. Existing issues, open PRs, CI checks and recent relevant changes.
+8. Applicable Design Patterns, Engineering Standards and SOPs.
+9. Exact requested outcome, acceptance criteria and out-of-scope actions.
+10. Evidence links, unresolved risks and final PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED status.
+
+A Passport is an intake checklist, not a substitute for inspecting the live repository. Never assume that old notes describe the current branch.
+
+### 4. 30-minute readiness target — honest service level
+
+The target is to make a familiar, well-documented repository understandable and ready for a small, bounded task within 30 minutes. This is a **readiness target, not a delivery guarantee**.
+
+The clock may be stopped or the task marked BLOCKED when access is missing, the repository is unfamiliar or unusually large, tests are unavailable, dependencies are unsafe, requirements are ambiguous, or external services are required. No test, review, security check or Owner approval may be skipped to meet the target.
+
+### 5. T-0 acceptance checklist
+
+- [x] Confirmed repository identity, visibility, default branch and connected permission metadata.
+- [x] Fetched the exact Archive file and recorded its blob SHA in the execution record.
+- [x] Counted lines and Markdown headings to establish a measurable baseline.
+- [x] Checked open PR search for this repository; none were returned.
+- [x] Identified initial duplication and cross-section reconciliation candidates without deleting content.
+- [x] Restricted this Trigger to the Archive file only.
+- [ ] Owner review of this T-0 baseline PR.
+- [ ] Owner merge — **not performed by the assistant**.
+
+### 6. Truth and change-control contract
+
+- Preserve original ideas, attribution, provenance, repository records and legal notices.
+- Prefer additive organization, indexes and cross-links before moving or deleting material.
+- Any consolidation must retain unique requirements and leave a traceable mapping from old sections to the canonical destination.
+- Keep the English source canonical; translations must not silently change technical or legal meaning.
+- Mark every capability as specification, implemented, tested, deployed or unknown—with evidence appropriate to that state.
+- The assistant may prepare branches and PRs. **Abu Taher alone reviews and merges.**
+- No direct change to `main`, no self-merge, no deployment, no paid service and no unrelated repository edits.
+
+**T-0 result:** Baseline captured and Factory catalog established. Full Archive restructuring remains in progress; this record does not claim the Digital Factory is complete or operational.
+
+**BROTHERHOOD · VISION · INNOVATION · TRUTH**
+**WE ARE NOT A USER. WE ARE THE OS!**
