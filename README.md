@@ -311,10 +311,6 @@ Payment details are published at the Owner's explicit request. Payment availabil
 
 </div>
 
-
-
-
-
 ## ♟️ DR-DK ORCHESTRATION — CHECKMATE GOVERNANCE
 
 **ABU TAHER — THE CONDUCTOR · OWNER · BOSS** 👑
@@ -582,7 +578,6 @@ Never commit API keys, passwords, private tokens or credentials. Use approved se
 
 **Verification status must be explicit:** PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, or TODO. A configuration check is not a substitute for an authenticated end-to-end test.
 
-
 ## 🤖 DR-DK Agent Engine
 
 > **Architecture proposal — not a claim that autonomous execution is already deployed.** The goal is to give DR-DK SOVEREIGN AI OS a reusable, governed Agent Skills system inspired by modern agent-engineering practices: plan, implement, test, review, deploy and verify with inspectable evidence.
@@ -634,8 +629,6 @@ Each Skill should be independently documented, versioned and tested. A Skill is 
 | Verify | Live endpoint/health evidence, behavior check and known gaps |
 
 **Current status:** Architecture documented; reusable Skills and end-to-end orchestration are **NOT IMPLEMENTED / NOT VERIFIED** until separately built and tested in the chosen execution environment.
-
-
 
 ## 👑 TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel
 
@@ -1363,7 +1356,6 @@ This directory is generated from the repository inventory snapshot dated **08 De
 
 **Directory integrity checks at generation:** 251 records · 251 unique repository IDs · 251 unique canonical names · TheRules repository ID `1487013965` appears exactly once.
 
-
 <div align="center">
 
 **BROTHERHOOD · VISION · INNOVATION · TRUTH**
@@ -1379,7 +1371,6 @@ This directory is generated from the repository inventory snapshot dated **08 De
 ![TRTT Voyage Free Use, Attribution & Original-Materials Preservation License — visual summary](assets/legal/trtt-voyage-free-use-license.svg)
 
 > **Legal source of truth:** This SVG is a visual summary for quick reading, not a substitute for the complete [LICENSE](LICENSE). The LICENSE file controls; third-party materials remain under their respective licenses.
-
 
 **TheRules is free to use — no payment or license fee is required.**
 
@@ -1414,7 +1405,6 @@ If you use or extend TheRules in a public GitHub project:
 in their own fork. This license states the conditions for permitted reuse; it
 cannot technically lock a fork or guarantee automatic GitHub enforcement.
 
-
 ## 🧠 Anthropic Official Agent Skills
 
 TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://github.com/anthropics/skills) as separate specialist workflows. The current upstream marketplace manifest defines five plugin groups and 19 individual Skills covering documents, design, web testing, skill authoring, MCP, Claude API and communications.
@@ -1425,9 +1415,7 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 
 **Important:** this repository documents and routes the official Skills; it does not install plugins into the Owner's Claude Code or activate Anthropic Skills inside ChatGPT. CEO remains ABU TAHER; GSTACK remains a Worker. Plugin runtime activation is **OWNER ACTION REQUIRED / NOT PERFORMED**.
 
-
 </details>
-
 
 ## README history and recovery
 
@@ -1652,7 +1640,6 @@ The clock may be stopped or the task marked BLOCKED when access is missing, the 
 
 </div>
 
-
 ## 🌍 TRTT VOYAGE — Official Founder & Launch Hub
 
 > **Founder:** Abu Taher · **Public identity:** Diamond King / Ashes King
@@ -1849,24 +1836,6 @@ Payment details are published at the Owner's explicit request. Payment availabil
 [Orchestration](#-dr-dk-orchestration--checkmate-governance) · [Vision](#-the-vision) · [GitOps](#-the-six-stage-gitops) · [Agent Engine](#-dr-dk-agent-engine) · [GSTACK](#-trtt-gstack) · [Anthropic Skills](#-anthropic-official-agent-skills) · [Security Center](#-security-center) · [Standards](#-engineering-standards) · [Human-First Engineering](docs/HUMAN-FIRST-ENGINEERING.md) · [Truth Gates](#-truth--quality-gates) · [Supabase Cloud Memory](#supabase-cloud-memory--operational-reference) · [Owner Rules](#-owner-governance) · [Full Blueprint](docs/MASTER-BLUEPRINT.md) · [Ideas & Knowledge Archive](docs/IDEAS-AND-KNOWLEDGE-ARCHIVE.md)
 
 </div>
-
-<div align="center">
-
-# **WE ARE NOT A USER. WE ARE THE OS!**
-
-### **কেমনে AI Agent-রে ট্রেনিং দিয়া প্রপার AGENT বানাইতে হয়!**
-
-**Operating Constitution:** “আমি চ্যাটজিপিটিরে আটকাতে Rules বানাইছি, ওরে আর প্রম্পট দিবো না, খালি Rules-এর লিংক দিবো!”
-
-[**READ THE RULES · THE AI OPERATING CONSTITUTION**](https://github.com/TRTT-VOYAGE/TheRules)
-
-</div>
-
-> **SELF-SERVICE LINK-FIRST — REQUIRED BEFORE EVERY TASK:** The Founder is not required to paste or repeat TheRules URL. Before planning, browsing, coding, editing files, creating issues/PRs, or taking any project action, the assistant/agent must independently locate the canonical `TRTT-VOYAGE/TheRules` repository from the known project identity, open the repository's current default-branch README and the relevant linked rule documents, and read the applicable instructions. Start with [TheRules repository](https://github.com/TRTT-VOYAGE/TheRules) and follow its current README links; do not rely on remembered or cached excerpts when live access is available. If the repository or a required rule cannot be accessed, stop the affected work, report **BLOCKED / NOT VERIFIED** with the exact access gap, and ask only for the minimum help needed—never pretend the Rules were read. The Founder should not need to supply the link.
->
-> **Technical boundary:** A GitHub URL does not retrain model weights or permanently install instructions. The agent must independently retrieve and read the Rules at the start of each new task/work session when authorized access is available. TheRules remains subject to higher-priority system, safety, privacy and platform constraints.
-
-
 
 ## ♟️ DR-DK ORCHESTRATION — CHECKMATE GOVERNANCE
 
@@ -2135,7 +2104,6 @@ Never commit API keys, passwords, private tokens or credentials. Use approved se
 
 **Verification status must be explicit:** PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, or TODO. A configuration check is not a substitute for an authenticated end-to-end test.
 
-
 ## 🤖 DR-DK Agent Engine
 
 > **Architecture proposal — not a claim that autonomous execution is already deployed.** The goal is to give DR-DK SOVEREIGN AI OS a reusable, governed Agent Skills system inspired by modern agent-engineering practices: plan, implement, test, review, deploy and verify with inspectable evidence.
@@ -2187,8 +2155,6 @@ Each Skill should be independently documented, versioned and tested. A Skill is 
 | Verify | Live endpoint/health evidence, behavior check and known gaps |
 
 **Current status:** Architecture documented; reusable Skills and end-to-end orchestration are **NOT IMPLEMENTED / NOT VERIFIED** until separately built and tested in the chosen execution environment.
-
-
 
 ## 👑 TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel
 
@@ -2916,7 +2882,6 @@ This directory is generated from the repository inventory snapshot dated **08 De
 
 **Directory integrity checks at generation:** 251 records · 251 unique repository IDs · 251 unique canonical names · TheRules repository ID `1487013965` appears exactly once.
 
-
 <div align="center">
 
 **BROTHERHOOD · VISION · INNOVATION · TRUTH**
@@ -2932,7 +2897,6 @@ This directory is generated from the repository inventory snapshot dated **08 De
 ![TRTT Voyage Free Use, Attribution & Original-Materials Preservation License — visual summary](assets/legal/trtt-voyage-free-use-license.svg)
 
 > **Legal source of truth:** This SVG is a visual summary for quick reading, not a substitute for the complete [LICENSE](LICENSE). The LICENSE file controls; third-party materials remain under their respective licenses.
-
 
 **TheRules is free to use — no payment or license fee is required.**
 
@@ -2964,7 +2928,6 @@ If you use or extend TheRules in a public GitHub project:
 **Important boundary:** GitHub technically allows a fork owner to edit files
 in their own fork. This license states the conditions for permitted reuse; it
 cannot technically lock a fork or guarantee automatic GitHub enforcement.
-
 
 ## 🧠 Anthropic Official Agent Skills
 
@@ -3126,7 +3089,6 @@ These six original rules are the foundation. Their meaning must never be changed
 
 6. **যে আমারে গালি দিবো, তারেও সম্মান দিমু!**
 
-
 These rules apply to software engineering, business decisions, communication, documentation, and every contribution.
 
 # 2. 💎 Code Overview — Our Engineering Standard
@@ -3153,7 +3115,6 @@ Every repository should clearly explain:
 
 - Its license and third-party components.
 
-
 Code must be understandable, maintainable, secure, and traceable.
 
 ## 2.1 Original Code First
@@ -3177,7 +3138,6 @@ Our preferred standard is original, properly licensed implementation.
 - Identify dependencies and their licenses.
 
 - Review security and maintainability before accepting code.
-
 
 ## 2.2 100% Pure Code — Our Quality Goal
 
@@ -3213,7 +3173,6 @@ Before accepting a contribution:
 
 8. Record verification evidence.
 
-
 Use honest labels:
 
 - **PASS** — verified successfully.
@@ -3225,7 +3184,6 @@ Use honest labels:
 - **NOT VERIFIED** — evidence is insufficient.
 
 - **BLOCKED** — a specific dependency or permission is missing.
-
 
 A successful workflow does not prove that every feature works.
 
@@ -3261,7 +3219,6 @@ Every TRTT repository based on another repository must include a clearly identif
 
 - **Additional Contributors:** \[Names or links, where appropriate\]
 
-
 > Respect to the original author and all contributors. This project is based on their work. We preserve applicable copyright notices and license terms and clearly identify our own modifications.
 
 ## 3.2 Fork Rules
@@ -3285,7 +3242,6 @@ Every TRTT repository based on another repository must include a clearly identif
 - Investigate unclear or missing licenses before reuse.
 
 - Give credit in the format requested by the original creator, where reasonable and lawful.
-
 
 **We can improve another person's project without disrespecting its creator.**
 
@@ -3325,7 +3281,6 @@ Recommended sections:
 
 13. TRTT Voyage project links.
 
-
 ## 4.1 Honest Promotion
 
 [Permalink: 4.1 Honest Promotion](https://github.com/TRTT-VOYAGE/TheRules/wiki#41-honest-promotion)
@@ -3343,7 +3298,6 @@ Recommended sections:
 - Never use fake screenshots, fake reviews, or invented statistics.
 
 - Never use misleading marketing to exploit users.
-
 
 **Every repository must be promoted through truth, quality, and real work.**
 
@@ -3366,7 +3320,6 @@ Before using external code:
 - Review dependency security.
 
 - Avoid incompatible or unknown licensing arrangements.
-
 
 Never copy proprietary code, private repository content, leaked credentials, or material without authorization.
 
@@ -3406,7 +3359,6 @@ Responsibilities:
 
 - Record meaningful decisions and changes in the appropriate project memory.
 
-
 The Owner retains authority over project direction, approval, publishing, and deployment.
 
 # 7. ⚙️ GitOps & Change Management
@@ -3435,7 +3387,6 @@ Every governed code change should follow this sequence:
 
 10. Wait for Owner review and merge authorization.
 
-
 Never silently replace existing work.
 
 Never delete or overwrite important files without explicit authorization.
@@ -3459,7 +3410,6 @@ Never delete or overwrite important files without explicit authorization.
 - Document known risks and limitations.
 
 - Never claim a security audit was completed unless it was actually performed.
-
 
 A secure project is built through continuous verification, not marketing language.
 
@@ -3486,7 +3436,6 @@ Our software and business must respect users.
 - Make support and limitations understandable.
 
 - Treat criticism respectfully.
-
 
 **A successful business must not depend on cheating people.**
 
@@ -3531,7 +3480,6 @@ After a multi-repository work session, report:
 
 - Next executable contribution.
 
-
 **No repository forgotten. No fake contribution. No stolen credit. No false progress.**
 
 # 12. 📊 Readiness & Continuous Improvement
@@ -3551,7 +3499,6 @@ Recommended assessment dimensions:
 - Cross-repository integration.
 
 - Real operational proof.
-
 
 Do not increase a repository's readiness percentage just because a plan was written, a README was improved, or a documentation-only Pull Request passed.
 
@@ -3575,7 +3522,6 @@ A percentage must reflect implemented and verified capability.
 
 - Never expose private project information in public documentation.
 
-
 # 14. 🌐 TRTT Voyage Unified Ecosystem
 
 [Permalink: 14. 🌐 TRTT Voyage Unified Ecosystem](https://github.com/TRTT-VOYAGE/TheRules/wiki#14--trtt-voyage-unified-ecosystem)
@@ -3597,7 +3543,6 @@ Our long-term goal is a connected, governed ecosystem:
 - Evidence-backed memory and cross-repository status.
 
 - Human approval for publishing, deployment, and sensitive operations.
-
 
 These are architecture goals. Each integration must be implemented and tested before being described as operational.
 
