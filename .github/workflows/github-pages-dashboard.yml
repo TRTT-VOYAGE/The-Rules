@@ -57,7 +57,16 @@ jobs:
             if (data.account.login !== "TRTT-VOYAGE") throw new Error("Unexpected account");
             if (!Array.isArray(data.contributions.days) || !data.contributions.days.length) throw new Error("Contribution calendar is empty");
             if (!Array.isArray(data.pullRequests.recent)) throw new Error("PR list is invalid");
-            console.log("PASS: dashboard data schema and required collections validated.");
+            if (!Array.isArray(data.repositories.top) || !Array.isArray(data.repositories.recentlyUpdated)) throw new Error("Repository collections are invalid");
+            const repositoryRecords = [...data.repositories.top, ...data.repositories.recentlyUpdated];
+            for (const item of repositoryRecords) {
+              if (!item.name || !item.url?.startsWith("https://github.com/TRTT-VOYAGE/")) throw new Error("Unexpected public repository record");
+              if (Object.keys(item).some(key => !["name", "url", "stars", "forks", "updatedAt"].includes(key))) throw new Error("Unexpected repository data field");
+            }
+            if (!data.pullRequests.url?.startsWith("https://github.com/TRTT-VOYAGE/TheRules/pulls")) throw new Error("Unexpected PR source");
+            const serialized = JSON.stringify(data);
+            if (/private|backup|vault/i.test(serialized)) throw new Error("Potential private repository metadata in generated public data");
+            console.log("PASS: dashboard schema, public-owner repository URLs and public-data privacy validated.");
           '
       - name: Configure GitHub Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
