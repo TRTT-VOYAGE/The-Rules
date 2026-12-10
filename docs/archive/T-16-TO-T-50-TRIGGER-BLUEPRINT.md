@@ -622,5 +622,47 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Licence evidence: five linked root licence files in the table above.
 - Missing-file checks: the five exact root candidate paths returned not found for `octocat.github.io`.
 
+## T-36 — Repository passport batch 31
+
+**Inventory range:** #152–#157  
+**Scope:** metadata and root licence evidence only; this is not a source-code or production-readiness audit.
+
+| # | Repository | Repository ID | Owner | Visibility | Archived | Default branch |
+|---:|---|---:|---|---|---|---|
+| 152 | [open-design](https://github.com/TRTT-VOYAGE/open-design) | 1487608890 | TRTT-VOYAGE | public | false | `main` |
+| 153 | [openclaw](https://github.com/TRTT-VOYAGE/openclaw) | 1475052464 | TRTT-VOYAGE | public | false | `main` |
+| 154 | [opencode](https://github.com/TRTT-VOYAGE/opencode) | 1475137978 | TRTT-VOYAGE | public | false | `dev` |
+| 155 | [opencv](https://github.com/TRTT-VOYAGE/opencv) | 1475091119 | TRTT-VOYAGE | public | false | `5.x` |
+| 156 | [OpenMausBot](https://github.com/TRTT-VOYAGE/OpenMausBot) | 1473794065 | TRTT-VOYAGE | public | false | `main` |
+| 157 | [opensre](https://github.com/TRTT-VOYAGE/opensre) | 1473788973 | TRTT-VOYAGE | public | false | `main` |
+
+### T-36 root licence evidence
+
+| Repository | Root file fetched | Observed licence | Evidence note |
+|---|---|---|---|
+| open-design | `LICENSE` | Apache-2.0 | Standard Apache License 2.0 text. |
+| openclaw | `LICENSE` | MIT | Copyright OpenClaw Foundation (2026); retain copyright and permission notice. |
+| opencode | `LICENSE` | MIT | Copyright opencode (2025); retain copyright and permission notice. |
+| opencv | `LICENSE` | Apache-2.0 | Standard Apache License 2.0 text. |
+| OpenMausBot | `LICENSE` | Apache-2.0 | Fetched root file has the same blob SHA as the OpenCV root licence; verify project-specific notices and bundled components independently. |
+| opensre | `LICENSE` | Apache-2.0 | Standard Apache License 2.0 text. |
+
+### T-36 status and limits
+
+- **PASS —** all six repository metadata records fetched; owner, visibility, archived flag, repository ID and default branch recorded.
+- **PASS —** root `LICENSE` file fetched for all six repositories.
+- **CAUTION —** Apache-2.0 requires preservation of applicable notices and compliance with its redistribution, patent and NOTICE-file terms; inspect repository-specific NOTICE files and component licences before reuse.
+- **CAUTION —** MIT grants are scoped to the covered work; preserve notices and review third-party assets, dependencies, models, datasets and documentation separately.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, security, dependency health, build/runtime behavior, tests, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** complete licence compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence evidence alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-36 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#152–#157).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: six root `LICENSE` files fetched from each repository's recorded default branch.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
