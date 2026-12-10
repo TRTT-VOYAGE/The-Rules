@@ -589,5 +589,38 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Licence evidence: five linked root licence files in the table above.
 - Missing-file checks: the five exact root candidate paths returned not found for `next.js`.
 
+### T-35 — Repository passport batch 30 (#146–#151)
+
+| # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 146 | [NextChat](https://github.com/TRTT-VOYAGE/NextChat) | 1475090887 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/NextChat/blob/main/LICENSE): MIT; copyright NextChat (2023–2025) |
+| 147 | [nginx](https://github.com/TRTT-VOYAGE/nginx) | 1473786703 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/nginx/blob/master/LICENSE): BSD-style two-condition redistribution terms; copyright Igor Sysoev (2002–2021) and Nginx, Inc. (2011–2026) |
+| 148 | [node](https://github.com/TRTT-VOYAGE/node) | 1475128843 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/node/blob/main/LICENSE): Node.js contributor MIT-style grant with additional per-component third-party licensing references; inspect component notices and source headers |
+| 149 | [octocat.github.io](https://github.com/TRTT-VOYAGE/octocat.github.io) | 1475145651 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 150 | [odoo](https://github.com/TRTT-VOYAGE/odoo) | 1475132304 | `20.0` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/odoo/blob/20.0/LICENSE): GNU LGPL-3.0; text directs readers to `COPYRIGHT` and notes external libraries/contributions may use other GPL-compatible licences |
+| 151 | [ollama](https://github.com/TRTT-VOYAGE/ollama) | 1475919346 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/ollama/blob/main/LICENSE): MIT; copyright Ollama |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each reported default branch. The no-file result for `octocat.github.io` is limited to the five exact root candidate paths listed; it does not prove that no licence, notices or permissions exist elsewhere.
+
+### T-35 verification boundaries
+- **PASS —** six inventory names (#146–#151) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five root licence files fetched and reviewed; one repository (`octocat.github.io`) had no file at the five tested root candidate paths.
+- **NOT VERIFIED —** `octocat.github.io` reuse permission; no matching root licence file was found at the five tested candidate paths. Do not assume permission from public visibility.
+- **CAUTION —** `odoo` is LGPL-3.0; assess library linking, modifications, notices and corresponding-source obligations for the intended distribution model. The repository itself notes that bundled external libraries and contributions may have separate terms.
+- **CAUTION —** `node` root licence text points to additional per-component and third-party licence terms; do not treat the root grant as a blanket licence for every component.
+- **CAUTION —** `nginx` redistribution terms require retaining copyright, conditions and disclaimer; verify bundled third-party modules separately.
+- **CAUTION —** MIT root licences for `NextChat` and `ollama` do not automatically clear every bundled asset, dependency, model, dataset, font, documentation item or other third-party component. Preserve required notices and assess each component's provenance and terms.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-35 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#146–#151).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: five linked root licence files in the table above.
+- Missing-file checks: the five exact root candidate paths returned not found for `octocat.github.io`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
