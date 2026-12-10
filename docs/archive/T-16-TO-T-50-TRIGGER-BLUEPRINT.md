@@ -311,5 +311,32 @@ All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibi
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: the four linked root licence files in the table above.
 - Missing-file checks: the five exact root candidate paths listed above returned 404 for `ExData_Plotting1` and `flutter_login_ui`.
+### T-26 — Repository passport batch 19 (#92–#97)
+**Execution date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #92–#97.
+**Snapshot scope:** live GitHub repository metadata and root licence-file checks on each reported default branch.
+| # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 92 | [framework](https://github.com/TRTT-VOYAGE/framework) | 1473802829 | Public | No | `13.x` | [`LICENSE.md`](https://github.com/TRTT-VOYAGE/framework/blob/13.x/LICENSE.md): MIT; copyright Taylor Otwell |
+| 93 | [free-nextjs-admin-dashboard](https://github.com/TRTT-VOYAGE/free-nextjs-admin-dashboard) | 1478547247 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/free-nextjs-admin-dashboard/blob/main/LICENSE): MIT; copyright TailAdmin (2023) |
+| 94 | [free-programming-books](https://github.com/TRTT-VOYAGE/free-programming-books) | 1475083411 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/free-programming-books/blob/main/LICENSE): Creative Commons Attribution 4.0 International (CC BY 4.0) |
+| 95 | [free-programming-books-zh_CN](https://github.com/TRTT-VOYAGE/free-programming-books-zh_CN) | 1475142294 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/free-programming-books-zh_CN/blob/main/LICENSE): GNU GPL version 3 (GPL-3.0) |
+| 96 | [freeCodeCamp](https://github.com/TRTT-VOYAGE/freeCodeCamp) | 1475118705 | Public | No | `main` | [`LICENSE.md`](https://github.com/TRTT-VOYAGE/freeCodeCamp/blob/main/LICENSE.md): BSD 3-Clause |
+| 97 | [freeradius-server](https://github.com/TRTT-VOYAGE/freeradius-server) | 1473805290 | Public | No | `master` | [`LICENSE`](https://github.com/TRTT-VOYAGE/freeradius-server/blob/master/LICENSE): GNU GPL version 2 (GPL-2.0) |
+All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. All six repositories had a root licence file at one of the tested candidate paths.
+### T-26 verification boundaries
+- **PASS —** six inventory names (#92–#97) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** six root licence/terms files fetched and identified: MIT (two repositories), CC BY 4.0 (free-programming-books), GPL-3.0 (free-programming-books-zh_CN), BSD 3-Clause (freeCodeCamp) and GPL-2.0 (freeradius-server).
+- **SCOPE CAUTION —** CC BY 4.0 is a Creative Commons attribution licence for material within its scope; do not assume it licenses software code, every linked book, or third-party materials in the repository. Confirm rights and attribution per item before reuse.
+- **LICENCE OBLIGATION —** `free-programming-books-zh_CN` declares GPL-3.0 and `freeradius-server` declares GPL-2.0; assess applicable source, notice and distribution obligations before incorporating or distributing derivative work.
+- **NOT VERIFIED —** fork parent / upstream origin: the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, content/book permissions, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+### T-26 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#92–#97).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: the six linked root licence files in the table above.
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
