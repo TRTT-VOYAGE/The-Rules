@@ -41,7 +41,7 @@ This is a strict gate score, not a subjective design rating. It records the last
 | 1 | Owner governance | **PASS** | Owner authority, feature-branch/PR workflow, T-0..T-99 freeze and no-AI-merge rules read from AGENTS.md, Owner Memory and Master Blueprint. |
 | 2 | Truth and evidence | **PASS** | PR #79 and its main-branch CI/deployment records are linked below; this scorecard preserves explicit NOT VERIFIED / NOT TESTED boundaries. |
 | 3 | Public privacy | **NOT VERIFIED** | Current README and site source passed the exact public-repository allowlist check in PR #79. The deployed artifact and generated public dashboard payload were not independently fetched and inspected in this baseline. The archived pre-portal README is intentionally preserved as a labelled historical snapshot. |
-| 4 | Security controls | **NOT VERIFIED** | Security Policy Validation passed, but branch-protection API access returned 403; repository rulesets endpoint returned an empty list. Secret scanning, push protection, Dependabot alerts and code-scanning settings were not independently verified. |
+| 4 | Security controls | **FAIL** | Live GitHub branch metadata reports main.protected=false and required status checks enforcement off. Repository rulesets endpoint returned an empty list. Secret scanning, push protection, Dependabot alerts and code-scanning settings were not independently verified. Owner action required to protect main. |
 | 5 | License and provenance | **NOT VERIFIED** | Custom license scope is clear and the README correctly calls it non-OSI. Complete provenance for local media, fonts, imported skills, Action SHAs and transitive packages was not established. See the provenance register. |
 | 6 | Engineering and stack integrity | **PASS** | Pages source is Vanilla HTML/CSS/JS; the root Next.js Hero is explicitly separate and has no deployment step. Main Pages build/deploy workflow succeeded. |
 | 7 | Automated verification | **NOT VERIFIED** | Main Repository Quality, Security Policy Validation, Pages build/deploy and Next.js Hero QA succeeded, but dependency vulnerability coverage and a unified set of automated regression tests were incomplete at this baseline. |
@@ -59,6 +59,45 @@ This is a strict gate score, not a subjective design rating. It records the last
 - [Security Policy Validation run](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48484113491)
 - [Pages build/deploy workflow run](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48484113519)
 - [Next.js Hero QA run history](https://github.com/TRTT-VOYAGE/TheRules/actions/workflows/nextjs-hero.yml)
+
+## Current PR candidate evidence — PR #80
+
+**Candidate head:** 0f22111be3bed2ebb9d883caeea25e86b2fa90aa  
+**PR:** [#80 — TheRules 10-gate hardening](https://github.com/TRTT-VOYAGE/TheRules/pull/80)  
+**State:** OPEN · Owner review required · not merged.
+
+| # | Gate | Candidate result | Evidence |
+|---:|---|---|---|
+| 1 | Owner governance | **PASS** | Governance verifier passed on candidate; Owner Memory and no-AI-merge rules unchanged. |
+| 2 | Truth and evidence | **PASS** | Exact workflow links below; failures were fixed rather than hidden. |
+| 3 | Public privacy | **PASS** | Portal allowlist/privacy verifier passed; generated dashboard payload schema and sensitive-field checks passed before artifact upload. Current main Pages deployment had previously succeeded in run 48484113519. |
+| 4 | Security controls | **FAIL** | Main branch is unprotected; required status checks are disabled. The workflow permission scopes are narrower and force-push was removed, but those code changes do not replace branch protection. |
+| 5 | License and provenance | **NOT VERIFIED** | Custom license scope and known upstream notices documented. Full image/font provenance and committed lockfile/package-license inventory remain incomplete. |
+| 6 | Engineering and stack integrity | **PASS** | Vanilla Pages source and separate Next.js build boundary preserved; Pages artifact and Next.js build succeeded. |
+| 7 | Automated verification | **PASS** | Repository Quality includes npm audit (0 vulnerabilities), governance verifier, portal verifier and 10 GSTACK unit tests; Security Policy Validation and Pages artifact build passed on candidate head. |
+| 8 | Accessibility | **NOT TESTED** | Rendered keyboard-only and screen-reader testing still needs to be performed. |
+| 9 | Responsive experience | **NOT TESTED** | Rendered five-width checks still need to be performed. |
+| 10 | Public discovery and operations | **NOT VERIFIED** | PR artifact build succeeded; actual public Pages URL reachability and live dashboard freshness could not be independently confirmed in browser. |
+
+**Strict PR candidate score: 5/10 PASS, 1 FAIL, 2 NOT VERIFIED, 2 NOT TESTED.** The candidate is materially stronger, but it is not 10/10 and must not be described as fully hardened.
+
+### Candidate evidence links
+
+- [Repository Quality — npm audit, governance, portal and 10 unit tests](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696005)
+- [Security Policy Validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696037)
+- [GSTACK Quality Gate](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486695973)
+- [Pages build and privacy-checked artifact](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696027) — deploy intentionally skipped for PR
+- [Next.js Hero QA and production build](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696101)
+- [Account dashboard PR validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696030)
+- [Contribution graph PR validation](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/48486696010)
+
+### Owner actions required for 10/10
+
+1. Protect main in GitHub Settings: require pull requests, require the always-running Repository Quality check, block force pushes and branch deletion. Keep Owner review/merge authority; do not require a self-approval review from the sole Owner.
+2. Perform and record keyboard-only and screen-reader testing.
+3. Perform and record actual rendered checks at 360, 390, 768, 1024 and 1440 pixels.
+4. Open the public Pages URL in a real browser and verify the current dashboard timestamp/data freshness.
+5. Confirm the creator/source and rights for local media and font assets; add and commit a reproducible npm lockfile with package-license review.
 
 ## Evidence still required beyond source inspection
 
