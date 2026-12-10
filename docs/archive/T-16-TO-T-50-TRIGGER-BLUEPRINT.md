@@ -20,6 +20,9 @@
 | T-17 | Repository inventory entries #38–#43; live GitHub metadata + root LICENSE passport | This document, section below | Metadata/license capture PASS; fork provenance and deeper audits NOT VERIFIED / NOT TESTED |
 | T-18 | Repository inventory entries #44–#49; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; five licence files captured; one root licence unresolved; fork provenance NOT VERIFIED; deeper audits NOT TESTED |
 | T-19 | Repository inventory entries #50–#55; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; two licence files captured; four root licences unresolved; fork provenance NOT VERIFIED; deeper audits NOT TESTED |
+| T-20 | Repository inventory entries #56–#61; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; three licence files captured; three root licences unresolved; fork provenance NOT VERIFIED; deeper audits NOT TESTED |
+| T-21 | Repository inventory entries #62–#67; live GitHub metadata + root licence/terms passport | This document, section below | Metadata capture PASS; five licence/terms files captured; one root licence unresolved; developer-roadmap reuse BLOCKED; deeper audits NOT TESTED |
+| T-22 | Repository inventory entries #68–#73; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; four licence/notice files captured; two root licences unresolved; DK-IDEAS-GODOWN first-party reuse restricted; deeper audits NOT TESTED |
 
 ## T-16 — Repository Passport Batch 08
 
@@ -246,6 +249,46 @@ All six metadata records identify `TRTT-VOYAGE` as owner, report public visibili
   - [deno LICENSE.md](https://github.com/TRTT-VOYAGE/deno/blob/main/LICENSE.md)
   - [developer-roadmap license terms](https://github.com/TRTT-VOYAGE/developer-roadmap/blob/master/license)
   - `datasharing`: the five exact root licence candidate paths listed in the table returned 404.
+
+## T-22 — Repository Passport Batch 15 (inventory #68–#73)
+
+**Execution date:** 2026-12-10  
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #68–#73.  
+**Snapshot scope:** live GitHub repository metadata via `get_repo`, plus root licence-file discovery/read on each repository's reported default branch.
+
+| Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 68 | `TRTT-VOYAGE/diagram-design` | 1473787296 | Public | No | main | `LICENSE`: MIT; copyright Cathryn Lavery (2025) |
+| 69 | `TRTT-VOYAGE/DietPi` | 1473805791 | Public | No | dev | `LICENSE`: GNU General Public License, version 2 (GPL-2.0) |
+| 70 | `TRTT-VOYAGE/digraph-degree-distribution` | 1475061898 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 71 | `TRTT-VOYAGE/dio-lab-open-source` | 1475085066 | Public | No | main | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 72 | `TRTT-VOYAGE/django` | 1475131637 | Public | No | main | `LICENSE`: BSD 3-Clause; copyright Django Software Foundation and individual contributors |
+| 73 | `TRTT-VOYAGE/DK-IDEAS-GODOWN` | 1474891277 | Private | No | main | `LICENSE`: proprietary first-party materials notice; third-party materials retain their original terms |
+
+All six metadata responses identify `TRTT-VOYAGE` as owner and report `archived=false`. Five repositories are public; `DK-IDEAS-GODOWN` is private. Licence checks used each repository's reported default branch. For `digraph-degree-distribution` and `dio-lab-open-source`, the finding is limited to the five exact root filenames tested; it does not prove that no licence, notices, or licensing metadata exist elsewhere.
+
+### T-22 verification boundaries
+
+- **PASS —** six inventory names (#68–#73) matched to six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** four root licence/notice files fetched and identified: MIT (`diagram-design`), GPL-2.0 (`DietPi`), BSD 3-Clause (`django`), and the proprietary first-party materials notice (`DK-IDEAS-GODOWN`).
+- **NOT VERIFIED —** root licence file not found at the five tested paths for `digraph-degree-distribution` and `dio-lab-open-source`. Do not infer public-domain status or permission to reuse.
+- **REUSE RESTRICTED —** `DK-IDEAS-GODOWN/LICENSE` reserves rights in Owner-owned first-party materials and grants no general copying, modification, publication, distribution, sublicensing, sale or commercial-use permission. It explicitly states that imported/forked third-party materials retain their original terms and are not relicensed by this notice. Treat provenance-unclear material as **BLOCKED** pending review and permission.
+- **NOT VERIFIED —** fork parent / upstream origin: the available `get_repo` response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- **Caution —** preserve original copyright and licence notices. No upstream repository was modified and no upstream code was copied.
+
+### T-22 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#68–#73).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence:
+  - [diagram-design LICENSE](https://github.com/TRTT-VOYAGE/diagram-design/blob/main/LICENSE)
+  - [DietPi LICENSE](https://github.com/TRTT-VOYAGE/DietPi/blob/dev/LICENSE)
+  - [django LICENSE](https://github.com/TRTT-VOYAGE/django/blob/main/LICENSE)
+  - [DK-IDEAS-GODOWN LICENSE notice](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN/blob/main/LICENSE)
+  - `digraph-degree-distribution` and `dio-lab-open-source`: the five exact root licence candidate paths listed in the table returned 404.
 
 ## Accumulation log
 
