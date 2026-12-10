@@ -29,8 +29,8 @@ for (const marker of [
   `<link rel="canonical" href="${expectedCanonical}">`,
   "<title>TheRules · TRTT Voyage Master Portal</title>",
   'id="portal-search"',
-  'src="assets/dashboard.js"',
-  'src="assets/portal.js"',
+  'src="./assets/dashboard.js"',
+  'src="./assets/portal.js"',
 ]) {
   if (!html.includes(marker)) throw new Error("Published portal is missing or has stale marker: " + marker);
 }

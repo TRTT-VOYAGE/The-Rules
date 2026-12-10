@@ -33,10 +33,6 @@ jobs:
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 22
-      - name: Audit root npm dependency graph
-        run: |
-          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
-          npm audit
       - name: Verify governance, portal and all Python test suites
         run: |
           node --check scripts/verify-governance.mjs
@@ -45,6 +41,10 @@ jobs:
           python -m unittest discover -s gstack/tests -v
           PYTHONPATH=ashes-diamond python -m unittest discover -s ashes-diamond/tests -v
           PYTHONPATH=trtt-skill-engine python -m unittest discover -s trtt-skill-engine/tests -v
+      - name: Audit root npm dependency graph
+        run: |
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          npm audit
       - name: Check pull request patch whitespace
         if: github.event_name == 'pull_request'
         env:
