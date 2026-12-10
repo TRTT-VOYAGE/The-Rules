@@ -338,5 +338,39 @@ All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibi
 - Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#92–#97).
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: the six linked root licence files in the table above.
+## T-27 — Repository passport batch 20 (#98–#103)
+**Execution date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #98–#103.
+**Snapshot scope:** live GitHub repository metadata and root licence-file discovery/read on each reported default branch.
+
+| # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 98 | [gatherpress](https://github.com/TRTT-VOYAGE/gatherpress) | 1473803640 | Public | No | `develop` | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 99 | [generative-ai-for-beginners](https://github.com/TRTT-VOYAGE/generative-ai-for-beginners) | 1475083684 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/generative-ai-for-beginners/blob/main/LICENSE): MIT; copyright Microsoft Corporation |
+| 100 | [genomic-read-matching](https://github.com/TRTT-VOYAGE/genomic-read-matching) | 1475061662 | Public | No | `master` | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 101 | [Ghost-Downloader-3](https://github.com/TRTT-VOYAGE/Ghost-Downloader-3) | 1473789959 | Public | No | `main` | [`LICENSE`](https://github.com/TRTT-VOYAGE/Ghost-Downloader-3/blob/main/LICENSE): GNU General Public License v3 (GPL-3.0) |
+| 102 | [git](https://github.com/TRTT-VOYAGE/git) | 1475142075 | Public | No | `master` | [`COPYING`](https://github.com/TRTT-VOYAGE/git/blob/master/COPYING): GNU GPL version 2; file notes GPL v2 is the valid version for the project, with possible later-version preference where explicitly stated |
+| 103 | [github-readme-stats](https://github.com/TRTT-VOYAGE/github-readme-stats) | 1475128319 | Public | No | `master` | [`LICENSE`](https://github.com/TRTT-VOYAGE/github-readme-stats/blob/master/LICENSE): MIT; copyright Anurag Hazra (2020) |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. For `gatherpress` and `genomic-read-matching`, the no-file finding is limited to the five exact root candidate paths listed above; it does not prove that no licence or notices exist elsewhere.
+
+### T-27 verification boundaries
+- **PASS —** six inventory names (#98–#103) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** four root licence/terms files fetched and identified: MIT (two repositories), GPL-3.0 (`Ghost-Downloader-3`) and GPL-2.0 (`git`).
+- **NOT VERIFIED —** no matching root licence file found at the five tested paths for `gatherpress` and `genomic-read-matching`; do not infer public-domain status or permission to reuse.
+- **LICENCE OBLIGATION —** `Ghost-Downloader-3` declares GPL-3.0; assess source, notice and distribution obligations before incorporating or distributing derivative work.
+- **LICENCE OBLIGATION —** `git`'s `COPYING` states GPL version 2 as the project's valid version; preserve its exact project-specific terms and check file-level notices before reuse.
+- **NOT VERIFIED —** fork parent / upstream origin: the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-27 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#98–#103).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: the four linked root licence/terms files in the table above.
+- Missing-file checks: the five exact root candidate paths listed above returned 404 for `gatherpress` and `genomic-read-matching`.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
