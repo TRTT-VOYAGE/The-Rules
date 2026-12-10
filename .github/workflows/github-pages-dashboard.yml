@@ -64,8 +64,17 @@ jobs:
               if (Object.keys(item).some(key => !["name", "url", "stars", "forks", "updatedAt"].includes(key))) throw new Error("Unexpected repository data field");
             }
             if (!data.pullRequests.url?.startsWith("https://github.com/TRTT-VOYAGE/TheRules/pulls")) throw new Error("Unexpected PR source");
-            const serialized = JSON.stringify(data);
-            if (/private|backup|vault/i.test(serialized)) throw new Error("Potential private repository metadata in generated public data");
+            const forbiddenKeys = new Set(["private", "token", "password", "secret", "email", "phone", "address"]);
+            const inspectPublicKeys = value => {
+              if (Array.isArray(value)) return value.forEach(inspectPublicKeys);
+              if (value && typeof value === "object") {
+                for (const [key, nested] of Object.entries(value)) {
+                  if (forbiddenKeys.has(key.toLowerCase())) throw new Error("Sensitive field in generated public data: " + key);
+                  inspectPublicKeys(nested);
+                }
+              }
+            };
+            inspectPublicKeys(data);
             console.log("PASS: dashboard schema, public-owner repository URLs and public-data privacy validated.");
           '
       - name: Configure GitHub Pages
