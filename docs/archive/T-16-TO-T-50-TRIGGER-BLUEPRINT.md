@@ -208,6 +208,45 @@ All six metadata records identify `TRTT-VOYAGE` as owner, report public visibili
   - [daily_stock_analysis LICENSE](https://github.com/TRTT-VOYAGE/daily_stock_analysis/blob/main/LICENSE)
   - Three other repositories: the five exact root licence candidate paths listed in the table returned 404.
 
+## T-21 — Repository Passport Batch 14 (inventory #62–#67)
+
+**Scope:** six repositories from the live archive inventory. Metadata was read from GitHub repository records; licence checks were performed against each reported default branch.
+
+| Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 62 | `TRTT-VOYAGE/datasharing` | 1475051192 | Public | No | master | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 63 | `TRTT-VOYAGE/deepseek-harness` | 1475130672 | Public | No | master | `LICENSE`: MIT; copyright DeepSeek (2026) |
+| 64 | `TRTT-VOYAGE/DeepTutor` | 1473796982 | Public | No | main | `LICENSE`: Apache License 2.0 |
+| 65 | `TRTT-VOYAGE/DefinitelyTyped` | 1475139397 | Public | No | master | `LICENSE`: MIT; copyright notices are respective of contributors in definition files |
+| 66 | `TRTT-VOYAGE/deno` | 1483250704 | Public | No | main | `LICENSE.md`: MIT; copyright 2018–2026 the Deno authors |
+| 67 | `TRTT-VOYAGE/developer-roadmap` | 1475122937 | Public | No | master | `license`: restrictive project-specific terms; personal use only, no other use including publishing project content without prior consent |
+
+All six metadata records identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Licence checks used each repository's reported default branch. For `datasharing`, the finding is limited to the five exact root filenames tested; it does not prove that no licence, notices, or licensing metadata exist elsewhere.
+
+### T-21 verification boundaries
+
+- **PASS —** six inventory names (#62–#67) matched to six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five root licence/terms files fetched and identified: MIT (DeepSeek), Apache-2.0 (DeepTutor), MIT (DefinitelyTyped), MIT (Deno), and the restrictive `developer-roadmap/license` terms.
+- **NOT VERIFIED —** no matching root licence file found at the five tested paths for `datasharing`. Do not infer public-domain status or permission to reuse.
+- **REUSE BLOCKED —** `developer-roadmap` terms explicitly limit use to personal use and prohibit other use, including publishing project content, without prior consent. Public repository visibility is not a reuse licence; do not copy, redistribute, adapt, or commercially use its content without written permission.
+- **NOT VERIFIED —** fork parent / upstream origin: the available `get_repo` response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- **Caution —** preserve original copyright and licence notices. No upstream repository was modified and no upstream code was copied.
+
+### T-21 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#62–#67).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence:
+  - [deepseek-harness LICENSE](https://github.com/TRTT-VOYAGE/deepseek-harness/blob/master/LICENSE)
+  - [DeepTutor LICENSE](https://github.com/TRTT-VOYAGE/DeepTutor/blob/main/LICENSE)
+  - [DefinitelyTyped LICENSE](https://github.com/TRTT-VOYAGE/DefinitelyTyped/blob/master/LICENSE)
+  - [deno LICENSE.md](https://github.com/TRTT-VOYAGE/deno/blob/main/LICENSE.md)
+  - [developer-roadmap license terms](https://github.com/TRTT-VOYAGE/developer-roadmap/blob/master/license)
+  - `datasharing`: the five exact root licence candidate paths listed in the table returned 404.
+
 ## Accumulation log
 
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
