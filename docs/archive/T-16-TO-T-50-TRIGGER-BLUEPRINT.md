@@ -784,5 +784,41 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 - Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
 - Licence evidence: `pretender/LICENSE.txt`, `prettier/LICENSE`, `project-based-learning/LICENSE.md`; missing-file checks on the other three repositories covered the five exact root candidate paths listed above.
 
+
+## T-40 — Repository passport batch 35
+
+**Inventory range:** #176–#181  
+**Scope:** live repository metadata and selected root licence-file evidence only; not a source-code, security or production-readiness audit.
+
+| # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 176 | [proot-distro](https://github.com/TRTT-VOYAGE/proot-distro) | 1480570636 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/proot-distro/blob/master/LICENSE): GNU GPL-3.0 |
+| 177 | [public-apis](https://github.com/TRTT-VOYAGE/public-apis) | 1475091316 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/public-apis/blob/master/LICENSE): MIT; copyright public-apis (2022) |
+| 178 | [pwt](https://github.com/TRTT-VOYAGE/pwt) | 1483232619 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/pwt/blob/main/LICENSE): MIT; copyright Jonas Porto (2026) |
+| 179 | [Python](https://github.com/TRTT-VOYAGE/Python) | 1475117851 | `master` | public / false | [LICENSE.md](https://github.com/TRTT-VOYAGE/Python/blob/master/LICENSE.md): MIT; copyright TheAlgorithms and contributors (2016–2022) |
+| 180 | [Python-100-Days](https://github.com/TRTT-VOYAGE/Python-100-Days) | 1475091735 | `master` | public / false | No file found at tested root candidates: `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` |
+| 181 | [pytorch](https://github.com/TRTT-VOYAGE/pytorch) | 1475138927 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/pytorch/blob/main/LICENSE): BSD 3-Clause-style redistribution terms with multiple project/contributor copyright notices |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were checked on each recorded default branch. The no-file result for `Python-100-Days` is limited to the five exact root candidate paths listed; it does not prove that no licence, notices or permissions exist elsewhere.
+
+### T-40 status and limits
+
+- **PASS —** six inventory names (#176–#181) matched six live GitHub repository metadata records; owner, repository ID, visibility, archived flag and default branch were captured.
+- **PASS —** five root licence files fetched and reviewed: four MIT/GPL/BSD-family root licences plus the associated copyright/redistribution terms recorded in the table.
+- **NOT VERIFIED —** reuse permission for `Python-100-Days`; no matching file was found among the five tested root candidate paths. Do not infer permission from public visibility.
+- **CAUTION —** `proot-distro` GPL-3.0: assess copyleft, source availability, corresponding-source and licence-notice obligations before distributing modified or combined covered software.
+- **CAUTION —** `pytorch` root licence contains multiple copyright holders and BSD-style redistribution conditions; retain all applicable notices/disclaimers and inspect bundled components and third-party dependency licences separately.
+- **CAUTION —** MIT grants for `public-apis`, `pwt` and `Python` require preservation of applicable notices; they do not automatically clear every API listing, dataset, asset, dependency or other third-party material.
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, security, dependency health, build/runtime behavior, tests, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** complete licence compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks, model/data terms or commercial-use obligations. Root licence evidence alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-40 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#176–#181).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: `proot-distro/LICENSE`, `public-apis/LICENSE`, `pwt/LICENSE`, `Python/LICENSE.md`, `pytorch/LICENSE`; missing-file checks on `Python-100-Days` covered the five exact root candidate paths listed above.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
