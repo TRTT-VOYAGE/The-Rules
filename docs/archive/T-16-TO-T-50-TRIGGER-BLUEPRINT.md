@@ -624,7 +624,7 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licenc
 
 ## T-36 — Repository passport batch 31
 
-**Inventory range:** #152–#157  
+**Inventory range:** #152–#157
 **Scope:** metadata and root licence evidence only; this is not a source-code or production-readiness audit.
 
 | # | Repository | Repository ID | Owner | Visibility | Archived | Default branch |
