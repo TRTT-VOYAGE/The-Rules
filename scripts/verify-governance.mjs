@@ -21,6 +21,7 @@ const securityWorkflow = read(".github/workflows/security-policy-validation.yml"
 const accountWorkflow = read(".github/workflows/account-dashboard.yml");
 const contributionWorkflow = read(".github/workflows/github-profile-contributions.yml");
 const metricsWorkflow = read(".github/workflows/readme-live-metrics.yml");
+const contributionGenerator = read("scripts/update-github-profile-contributions.mjs");
 const publishedVerifier = read("scripts/verify-published-pages.mjs");
 const dashboardBuilder = read("scripts/build-pages-dashboard.mjs");
 
@@ -90,3 +91,5 @@ assert.ok(qualityWorkflow.includes("verify-governance.mjs"));
 assert.ok(pagesWorkflow.includes("verify-governance.mjs"));
 
 console.log("PASS: owner authority, trigger freeze, stack lock, custom-license boundary, Dependabot coverage, immutable Action pins, portal semantics, accessibility hooks, responsive rules and current delivery-state consistency.");
+
+assert.ok(contributionGenerator.includes("process.env.PROFILE_READ_TOKEN || process.env.GITHUB_TOKEN"));
