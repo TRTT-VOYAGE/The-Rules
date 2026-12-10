@@ -18,6 +18,9 @@ const rubric = read("docs/QUALITY-AND-READINESS-RUBRIC-V1.md");
 const qualityWorkflow = read(".github/workflows/quality.yml");
 const pagesWorkflow = read(".github/workflows/github-pages-dashboard.yml");
 const securityWorkflow = read(".github/workflows/security-policy-validation.yml");
+const accountWorkflow = read(".github/workflows/account-dashboard.yml");
+const contributionWorkflow = read(".github/workflows/github-profile-contributions.yml");
+const metricsWorkflow = read(".github/workflows/readme-live-metrics.yml");
 
 assert.ok(agents.includes("docs/OWNER-MEMORY-AND-GITHUB-RULES.md"));
 assert.ok(agents.includes("ponytail/SKILL.md"));
@@ -37,6 +40,13 @@ assert.ok(dependabot.includes('directory: "/"'));
 assert.ok(dependabot.includes('interval: "weekly"'));
 assert.ok(securityWorkflow.includes("contents: read"));
 assert.ok(securityWorkflow.includes("Dependabot schema and directory targets"));
+assert.ok(accountWorkflow.includes("permissions:\n  contents: read"));
+assert.ok(accountWorkflow.includes("refresh:\n    if: github.event_name != 'pull_request'\n    permissions:\n      contents: write"));
+assert.ok(contributionWorkflow.includes("permissions:\n  contents: read"));
+assert.ok(contributionWorkflow.includes("refresh-graph:\n    if: github.event_name != 'pull_request'\n    permissions:\n      contents: write"));
+assert.ok(metricsWorkflow.includes("permissions:\n  contents: read"));
+assert.ok(metricsWorkflow.includes("pull-requests: write"));
+assert.ok(!metricsWorkflow.includes("git push --force"));
 
 const workflowDir = ".github/workflows";
 for (const file of readdirSync(workflowDir).filter((name) => name.endsWith(".yml") || name.endsWith(".yaml"))) {
