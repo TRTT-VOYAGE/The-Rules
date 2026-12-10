@@ -1443,6 +1443,13 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 > **Owner:** Abu Taher · **Source of truth:** the preserved files in `docs/archive/`.
 > This section makes the archive index and T-0 baseline directly visible in the repository's main README. It does not replace or delete the original archive files.
 
+### Download the original blueprint to Redmi
+
+- [Open the original blueprint on GitHub](docs/archive/README-PRE-PORTAL-2026-12-10.md)
+- [Open the raw Markdown file](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/docs/archive/README-PRE-PORTAL-2026-12-10.md)
+
+On Android/Redmi, open the raw file in Chrome and use the browser menu to save/download it. Keep the .md extension for editing. This link helps you retrieve the original file; it does not claim that it has already been saved to your device.
+
 ### Preserved archive source files
 
 - [Archive Portal and eight-system index](docs/archive/README.md)
