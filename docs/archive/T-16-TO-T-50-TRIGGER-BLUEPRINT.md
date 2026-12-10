@@ -406,5 +406,32 @@ All six live repository metadata records identify `TRTT-VOYAGE` as owner, report
 - Licence evidence: the five linked root licence/terms files in the table above.
 - Missing-file checks: the five exact root candidate paths listed above returned 404 for `HTMLpaper`.
 
+### T-29 — Repository passport batch 23 (#110–#115)
+
+| Inventory # | Repository | Repository ID | Default branch | Visibility / archived | Root licence evidence |
+|---:|---|---:|---|---|---|
+| 110 | [impeccable](https://github.com/TRTT-VOYAGE/impeccable) | 1473799836 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/impeccable/blob/main/LICENSE): Apache-2.0 |
+| 111 | [instagram-agent-skill](https://github.com/TRTT-VOYAGE/instagram-agent-skill) | 1473795335 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/instagram-agent-skill/blob/main/LICENSE): MIT; copyright Jake Schincariol (2026) |
+| 112 | [ipaddr](https://github.com/TRTT-VOYAGE/ipaddr) | 1483226071 | `master` | public / false | [LICENSE.txt](https://github.com/TRTT-VOYAGE/ipaddr/blob/master/LICENSE.txt): BSD 2-Clause-style terms; copyright Hajimu UMEMOTO (2002), Akinori MUSHA (2007–2017) |
+| 113 | [IPSender](https://github.com/TRTT-VOYAGE/IPSender) | 1475059343 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/IPSender/blob/master/LICENSE): MIT; copyright Jordi Castelló (2016) |
+| 114 | [it-cert-automation-practice](https://github.com/TRTT-VOYAGE/it-cert-automation-practice) | 1475121005 | `master` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/it-cert-automation-practice/blob/master/LICENSE): Apache-2.0 |
+| 115 | [JavaGuide](https://github.com/TRTT-VOYAGE/JavaGuide) | 1475122061 | `main` | public / false | [LICENSE](https://github.com/TRTT-VOYAGE/JavaGuide/blob/main/LICENSE): Apache-2.0 |
+
+All six live repository metadata records identify `TRTT-VOYAGE` as owner. Licence files were fetched from each repository's reported default branch. The BSD classification for `ipaddr` is based on the two redistribution conditions and disclaimer in its actual LICENSE.txt text.
+
+### T-29 verification boundaries
+- **PASS —** six inventory names (#110–#115) matched six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** all six root licence files were found and read: Apache-2.0 (three repositories), MIT (two repositories), and BSD 2-Clause-style terms (one repository).
+- **NOT VERIFIED —** fork parent / upstream origin; the available repository metadata response did not expose `fork` or `parent` fields.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademarks or commercial-use obligations. Root licence text alone does not clear a repository for reuse.
+- No upstream repository was modified and no upstream code was copied.
+
+### T-29 evidence
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#110–#115).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence: six linked root licence files in the table above.
+
 ## Accumulation log
 Future trigger sections must be appended below this line in ascending order, preserving earlier evidence and recording any correction as a new note rather than silently rewriting history.
