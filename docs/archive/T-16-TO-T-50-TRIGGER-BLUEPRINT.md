@@ -18,7 +18,7 @@
 |---|---|---|---|
 | T-16 | Repository inventory entries #32–#37; GitHub API metadata passport | This document, section below | Metadata capture PASS; deeper audits NOT TESTED |
 | T-17 | Repository inventory entries #38–#43; live GitHub metadata + root LICENSE passport | This document, section below | Metadata/license capture PASS; fork provenance and deeper audits NOT VERIFIED / NOT TESTED |
-| T-17–T-50 | To be completed one at a time and appended here | Pending | TODO |
+| T-18 | Repository inventory entries #44–#49; live GitHub metadata + root licence-file passport | This document, section below | Metadata capture PASS; five licence files captured; one root licence unresolved; fork provenance NOT VERIFIED; deeper audits NOT TESTED |
 
 ## T-16 — Repository Passport Batch 08
 
@@ -90,6 +90,47 @@ All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibi
   - [claude-mem LICENSE](https://github.com/TRTT-VOYAGE/claude-mem/blob/main/LICENSE)
   - [claude-plugins-official LICENSE](https://github.com/TRTT-VOYAGE/claude-plugins-official/blob/main/LICENSE)
   - [claw-code LICENSE](https://github.com/TRTT-VOYAGE/claw-code/blob/main/LICENSE)
+
+
+
+## T-18 — Repository Passport Batch 10
+
+**Execution date:** 2026-12-10
+**Inventory source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, entries #44–#49.
+**Snapshot scope:** live GitHub repository metadata via `get_repo`, plus root licence-file discovery/read on each repository's reported default branch.
+
+| Inventory # | Repository | Repository ID | Visibility | Archived | Default branch | Root licence evidence |
+|---:|---|---:|---|---|---|---|
+| 44 | `TRTT-VOYAGE/cli` | 1483236504 | Public | No | trunk | `LICENSE`: MIT; copyright GitHub Inc. (2019) |
+| 45 | `TRTT-VOYAGE/CLI-Anything` | 1473784618 | Public | No | main | `LICENSE`: Apache License 2.0 |
+| 46 | `TRTT-VOYAGE/cluster-api` | 1473803149 | Public | No | main | `LICENSE`: Apache License 2.0 |
+| 47 | `TRTT-VOYAGE/code-catalog-python` | 1475057376 | Public | No | master | No root licence file found at `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, or `COPYING` (checked paths returned 404) |
+| 48 | `TRTT-VOYAGE/codex-autorunner` | 1483241978 | Public | No | main | `LICENSE`: MIT; copyright David Zhang (2025) |
+| 49 | `TRTT-VOYAGE/coding-interview-university` | 1475053866 | Public | No | main | `LICENSE.txt`: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
+
+All six metadata responses identify `TRTT-VOYAGE` as owner, report public visibility and `archived=false`. Default branches differ; licence checks were made against the branch shown in the table. The `code-catalog-python` root licence discovery is limited to the five exact filenames listed and does not prove that no licence or notices exist elsewhere in the repository.
+
+### T-18 verification boundaries
+
+- **PASS —** six inventory names (#44–#49) matched to six live GitHub repository metadata records.
+- **PASS —** repository ID, owner, visibility, archived flag and default branch captured for all six.
+- **PASS —** five licence files fetched and identified: three MIT/Apache families and one CC BY-SA 4.0; `code-catalog-python` has no file at the five tested root licence paths.
+- **NOT VERIFIED —** fork parent / upstream origin: the available `get_repo` response did not expose `fork` or `parent` fields. Do not infer fork status from repository names or README text.
+- **NOT TESTED —** source-code review, build/runtime behavior, security, dependency health, workflows, deployment, data handling and business readiness.
+- **NOT TESTED —** full legal/provenance compatibility, third-party notices, bundled assets, transitive dependency licences, trademark permissions or commercial-use obligations. Root licence text alone does not clear a repository for reuse; CC BY-SA 4.0 has distinct share-alike obligations and should not be treated as an MIT/Apache software licence.
+- **Caution —** preserve original copyright and licence notices. No upstream repository was modified and no upstream code was copied.
+
+### T-18 evidence
+
+- Inventory source: `docs/archive/README-PRE-PORTAL-2026-12-10.md` (#44–#49).
+- Metadata source: six live `get_repo` responses for the exact `TRTT-VOYAGE/{repository}` names.
+- Licence evidence:
+  - [cli LICENSE](https://github.com/TRTT-VOYAGE/cli/blob/trunk/LICENSE)
+  - [CLI-Anything LICENSE](https://github.com/TRTT-VOYAGE/CLI-Anything/blob/main/LICENSE)
+  - [cluster-api LICENSE](https://github.com/TRTT-VOYAGE/cluster-api/blob/main/LICENSE)
+  - [codex-autorunner LICENSE](https://github.com/TRTT-VOYAGE/codex-autorunner/blob/main/LICENSE)
+  - [coding-interview-university LICENSE.txt](https://github.com/TRTT-VOYAGE/coding-interview-university/blob/main/LICENSE.txt)
+  - `code-catalog-python`: root candidates `LICENSE`, `LICENSE.md`, `license`, `LICENSE.txt`, `COPYING` returned 404.
 
 ## Accumulation log
 
