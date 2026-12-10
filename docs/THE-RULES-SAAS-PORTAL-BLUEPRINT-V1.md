@@ -2,7 +2,7 @@
 
 **Repository:** TRTT-VOYAGE/TheRules
 **Owner:** Abu Taher
-**Status:** Static public portal implemented and merged via PR #77. Follow-up privacy and quality hardening is tracked separately through a reviewable PR.
+**Status:** Static public portal implemented via PR #77; privacy and quality hardening merged via PR #79 on 2026-12-10. Merge commit: `8f692572ee4b087c6e617d48171dea8e5d69d997`. The latest main-branch Pages deployment workflow completed successfully (run `48484112253`); browser-level reachability, rendered visual QA and dashboard freshness are still NOT VERIFIED.
 
 ## Product intent
 
