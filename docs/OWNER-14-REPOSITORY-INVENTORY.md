@@ -1,7 +1,7 @@
 # Owner-Designated Repository Inventory
 
-**Owner:** Abu Taher  
-**Organization:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE)  
+**Owner:** Abu Taher
+**Organization:** [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE)
 **Inventory basis:** Owner-provided GitHub "My contributions" screenshot dated 2026-12-11, plus the Owner's clarification that the two additional repositories cut off at the bottom of the screenshot are customer repositories and are excluded.
 
 ## Scope and counting rule
