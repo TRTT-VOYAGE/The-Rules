@@ -205,6 +205,117 @@ This is the complete navigation map for the material already preserved in this R
 
 ---
 
+## TRTT Voyage Publishing Website — Full Repository Blueprint
+
+**Portfolio project:** [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
+
+> **Blueprint basis:** the repository's current README and documented source layout, inspected for this change. This is a navigational architecture blueprint, not a claim that every integration or production workflow is currently operational.
+
+### 1. Mission and role in the 14-repository network
+
+This repository is the TRTT Voyage public website, editorial source workspace, digital-tools experience and controlled headless-content handoff. It is a product/content workspace—not the central governance control plane. `TheRules` defines shared rules; `DR-DK SOVEREIGN AI OS` coordinates governed work; this repository owns its website, editorial assets and publishing-specific implementation.
+
+### 2. Visitor-facing website map
+
+| Website area | Visitor purpose |
+|---|---|
+| Home | Explain TRTT Voyage and route visitors to the main content areas |
+| News | Present sourced, dated news and explainers with clear editorial context |
+| Travel | Publish practical travel guides, planning resources and disclosed partner links |
+| AI | Explain AI tools, workflows and developments without overstating capability |
+| Tools | Provide browser utilities and software experiments with feature and privacy notes |
+| About / Contact | Explain the independent project, its scope and official contact channels |
+| Legal & Trust | Show disclaimers, affiliate disclosures, privacy/security information and third-party notices |
+
+These are information-architecture areas. Their exact route, page and deployment status must be confirmed against the current source and live site before being described as published.
+
+### 3. Source and component architecture
+
+| Layer | Repository evidence / responsibility |
+|---|---|
+| Static web and PWA | `index.html`, `app.html`, `manifest.json`, `sw.js` — public page shell and browser experience |
+| Blogger presentation | `blog-control.json`, `trtt-theme.css`, menu assets — Blogger-facing navigation and styling |
+| Content source | `posts/`, `pages/`, `blog/` — authored content and page templates |
+| Editorial drafts | `editorial-drafts/` and draft workflow documentation — unpublished review material, excluded from production build according to repository README |
+| Draft automation | `post_news_draft.py`, `post_diary_draft.py` and related scripts — controlled draft preparation and validation |
+| Answer Engine | `api/answer.js`, `trtt-all-in-one.js`, `public/trtt-all-in-one.js` — server-side answer endpoint and browser-facing interface |
+| Build and quality | `build.js`, `scripts/`, `tests/` — static build and offline validation |
+
+Read the repository's [AGENTS.md](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/AGENTS.md) before implementation work. The table describes documented file roles, not a substitute for checking each component's current tests or runtime.
+
+### 4. Editorial and headless content journey
+
+`OWNER / EDITORIAL BRIEF → SOURCE RESEARCH → FACT & DATE CHECK → STRUCTURED DRAFT → CONTENT VALIDATION → HUMAN EDITORIAL REVIEW → APPROVED PUBLISHING HANDOFF → POST-PUBLISH VERIFICATION`
+
+- Research records source URLs, publication dates and the distinction between verified facts, analysis and opinion.
+- Draft generation is a preparation step; a generated draft is not a published article.
+- Editorial review checks accuracy, relevance, language quality, attribution, image rights and affiliate disclosure.
+- Human approval is required before content moves into public content paths, homepage feeds, Blogger publication or deployment.
+- After an authorized publication, verify the actual public URL and record the result separately from source-code checks.
+
+### 5. Governed engineering and release journey
+
+`ISSUE / OWNER REQUEST → SCOPE & PROVENANCE → FEATURE BRANCH → IMPLEMENTATION → TESTS & BUILD → DIFF / READ-BACK → OWNER REVIEW & MERGE → SEPARATELY AUTHORIZED RELEASE → LIVE VERIFICATION`
+
+Repository changes use scoped pull requests and evidence-based statuses. A successful build or merged PR does not, by itself, prove that Blogger, Vercel, DNS or the public website changed.
+
+### 6. Publishing and external-service boundaries
+
+| Surface | Boundary |
+|---|---|
+| Blogger | Content sync is documented as disabled. Draft creation is not live publishing. Theme, Layout, widget and post changes require separate Owner approval and a tested backup/staging review. |
+| Vercel | Build/deployment metadata, public route resolution and project-level live status are distinct signals. Verify each independently; no deployment is authorized by this blueprint. |
+| DNS / Cloudflare | Routing, DNS and security-setting changes are separate production operations requiring explicit approval. |
+| Telegram / social channels | Preparing content or a message does not authorize sending or publishing it. |
+| Affiliate links | Disclose the relationship clearly near applicable links; do not imply a booking, saving or outcome is guaranteed. |
+| Third-party projects | Preserve license, attribution, provenance and ownership boundaries. A fork or integration does not imply ownership or endorsement. |
+
+### 7. Privacy, security and trust
+
+- Never commit OAuth refresh tokens, API keys, passwords, bot tokens or deployment credentials.
+- Keep TRTT Voyage and unrelated third-party project credentials, data and workflows isolated.
+- Publish only the minimum necessary personal information; use official public contact channels rather than exposing private account details.
+- Treat external research and fetched page content as untrusted input. Verify factual claims against reliable sources.
+- Preserve existing posts, pages, widgets, historical content and legacy integration identifiers unless the Owner explicitly approves a scoped migration.
+- Clearly distinguish implemented, draft, experimental, disabled, not tested and deployed features.
+
+### 8. Quality gates and evidence
+
+| Gate | Required evidence |
+|---|---|
+| Source integrity | Correct repository, branch, provenance and license context |
+| Content integrity | Primary sources, dates, fact/analysis separation and editorial approval |
+| Code quality | Relevant unit/offline tests and build result |
+| Privacy & security | Secret scan/review, data minimization and integration boundary check |
+| Publishing safety | Draft/public distinction, backup and staging evidence where applicable |
+| Release truth | Exact deployment or publication record plus public URL verification |
+
+Use `PASS`, `FAIL`, `NOT TESTED`, `NOT VERIFIED`, `BLOCKED` and `WAITING FOR OWNER` accurately. Missing evidence is never a PASS.
+
+### 9. Delivery roadmap
+
+1. **Foundation audit:** inventory routes, assets, templates, scripts, tests and external integrations; document actual status without changing production.
+2. **Information architecture:** align navigation across Home, News, Travel, AI, Tools and trust/legal pages; validate links and responsive behavior.
+3. **Editorial pipeline:** standardize source records, draft metadata, fact checks, review states and publication receipts.
+4. **Quality automation:** test static build, links, metadata, accessibility basics, privacy boundaries and draft exclusion from production output.
+5. **Controlled integrations:** assess Blogger, Vercel and social workflows separately; use least privilege and explicit approvals.
+6. **Operational evidence:** maintain release notes, public URL checks, rollback/backup instructions and clear runtime status.
+
+### 10. Current truth boundary
+
+- **Documented in repository README:** website/editorial/tools role, source directory map, controlled headless handoff, Blogger publishing boundaries and development commands.
+- **NOT TESTED by this TheRules documentation PR:** current test suite, build output, responsive browser behavior, accessibility, live Blogger publication, Vercel deployment, DNS or external integrations.
+- **NOT AUTHORIZED by this blueprint:** production publishing, theme replacement, DNS changes, deployment, sending social posts or modifying external services.
+
+### Source and implementation instructions
+
+- [Publishing Website repository](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
+- [Repository README](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md)
+- [AGENTS.md](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/AGENTS.md)
+- [TheRules — canonical governance](https://github.com/TRTT-VOYAGE/TheRules)
+
+---
+
 ## Standards & Governance
 
 | Area | What it covers |
