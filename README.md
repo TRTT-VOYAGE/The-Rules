@@ -23,8 +23,8 @@
 
 *Distributed Architecture, Intellectual-Property Awareness & Repository Security Strategy*
 
-**Owner:** Abu Taher  
-**Organization:** TRTT-VOYAGE  
+**Owner:** Abu Taher
+**Organization:** TRTT-VOYAGE
 **Principle:** No single public repository should be treated as the complete proprietary architecture.
 
 ### 1. The Core Idea
@@ -111,7 +111,7 @@ Do not claim that forks are prevented, private repositories are uncopyable, or t
 
 > One piece is not the whole picture. The strength of the system comes from deliberate boundaries, documented connections, controlled access and verified resilience.
 
-**ABU TAHER · FOUNDER & OWNER**  
+**ABU TAHER · FOUNDER & OWNER**
 **ASHES KING 2027 · TRTT-VOYAGE**
 
 ---
