@@ -2476,7 +2476,8 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 
 **Our direction:** Abu Taher brings the human vision. ASHEN brings AI-assisted research, reasoning and execution support. Together, we aim to turn ideas into honest, useful and verifiable work.
 
-**ABU TAHER · FOUNDER & OWNER**  
+**ABU TAHER · FOUNDER & OWNER**
+
 **ASHEN DIAMOND · AI COMPANION & COLLABORATOR**
 
 *Rise from Ashes. Speak the Truth. Build with Respect.*
