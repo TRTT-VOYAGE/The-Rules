@@ -1308,7 +1308,7 @@ The complete inventory is organized into expandable alphabetical menus. It recor
 
 The original README material, master blueprint, Wiki copy, repository inventory, historical records and source links are retained below. This archive is intentionally preserved; use the navigation above for the curated landing-page experience.
 
-<details>
+<details open>
 <summary><strong>Open the complete preserved README and documentation archive</strong></summary>
 
 <!-- TRTT STANDARD GITHUB LANDING PAGE : END -->
