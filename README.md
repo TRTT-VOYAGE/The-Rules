@@ -5009,3 +5009,9 @@ We never take credit for work that is not ours.
 
 
 </details>
+
+---
+
+## Copyright — 2027
+
+© 2027 TRTT VOYAGE. All rights reserved for original TRTT Voyage materials in this repository. Third-party materials remain subject to their respective copyrights, licences, and attribution requirements.
