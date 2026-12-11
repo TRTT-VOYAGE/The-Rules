@@ -460,6 +460,43 @@ The README documents a small standard-library foundation and CI intent. A succes
 
 **Blueprint evidence:** repository README and CONTRIBUTING.md. Runtime tests were not run as part of this documentation change.
 
+## Repository Blueprint — TRTTVOYAGE Main Ecosystem Hub
+
+**Repository:** [TRTT-VOYAGE/TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE)  
+**Role:** Proposed central public entry point and navigation hub for the TRTT Voyage ecosystem.
+
+### Mission and boundary
+TRTTVOYAGE is intended to give visitors one memorable entry point to discover the ecosystem. It does not absorb, replace or take ownership of independent repositories. Each project retains its own source history, permissions, release process and deployment unless a separately reviewed migration is approved.
+
+### Intended visitor navigation
+- Home — brand introduction and ecosystem orientation.
+- Rules — TheRules constitution and standards.
+- Travel — travel discovery and tools; canonical source mapping remains TODO until verified.
+- SaaS — DR-DK SaaS NEW and Free Utility Hub.
+- News — Publishing Website and verified editorial routes.
+- Journey — public Learning Journey.
+- Founder — ABU-TAHER public profile.
+
+These are target routes, not a claim that the paths already resolve. Before enabling a route, verify its real source, content, domain, accessibility and deployment behavior.
+
+### Ecosystem architecture
+Public hub → canonical project destination. Governance stays in TheRules; orchestration stays in OS-AI; product implementation stays in product repositories; publishing stays in its editorial source; learning and founder pages remain independent.
+
+### Route-release workflow
+Choose route → identify canonical source → verify destination ownership and current content → test HTTP/navigation behavior → validate mobile/accessibility and language behavior → review SEO metadata → deploy only with explicit authorization → monitor and record evidence.
+
+### Protection rules
+- Do not invent a destination or point a route at an unrelated site.
+- Do not silently migrate or duplicate canonical project content.
+- Preserve independent repository boundaries and release ownership.
+- Label missing route mappings and integrations TODO / NOT VERIFIED.
+- Keep analytics and personal data collection subject to privacy review and consent requirements.
+
+### Truth boundary
+The README describes the Hub plan and target route architecture. Production Hub pages, forwarding, multilingual routes, cross-platform deployment and live integrations are NOT IMPLEMENTED / NOT VERIFIED by this blueprint. Browser behavior, responsive design, accessibility and SEO require separate tests.
+
+**Blueprint evidence:** current TRTTVOYAGE README and its route/architecture sections. This PR does not deploy the Hub or alter DNS.
+
 ## Standards & Governance
 
 | Area | What it covers |
