@@ -237,6 +237,40 @@ Markdown structure, links, archive preservation, policy consistency and navigati
 
 **Blueprint evidence:** based on the current README structure and linked portfolio/governance sections. This addition documents the repository; it does not change policy enforcement or repository settings.
 
+## Repository Blueprint — DR-DK SaaS NEW Product Platform
+
+**Repository:** [TRTT-VOYAGE/DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)  
+**Role:** Product workspace for browser-based utilities, product discovery and staged SaaS candidates.
+
+### Mission and product boundaries
+The repository contains standalone HTML tools and product experiments. Its catalogue describes business/finance, travel, developer/data, design/content, productivity and security-related utilities. The 500 Tools Command Center is documented as a browser-local MVP; the GitHub Activity & PR Ledger is a public-data founding-tenant MVP. Neither description implies a production multi-user SaaS.
+
+### Website-style navigation
+1. **Product home** — current featured tools and launcher.
+2. **Tool catalogue** — categorized standalone pages with direct source links.
+3. **Business workflows** — invoice/quote, margin/VAT and loan calculations.
+4. **Travel utilities** — eSIM, flight information, aviation units and time utilities.
+5. **Developer workspace** — JSON/CSV, trace inspection, Markdown, diff, regex and encoding helpers.
+6. **Design and publishing** — image, QR, SEO/OpenGraph, UTM, CSS and text tools.
+7. **Product discovery** — original 500-idea source, shortlist workspace and T-2 portfolio roadmap.
+8. **GitHub Activity SaaS** — public-data tenant view and future multi-tenant architecture.
+
+### Product lifecycle
+Preserve source idea IDs → group related ideas into customer workflows → validate pain and willingness to pay → select one focused vertical → implement and test the end-to-end journey → complete privacy/security/accessibility review → add authentication and tenant isolation only when required → verify billing, support, backups and operations before commercial release.
+
+### Architecture and trust controls
+- Keep standalone tools independent until an integration has a clear user benefit.
+- Keep credentials server-side; never embed OAuth secrets or tokens in browser code.
+- For future multi-tenant services, derive tenant identity from verified sessions, scope every query/cache/job/export, and require cross-tenant denial tests.
+- Honor provider rate limits, display data freshness and avoid overstating public events as complete contribution history.
+- Preserve the original 500-idea source and trace roadmap work to source idea IDs.
+- Distinguish EXISTS, MVP, ROADMAP, BLOCKED and NOT TESTED.
+
+### Roadmap and truth boundary
+The documented portfolio sequence moves from catalogue integrity and opportunity validation to a focused product, multi-user foundation and commercial operations. Auth, cloud database, billing, team collaboration, private GitHub access and production hosting are not implied by a local browser MVP. Each tool's actual source and runtime must be tested separately.
+
+**Blueprint evidence:** repository README, 30-tool catalogue, T-2 portfolio roadmap and GitHub Activity SaaS architecture. This is documentation only; no product source code or production service is changed.
+
 ## Standards & Governance
 
 | Area | What it covers |
