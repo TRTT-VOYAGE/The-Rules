@@ -396,6 +396,39 @@ The repository README describes an Owner-led private continuity role. It does no
 
 **Blueprint evidence:** private repository root README only. No private notes, records, credentials, file inventory or vault content is reproduced.
 
+## Repository Blueprint — TRTT Voyage Backup and Recovery
+
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)  
+**Visibility:** Private. This blueprint documents recovery governance, not backup contents.
+
+### Mission and boundary
+This repository is a private recovery copy for selected TRTT Voyage / DR-DK materials. Canonical repositories remain authoritative for their own code, issues, pull requests, releases and histories. A backup copy is not the canonical source and is not proof of successful recovery.
+
+### Backup information architecture
+1. Source register — canonical repository identity and immutable repository ID.
+2. Snapshot record — branch/ref, source commit SHA, capture timestamp and backup method.
+3. Provenance register — licenses, copyright notices, attribution and upstream source.
+4. Integrity evidence — checksums or equivalent integrity result for each capture.
+5. Recovery procedure — isolated restore environment and step-by-step runbook.
+6. Restore evidence — restored commit/state, test results, operator and timestamp.
+7. Security baseline — access review, secret handling, independent backup and retention boundaries.
+
+### Safe backup lifecycle
+Identify canonical source → record exact ref and SHA → verify license/provenance → capture without destructive overwrite → verify integrity → retain snapshot → restore in an isolated environment → run relevant tests → record evidence.
+
+### Protection rules
+- Keep the repository private and review collaborator access.
+- Do not store active credentials, private keys, passwords or recovery codes.
+- Avoid destructive synchronization and force-overwrite operations.
+- Preserve source identity, commit SHAs and license provenance.
+- Maintain an independent backup where appropriate and test restoration.
+- Use feature branches and PRs for documentation/tooling changes.
+
+### Truth boundary
+The existence of a backup file does not prove integrity or restore readiness. Branch protection, secret scanning, push protection, off-platform encryption, historical secret scans and restore testing are NOT VERIFIED / NOT TESTED without separate evidence.
+
+**Blueprint evidence:** repository README and Security Baseline. No backup archive, private file listing or recovery secret is included.
+
 ## Standards & Governance
 
 | Area | What it covers |
