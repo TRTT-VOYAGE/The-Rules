@@ -497,6 +497,41 @@ The README describes the Hub plan and target route architecture. Production Hub 
 
 **Blueprint evidence:** current TRTTVOYAGE README and its route/architecture sections. This PR does not deploy the Hub or alter DNS.
 
+## Repository Blueprint — Private Algorithm Free Utility Hub
+
+**Repository:** [TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub)  
+**Role:** Bangladesh-first, mobile-first utility experience with a Bangla-first and English-ready product direction.
+
+### Mission and user journey
+Provide lightweight, understandable tools for everyday calculations and small-business tasks. Keep core utilities useful without requiring unnecessary accounts or data collection. Monetization should focus on optional workflows that create clear value, not dark patterns.
+
+### Website-style navigation
+1. Home — mission, trust principles and current tool status.
+2. Calculators — basic and percentage calculations.
+3. Converters — length, weight, temperature and data-size conversion.
+4. Language — Bangla-first experience with English-ready direction.
+5. Offline experience — PWA manifest and service-worker behavior, pending real-device verification.
+6. Roadmap — reliability, additional free tools, first paid workflow and small-business toolkit.
+7. Privacy and trust — local processing, data minimization, consent and transparent payment rules.
+8. Support and policy — clear user support, cancellation, refund and data export expectations before paid features.
+
+### Product and revenue lifecycle
+Validate calculator edge cases → test mobile and offline behavior → improve language and accessibility → interview target users → prototype invoice/quotation workflow → validate pricing → define support/refund/data export → choose a payment provider only after eligibility and fees are checked.
+
+### Privacy and ethical design
+- Keep calculations in the browser whenever possible.
+- Do not require an account for simple local utilities.
+- Do not transmit inputs unless a clearly described feature requires it.
+- Do not add analytics, ads, session replay or tracking by default.
+- Never store raw payment-card data or expose payment secrets.
+- Explain cloud storage, retention, export and deletion before saved workspaces are introduced.
+- Avoid regulated financial advice and unverified live rates.
+
+### Truth boundary
+The README and roadmap identify calculator/converter source features and a PWA implementation presence, while browser-level offline installation, accessibility and real-device behavior remain unverified. ERP/CRM replacement, payments, subscriptions and paid features are not claimed as live.
+
+**Blueprint evidence:** repository README, Product Roadmap and Privacy & Trust policy. This is documentation only; no tool behavior, payment system or deployment is changed.
+
 ## Standards & Governance
 
 | Area | What it covers |
