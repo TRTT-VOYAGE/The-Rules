@@ -303,6 +303,35 @@ The README establishes the warehouse's intended role and governance boundary. It
 
 **Blueprint evidence:** private repository root README. No private inventory, file listing, source snapshot or confidential content is reproduced here.
 
+## Repository Blueprint — TRTT Voyage Learning Journey
+
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)  
+**Role:** Public learning journal, curated project history, practical learning paths and product discovery documentation.
+
+### Mission and boundary
+This repository records what was learned, built, tested and corrected. It is not the central governance system, Owner control desk or proof that a roadmap product is live.
+
+### Website-style learning navigation
+1. **Wiki home** — learning index and related project map.
+2. **Git and GitHub** — branches, commits, pull requests, CI and release evidence.
+3. **Web foundations** — semantic HTML, responsive CSS, JavaScript and accessibility.
+4. **Python automation** — scripts, validation, structured data and testing.
+5. **AI-assisted development** — prompt design, source verification, evaluation and safety.
+6. **Product building** — user problem, prototype, MVP, feedback, security and operations.
+7. **Publishing and SEO** — editorial research, structured content, metadata and analytics.
+8. **Project milestones** — curated history with evidence and corrections.
+
+### Lesson publishing standard
+Every lesson should identify prerequisites, learning outcome, step-by-step exercise, expected result, tested status and references. Experiments, proposals and unfinished work must be labeled clearly. Reusable learning material should avoid private conversation transcripts and personal data.
+
+### Relationship to the ecosystem
+TheRules supplies governance principles; OS-AI describes governed orchestration; the Command Center is the Owner-facing control workspace; the Learning Journey publishes curated educational material. These roles remain separate.
+
+### Quality and truth boundary
+Review links, commands, code examples and version-sensitive instructions before publication. A learning page or milestone is not proof of a production integration, live SaaS capability or complete project history. Browser rendering, accessibility and all lesson exercises require their own tests.
+
+**Blueprint evidence:** repository README, Wiki Home and Learning Paths. This PR documents the learning experience; it does not claim that every exercise has been executed.
+
 ## Standards & Governance
 
 | Area | What it covers |
