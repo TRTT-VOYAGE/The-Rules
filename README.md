@@ -2460,16 +2460,16 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 
 **Reading the map:** “README VERIFIED” means the repository README was readable and supports the stated role. “SOURCE CHECK PENDING” means the role is an intended label from the repository directory/name and still needs direct source inspection. The map describes responsibilities, not live service health or deployment status.
 
-## 🗂️ Complete TRTT Voyage Repository Directory — 251 Repositories
+## 🗂️ Complete TRTT Voyage Repository Directory — 253 Repositories
 
-This directory is generated from the repository inventory snapshot dated **08 Dec 2026** and contains **251 unique repository records: 247 public and 4 private**. The canonical GitHub repository name and URL are used for each entry. Private entries are linked for the Owner's authenticated access and are not publicly readable.
+This directory was reconciled on **11 Dec 2026** against the connected GitHub repository listing and the Owner-designated portfolio scope. It represents **253 portfolio entries: 249 public repository links and 4 private entries**. The two customer repositories excluded by the Owner are intentionally omitted. Private entries are represented by placeholders; their names and URLs are withheld from this public README.
 
 > **Purpose:** This is the repository reference map for the Founder, DR-DK SOVEREIGN AI OS and any AI assistant operating under these Rules. Before changing a repository, resolve its exact identity, inspect its current state, confirm authorization and scope, and record evidence. A directory entry does not mean the repository has been audited, approved for reuse, secure, healthy, deployed or production-ready.
 
-> **Truth boundary:** The 251 figure describes this dated inventory snapshot. Reconcile against GitHub before treating it as a current live account total. Public/private labels reflect the inventory snapshot and may change.
+> **Truth boundary:** This 253-entry index is an Owner-scoped portfolio reference, not a claim that the connected GitHub organization contains only 253 repositories. The live organization listing returned 255 repositories; two customer repositories are excluded from this portfolio index. Visibility and access can change, so verify them before taking action.
 
 <details open>
-<summary><strong>Browse all 251 repositories · 247 public · 4 private</strong></summary>
+<summary><strong>Browse all 253 repositories · 249 public · 4 private</strong></summary>
 
 **Quick menu:** [A–C](#repo-a-c) · [D–F](#repo-d-f) · [G–I](#repo-g-i) · [J–L](#repo-j-l) · [M–O](#repo-m-o) · [P–R](#repo-p-r) · [S–U](#repo-s-u) · [V–Z](#repo-v-z) · [Owner-only private entries](#owner-only-private-entries)
 
@@ -2582,7 +2582,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 </details>
 
 <details>
-<summary><strong>G–I · 17 repositories</strong></summary>
+<summary><strong>G–I · 18 repositories</strong></summary>
 
 - [TRTT-VOYAGE/gatherpress](https://github.com/TRTT-VOYAGE/gatherpress) · Public
 - [TRTT-VOYAGE/generative-ai-for-beginners](https://github.com/TRTT-VOYAGE/generative-ai-for-beginners) · Public
@@ -2590,6 +2590,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 - [TRTT-VOYAGE/Ghost-Downloader-3](https://github.com/TRTT-VOYAGE/Ghost-Downloader-3) · Public
 - [TRTT-VOYAGE/git](https://github.com/TRTT-VOYAGE/git) · Public
 - [TRTT-VOYAGE/github-readme-stats](https://github.com/TRTT-VOYAGE/github-readme-stats) · Public
+- [TRTT-VOYAGE/GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) · Public
 - [TRTT-VOYAGE/gitignore](https://github.com/TRTT-VOYAGE/gitignore) · Public
 - [TRTT-VOYAGE/hallmark](https://github.com/TRTT-VOYAGE/hallmark) · Public
 - [TRTT-VOYAGE/herb](https://github.com/TRTT-VOYAGE/herb) · Public
@@ -2700,7 +2701,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 </details>
 
 <details>
-<summary><strong>S–U · 51 repositories</strong></summary>
+<summary><strong>S–U · 52 repositories</strong></summary>
 
 - [TRTT-VOYAGE/saas-starter](https://github.com/TRTT-VOYAGE/saas-starter) · Public
 - [TRTT-VOYAGE/scikit-learn](https://github.com/TRTT-VOYAGE/scikit-learn) · Public
@@ -2748,6 +2749,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 - [TRTT-VOYAGE/TRTT-OS](https://github.com/TRTT-VOYAGE/TRTT-OS) · Public
 - [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) · Public
 - [TRTT-VOYAGE/TRTT-README](https://github.com/TRTT-VOYAGE/TRTT-README) · Public
+- [TRTT-VOYAGE/TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE) · Public
 - [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) · Public
 - [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) · Public
 - [TRTT-VOYAGE/TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) · Public
@@ -2780,7 +2782,7 @@ This directory is generated from the repository inventory snapshot dated **08 De
 
 </details>>
 
-**Directory integrity checks at generation:** 251 records · 251 unique repository IDs · 251 unique canonical names · TheRules repository ID `1487013965` appears exactly once.
+**Directory integrity checks:** 253 portfolio entries represented · 249 public repository links · 4 private entries intentionally redacted · TheRules repository ID `1487013965` appears exactly once.
 
 <div align="center">
 
