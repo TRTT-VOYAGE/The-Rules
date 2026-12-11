@@ -207,7 +207,7 @@ This is the complete navigation map for the material already preserved in this R
 
 ## Repository Blueprint — TheRules Constitution & Master Portal
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
 **Role:** Owner-authored constitution, operating standards, repository directory, evidence rules and preserved project archive.
 
 ### Mission and boundary
@@ -239,7 +239,7 @@ Markdown structure, links, archive preservation, policy consistency and navigati
 
 ## Repository Blueprint — DR-DK SaaS NEW Product Platform
 
-**Repository:** [TRTT-VOYAGE/DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)  
+**Repository:** [TRTT-VOYAGE/DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
 **Role:** Product workspace for browser-based utilities, product discovery and staged SaaS candidates.
 
 ### Mission and product boundaries
@@ -273,7 +273,7 @@ The documented portfolio sequence moves from catalogue integrity and opportunity
 
 ## Repository Blueprint — DK Ideas Godown Research Warehouse
 
-**Repository:** [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)  
+**Repository:** [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
 **Visibility:** Private. This public blueprint describes purpose and governance only; it does not disclose warehouse contents.
 
 ### Mission and boundary
@@ -305,7 +305,7 @@ The README establishes the warehouse's intended role and governance boundary. It
 
 ## Repository Blueprint — TRTT Voyage Learning Journey
 
-**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)  
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 **Role:** Public learning journal, curated project history, practical learning paths and product discovery documentation.
 
 ### Mission and boundary
@@ -334,7 +334,7 @@ Review links, commands, code examples and version-sensitive instructions before 
 
 ## Repository Blueprint — ABU TAHER Founder Profile
 
-**Repository:** [TRTT-VOYAGE/ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)  
+**Repository:** [TRTT-VOYAGE/ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)
 **Role:** Public founder identity, mission, ecosystem orientation and an explanation of governed collaboration.
 
 ### Mission and visitor journey
@@ -367,7 +367,7 @@ The README documents a founder profile and ecosystem narrative. It does not inde
 
 ## Repository Blueprint — Diamond King Private Vault
 
-**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)  
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)
 **Visibility:** Private. This section documents only its high-level role and does not expose vault contents.
 
 ### Mission and boundary
@@ -398,7 +398,7 @@ The repository README describes an Owner-led private continuity role. It does no
 
 ## Repository Blueprint — TRTT Voyage Backup and Recovery
 
-**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)  
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)
 **Visibility:** Private. This blueprint documents recovery governance, not backup contents.
 
 ### Mission and boundary
@@ -431,7 +431,7 @@ The existence of a backup file does not prove integrity or restore readiness. Br
 
 ## Repository Blueprint — TRTT-Python-100
 
-**Repository:** [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)  
+**Repository:** [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)
 **Role:** Small, tested, reusable Python engineering examples and a practical learning path.
 
 ### Mission and technical foundation
@@ -462,7 +462,7 @@ The README documents a small standard-library foundation and CI intent. A succes
 
 ## Repository Blueprint — TRTTVOYAGE Main Ecosystem Hub
 
-**Repository:** [TRTT-VOYAGE/TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE)  
+**Repository:** [TRTT-VOYAGE/TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE)
 **Role:** Proposed central public entry point and navigation hub for the TRTT Voyage ecosystem.
 
 ### Mission and boundary
@@ -499,7 +499,7 @@ The README describes the Hub plan and target route architecture. Production Hub 
 
 ## Repository Blueprint — Private Algorithm Free Utility Hub
 
-**Repository:** [TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub)  
+**Repository:** [TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub)
 **Role:** Bangladesh-first, mobile-first utility experience with a Bangla-first and English-ready product direction.
 
 ### Mission and user journey
