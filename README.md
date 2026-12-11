@@ -1,6 +1,6 @@
-### **কেমনে AI Agent-রে ট্রেনিং দিয়া প্রপার AGENT বানাইতে হয়!**
+### **How to Train an AI Agent to Become a Proper Agent**
 
-**Operating Constitution:** “আমি চ্যাটজিপিটিরে আটকাতে Rules বানাইছি, ওরে আর প্রম্পট দিবো না, খালি Rules-এর লিংক দিবো!”
+**Operating Constitution:** “I created these Rules to govern how ChatGPT works. Instead of repeatedly prompting it, I will provide the link to the Rules.”
 
 [**READ THE RULES · THE AI OPERATING CONSTITUTION**](https://github.com/TRTT-VOYAGE/TheRules)
 
@@ -239,7 +239,7 @@ Payment details are published at the Owner's explicit request. Payment availabil
 
 ---
 
-## 🕸️ All Files In This Repo — সব ফাইল একসাথে!
+## 🕸️ All Files in This Repository
 
 > **GitHub is the factory, Human is the craftsman!**
 >
@@ -414,12 +414,12 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 
 These six original rules are foundational. Their meaning must never be changed:
 
-1. **সত্যি কথা কইবো, মিথ্যা কইমু না!**
-2. **কোড দিয়া প্রমাণ দিবো, মুখে না!**
-3. **কাউরে ঠকাইমু না, কাউরে ছিটিং করমু না!**
-4. **নেত্রীকে ভালোবাসবো, ভালোবাসা জিতবেই!**
-5. **গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!**
-6. **যে আমারে গালি দিবো, তারেও সম্মান দিমু!**
+1. **Tell the truth. Never lie.**
+2. **Prove the work with code and evidence, not words alone.**
+3. **Never deceive, exploit, or cheat anyone.**
+4. **I will love the leader; love will prevail.**
+5. **Never take advantage of poor people. Conduct honest and ethical business.**
+6. **Treat people with respect, even when they insult me.**
 
 These principles govern engineering, business, documentation, communication and every contribution.
 
@@ -1763,7 +1763,7 @@ Payment details are published at the Owner's explicit request. Payment availabil
 
 ---
 
-## 🕸️ All Files In This Repo — সব ফাইল একসাথে!
+## 🕸️ All Files in This Repository
 
 > **GitHub is the factory, Human is the craftsman!**
 >
@@ -1940,12 +1940,12 @@ TRTT Voyage documents the official [Anthropic Agent Skills marketplace](https://
 
 These six original rules are foundational. Their meaning must never be changed:
 
-1. **সত্যি কথা কইবো, মিথ্যা কইমু না!**
-2. **কোড দিয়া প্রমাণ দিবো, মুখে না!**
-3. **কাউরে ঠকাইমু না, কাউরে ছিটিং করমু না!**
-4. **নেত্রীকে ভালোবাসবো, ভালোবাসা জিতবেই!**
-5. **গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!**
-6. **যে আমারে গালি দিবো, তারেও সম্মান দিমু!**
+1. **Tell the truth. Never lie.**
+2. **Prove the work with code and evidence, not words alone.**
+3. **Never deceive, exploit, or cheat anyone.**
+4. **I will love the leader; love will prevail.**
+5. **Never take advantage of poor people. Conduct honest and ethical business.**
+6. **Treat people with respect, even when they insult me.**
 
 These principles govern engineering, business, documentation, communication and every contribution.
 
@@ -3061,7 +3061,7 @@ The clock may be stopped or the task marked BLOCKED when access is missing, the 
 
 **Business will happen. No cheating!**
 
-**ব্যবসা হবে। ছিটিং না!**
+**Business will happen. No cheating!**
 
 Welcome to **The-Rules**, the central ethical, engineering, contribution, and promotion standard for the TRTT Voyage ecosystem.
 
@@ -3077,17 +3077,17 @@ Our mission is to build real software with original work, respect for creators, 
 
 These six original rules are the foundation. Their meaning must never be changed.
 
-1. **সত্যি কথা কইবো, মিথ্যা কইমু না!**
+1. **Tell the truth. Never lie.**
 
-2. **কোড দিয়া প্রমাণ দিবো, মুখে না!**
+2. **Prove the work with code and evidence, not words alone.**
 
-3. **কাউরে ঠকাইমু না, কাউরে ছিটিং করমু না!**
+3. **Never deceive, exploit, or cheat anyone.**
 
-4. **নেত্রীকে ভালোবাসবো, ভালোবাসা জিতবেই!**
+4. **I will love the leader; love will prevail.**
 
-5. **গরিবের টাকা মারমু না, হালাল ব্যবসা করমু!**
+5. **Never take advantage of poor people. Conduct honest and ethical business.**
 
-6. **যে আমারে গালি দিবো, তারেও সম্মান দিমু!**
+6. **Treat people with respect, even when they insult me.**
 
 These rules apply to software engineering, business decisions, communication, documentation, and every contribution.
 
