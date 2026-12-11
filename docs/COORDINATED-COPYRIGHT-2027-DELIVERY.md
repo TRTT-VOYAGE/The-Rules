@@ -1,7 +1,7 @@
 # Coordinated Copyright 2027 Delivery
 
-**Owner:** TRTT-VOYAGE  
-**Prepared:** 2026-12-11  
+**Owner:** TRTT-VOYAGE
+**Prepared:** 2026-12-11
 **Scope:** Coordinated index of the 14 repository README copyright pull requests.
 
 ## Important scope boundary
