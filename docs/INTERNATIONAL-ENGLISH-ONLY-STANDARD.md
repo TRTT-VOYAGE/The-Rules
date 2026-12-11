@@ -1,7 +1,7 @@
 # English-Only International Language Standard
 
-**Status:** Canonical repository-wide documentation standard  
-**Owner:** Abu Taher  
+**Status:** Canonical repository-wide documentation standard
+**Owner:** Abu Taher
 **Applies to:** Every maintained repository file intended for human reading or public communication in TheRules
 
 ## 1. Official language
