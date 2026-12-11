@@ -2825,6 +2825,8 @@ On Android/Redmi, open the raw file in Chrome and use the browser menu to save/d
 
 ### Full archive index
 
+> **Current archive status (11 Dec 2026):** The archive portal was merged in [PR #108](https://github.com/TRTT-VOYAGE/TheRules/pull/108). The source has since received structural inventory, a 92-heading crosswalk, inbound-link review, content ownership mapping, a 150-record atomic block register and independent fingerprint reconciliation in [T-3](docs/archive/T-3-STRUCTURAL-INVENTORY.md), [T-4](docs/archive/T-4-SECTION-CROSSWALK.md), [T-5](docs/archive/T-5-INBOUND-LINK-ANCHOR-AUDIT.md), [T-6](docs/archive/T-6-CONTENT-OWNERSHIP-MAP.md), [T-7](docs/archive/T-7-ATOMIC-BLOCK-REGISTER.md) and [T-8](docs/archive/T-8-FINGERPRINT-AND-PASSPORT-RECONCILIATION.md). These are mapping and integrity milestones—not proof that all eight systems have been physically migrated, browser-tested or deployed. The canonical live archive status is maintained in [docs/archive/README.md](docs/archive/README.md).
+
 > **Owner:** Abu Taher · **Repository:** `TRTT-VOYAGE/TheRules`
 > **Purpose:** A navigable, preservation-first index for the engineering and design knowledge archive.
 > **Status:** Portal/index prepared; source-material extraction and full classification remain in progress.
@@ -2833,7 +2835,7 @@ On Android/Redmi, open the raw file in Chrome and use the browser menu to save/d
 
 The original Owner blueprint and baseline remain preserved here:
 
-- [Pre-Portal Blueprint and T-0 Baseline](./README-PRE-PORTAL-2026-12-10.md)
+- [Pre-Portal Blueprint and T-0 Baseline](docs/archive/README-PRE-PORTAL-2026-12-10.md)
 
 This portal does not replace, rewrite, or delete that source. It gives the archive a stable entry point while future Triggers classify the existing material.
 
@@ -2883,7 +2885,7 @@ For each source section:
 
 | Date | Change | Evidence | Status |
 |---|---|---|---|
-| 2026-12-10 | T-0 baseline and eight-system catalog recorded in the preserved blueprint | [T-0 source](./README-PRE-PORTAL-2026-12-10.md) | RECORDED — source document |
+| 2026-12-10 | T-0 baseline and eight-system catalog recorded in the preserved blueprint | [T-0 source](docs/archive/README-PRE-PORTAL-2026-12-10.md) | RECORDED — source document |
 | 2026-12-10 | Added this navigable archive portal without modifying the source blueprint | This pull request | PROPOSED — Owner review required |
 
 ## Readiness boundary
