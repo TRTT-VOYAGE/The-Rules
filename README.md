@@ -429,6 +429,37 @@ The existence of a backup file does not prove integrity or restore readiness. Br
 
 **Blueprint evidence:** repository README and Security Baseline. No backup archive, private file listing or recovery secret is included.
 
+## Repository Blueprint — TRTT-Python-100
+
+**Repository:** [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)  
+**Role:** Small, tested, reusable Python engineering examples and a practical learning path.
+
+### Mission and technical foundation
+The current foundation uses Python's standard library, a text-normalization module under src/, unit tests with unittest, and pull-request CI for compilation and tests. Python 3.11 or newer is recommended.
+
+### Website-style learning navigation
+1. Start here — purpose, supported Python version and setup.
+2. Lessons — small concepts with runnable examples.
+3. Reusable utilities — focused modules with clear input/output contracts.
+4. Tests — standard-library unit tests and edge-case coverage.
+5. Security and contribution — safe input handling, no secrets and focused PRs.
+6. Quality evidence — compile, test, diff-check and read-back results.
+
+### Contributor workflow
+Create a feature branch → explain the learning or engineering purpose → implement focused code → add/update tests → avoid unnecessary runtime dependencies → run unittest and compileall → inspect diff and diff-check → open PR with exact commands/results → wait for Owner approval.
+
+### Quality gates
+- Validate type and input boundaries.
+- Preserve intentional line breaks when normalizing text.
+- Test empty input, Unicode normalization and whitespace behavior.
+- Keep dependencies minimal and disclose any new dependency.
+- Never commit credentials, private keys, tokens, personal data or local environment files.
+
+### Truth boundary
+The README documents a small standard-library foundation and CI intent. A successful CI run proves only the checks actually executed; it is not a security certification or proof of deployment. This blueprint does not claim that every planned lesson or utility exists.
+
+**Blueprint evidence:** repository README and CONTRIBUTING.md. Runtime tests were not run as part of this documentation change.
+
 ## Standards & Governance
 
 | Area | What it covers |
