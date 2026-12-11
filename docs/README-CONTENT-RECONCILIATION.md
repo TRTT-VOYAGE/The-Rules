@@ -1,8 +1,8 @@
 # README Content Reconciliation Map
 
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Target:** Root `README.md` on the feature branch `docs/fix-readme-archive-links-status-history`  
-**Baseline:** 4,967 lines and 375 Markdown headings after the archive-link/status update.  
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Target:** Root `README.md` on the feature branch `docs/fix-readme-archive-links-status-history`
+**Baseline:** 4,967 lines and 375 Markdown headings after the archive-link/status update.
 **Purpose:** Make repeated and preserved content navigable without deleting, rewriting or silently deduplicating Owner-authored material.
 
 ## 1. Audit interpretation
