@@ -41,6 +41,58 @@
 >
 > TheRules is the governing standard and public knowledge portal for the TRTT Voyage ecosystem. It defines how projects are designed, built, reviewed, secured and released. It is not a claim that every linked product or integration is already live.
 
+## Website Blueprint · Master Navigation
+
+> **Preservation guarantee:** This is an additive navigation and information-architecture layer. Existing README sections, archive material, source copies, links, tables, and historical records remain in place. Nothing is deleted or silently rewritten by this blueprint.
+
+### 01 · Public Portal Structure
+
+| Website zone | Visitor purpose | Destination |
+|---|---|---|
+| Identity & Constitution | Understand TheRules, its Founder and governing principles | [Canonical brand copy](#canonical-brand-copy) · [Full Constitution](#full-constitution-founder-directory--knowledge-archive) |
+| Explore & Portal | Navigate the main areas and portal experience | [Explore TheRules](#explore-therules) · [Master Portal](#master-portal) |
+| Product & Platform | Understand the ecosystem and product boundaries | [Product & Platform Map](#product--platform-map) · [Current Product Boundary](#current-product-boundary) |
+| Standards & Governance | Find technology, language, delivery, security and quality standards | [Technology Standards](#technology--experience-standards) · [Delivery Gates](#delivery--truth-gates) |
+| Founder & Community | Visit official destinations, social channels and voluntary support | [Official destinations](#official-destinations) · [Community & Social](#official-community-and-social-links) · [Support](#voluntary-support-and-bangladesh-payment-options) |
+| Project Directory | Discover public projects and understand private boundaries | [14-Repository Inventory](docs/OWNER-14-REPOSITORY-INVENTORY.md) · [First-party Project Directory](#first-party-project-directory) |
+| Knowledge & Archive | Browse source files, complete blueprints and preserved knowledge | [All Repository Files](#-all-files-in-this-repository) · [Complete Master Blueprint Archive](#complete-master-blueprint-archive--original-source) |
+| Engineering & Operations | Understand GitOps, agent execution, activity evidence and release controls | [Orchestration](#-dr-dk-orchestration--checkmate-governance) · [Agent Engine](#-dr-dk-agent-engine) · [GitOps](#-the-six-stage-gitops) |
+| Wiki & Learning | Read the preserved Wiki copy and engineering guidance | [Wiki Copy](#complete-repository-wiki-copy--home) · [Anthropic Agent Skills](#-anthropic-official-agent-skills) |
+
+### 02 · Recommended Visitor Journey
+
+`START → IDENTITY → CONSTITUTION → PORTAL → PROJECTS → STANDARDS → ARCHIVE → EVIDENCE`
+
+1. **Start:** understand the mission and the link-first operating constitution.
+2. **Learn:** read the core principles and Owner governance.
+3. **Explore:** use the portal map to locate projects, standards and community links.
+4. **Discover:** inspect the public project directory and the separately documented private boundary.
+5. **Build responsibly:** follow engineering, security, GitOps and evidence requirements.
+6. **Research:** open the preserved archive and original source material without treating plans as completed features.
+7. **Verify:** use repository commits, workflow runs and deployment evidence before accepting status claims.
+
+### 03 · Content Architecture
+
+| Content layer | Content type | Arrangement rule |
+|---|---|---|
+| Presentation | Identity, portal introduction, visitor navigation | Keep concise and link to authoritative detail |
+| Governance | Constitution, Owner rules, security and change control | Preserve exact meaning and source links |
+| Product | Ecosystem map, platform boundaries, project directory | Separate live capabilities from plans |
+| Operations | GitOps, agents, workflows, dashboards and evidence | Show status with proof and limitations |
+| Knowledge | Wiki copy, master blueprint, archive and historical records | Preserve originals; organize with indexes and anchors |
+| Community | Official social links and voluntary support | Keep destinations clearly labeled and optional |
+
+### 04 · Preservation & Editing Rules
+
+- Arrange with headings, tables, navigation links, and clearly labeled sections.
+- Keep original archive text and source copies intact.
+- Do not remove duplicated historical material as part of this layout task; identify it for a separate Owner-reviewed reconciliation only.
+- Do not invent missing pages, features, deployment status, account links or verification results.
+- Keep public project links separate from private repository references.
+- Any future content move must preserve a traceable source-to-destination mapping and be submitted for Owner review.
+
+---
+
 ## Explore TheRules
 
 | Portal area | Purpose | Open |
