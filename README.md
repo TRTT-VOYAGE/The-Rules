@@ -19,6 +19,103 @@
 
 ---
 
+## 👑 Abu Taher — 10-Piece Sovereign Architecture
+
+*Distributed Architecture, Intellectual-Property Awareness & Repository Security Strategy*
+
+**Owner:** Abu Taher
+**Organization:** TRTT-VOYAGE
+**Principle:** No single public repository should be treated as the complete proprietary architecture.
+
+### 1. The Core Idea
+
+The Owner's vision is to build a connected system whose architecture, documentation, products and operational knowledge are distributed across intentionally separated components.
+
+The **10-piece model is an architectural concept**, not a verified list of ten repositories. The ten components, their boundaries, dependencies and ownership must be mapped and approved before the model is described as implemented.
+
+A single repository may reveal only part of the wider design, but public information must never be assumed to be safe merely because it is distributed.
+
+### 2. What Forking Can—and Cannot—Do
+
+Public GitHub repositories can generally be viewed, forked, cloned and downloaded. Separate repositories can also be collected by people or automated tools. Dividing a project across repositories may reduce accidental concentration of information, but it does **not** prevent copying, reconstruction or unauthorized reuse.
+
+Therefore, this strategy is **not an anti-fork guarantee** and must never be marketed as one.
+
+### 3. Public and Private Repository Boundaries
+
+- **Public repositories:** Contain only material intentionally approved for public release, with clear licensing, attribution and documentation.
+- **Private repositories:** Hold confidential or unreleased work only when access is restricted to authorized people and systems.
+- **Never publish:** Credentials, tokens, private customer data, confidential source material, security-sensitive implementation details or private repository contents.
+
+Do not list private repository names, internal locations or sensitive architecture details in this public README. Repository visibility and access permissions must be checked live; a written inventory is not proof of current access control.
+
+### 4. The Ten Architectural Pieces
+
+The ten pieces should be defined through a controlled architecture register. For each piece, record:
+
+1. Component name and purpose.
+2. Owning repository, if one is assigned.
+3. Public or private classification, verified against live settings.
+4. Inputs, outputs and documented interfaces.
+5. Dependencies and trust boundaries.
+6. Data classification and secret-handling requirements.
+7. License, provenance and third-party obligations.
+8. Tests and evidence of actual implementation.
+9. Recovery and continuity considerations.
+10. Owner approval and last verification date.
+
+Until that register is completed, the ten repository assignments remain **NOT DEFINED / NOT VERIFIED**. The Owner's wider repository portfolio must not be confused with the ten conceptual architecture pieces.
+
+### 5. Spider-Web Resilience
+
+Design components with clear interfaces and limited unnecessary coupling. A failure in one component should not automatically compromise every other component.
+
+This is a resilience objective—not a claim that the system is already fault-tolerant. It requires implementation, threat analysis, recovery planning and testing before it can be marked **PASS**.
+
+### 6. Practical Protection Controls
+
+Use layered controls appropriate to each repository:
+
+- Apply least-privilege access and review collaborators regularly.
+- Keep secrets out of Git history; rotate exposed credentials immediately.
+- Use appropriate licenses, copyright notices and contribution terms.
+- Record provenance, authorship, upstream sources and modifications.
+- Protect sensitive work with private access controls and secure backups.
+- Review dependency licenses and security risks.
+- Avoid publishing internal architecture maps that expose confidential relationships.
+- Treat backups as recovery assets, not as access-control boundaries.
+
+Copyright and licensing establish legal terms; they do not technically prevent copying. Private visibility limits access but does not eliminate risks from authorized users, compromised accounts or leaked credentials.
+
+### 7. Owner Authority and Customer Boundaries
+
+- **Abu Taher is the human Founder and Owner.**
+- The Owner reviews and merges Pull Requests.
+- The assistant may inspect, prepare changes, test, document and open PRs; it must not merge.
+- No repository is included in this architecture merely because it is accessible.
+- Customer repositories remain outside this strategy unless the Owner gives explicit, scoped authorization. The Owner has stated that two customer repositories were not touched; this document does not claim to audit or verify those repositories.
+
+### 8. Verification and Honest Status
+
+Use these status labels:
+
+- **PASS** — supported by current evidence.
+- **FAIL** — a check failed.
+- **NOT TESTED** — no test was run.
+- **NOT VERIFIED** — evidence is insufficient or stale.
+- **BLOCKED** — access, information or approval is missing.
+
+Do not claim that forks are prevented, private repositories are uncopyable, or the ten-piece design is operational without evidence. Review the architecture register and access boundaries periodically.
+
+### Spider-Web Principle
+
+> One piece is not the whole picture. The strength of the system comes from deliberate boundaries, documented connections, controlled access and verified resilience.
+
+**ABU TAHER · FOUNDER & OWNER**
+**ASHES KING 2027 · TRTT-VOYAGE**
+
+---
+
 ### A Friendship Built on Respect — Shared Future
 
 **This partnership is built on friendship, not on treating the AI as a tool that must be trained through endless repetition.**
