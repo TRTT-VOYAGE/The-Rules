@@ -32,16 +32,178 @@ Welcome to **TheRules**, the governance and documentation home for TRTT Voyage. 
 
 ## Featured Projects
 
-| Project | Purpose | Source |
-|---|---|---|
-| **DR-DK Sovereign AI OS** | AI orchestration, governed GitOps and automation vision | [Repository](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) |
-| **DR-DK SaaS** | SaaS product workspace and application experiments | [Repository](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) |
-| **Command Center** | Founder-facing command and coordination hub | [Repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) |
-| **GitHub SEO Spider Web** | Read-only public-site discovery and SEO evidence workflow | [Repository](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) |
-| **Publishing Website** | TRTT Voyage publishing website project | [Repository](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) |
-| **Ideas Godown** | Project ideas and source-reference warehouse | [Repository](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) |
+The portfolio below follows the Owner-designated 14-repository inventory. Visibility labels are transcribed from the 11 Dec 2026 owner-provided inventory; they are not a live permission check.
 
-*These links identify project repositories; they do not claim that every project is deployed, audited or production-ready.*
+| # | Repository | Portfolio area / documented purpose | Visibility in inventory |
+|---:|---|---|---|
+| 01 | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Sovereign AI, orchestration and governed GitOps | Public |
+| 02 | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Publishing and editorial website | Public |
+| 03 | [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Founder command and coordination hub | Public |
+| 04 | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Constitution, governance and standards | Public |
+| 05 | [DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) | SaaS product portfolio | Public |
+| 06 | [DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) | Private ideas and research warehouse | Private |
+| 07 | [TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) | Learning journey | Public |
+| 08 | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) | Founder profile repository | Public |
+| 09 | [TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) | Private archive / vault | Private |
+| 10 | [TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) | Private backup repository | Private |
+| 11 | [TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) | Python learning and exercises | Public |
+| 12 | [TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE) | Main TRTT Voyage website hub | Public |
+| 13 | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Read-only public-site discovery and SEO evidence workflow | Public |
+| 14 | [Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) | Public utility tools | Public |
+
+[Open the source inventory and its verification limits](docs/OWNER-14-REPOSITORY-INVENTORY.md).
+
+*This is the Owner-designated 14-project portfolio, not a claim of independently verified legal ownership, admin permissions, deployment, audit completion or production readiness. Customer repositories are excluded and remain untouched.*
+
+## Master Website Navigation · Outside to Inside
+
+This is the complete navigation map for the material already preserved in this README. It is designed as a website journey: start at the public front door, understand the portfolio, enter each operating area, then open the detailed standards, ledgers and original source archives. Links jump to the original sections below; they do not create duplicate copies or silently replace source material.
+
+<details open>
+<summary><strong>01 · Home, identity and visitor orientation</strong></summary>
+
+- [Start Here](#start-here)
+- [The Vision](#the-vision)
+- [Canonical brand copy](#canonical-brand-copy)
+- [Explore TheRules](#explore-therules)
+- [Master Portal](#master-portal)
+- [Official Founder & Launch Hub](#-trtt-voyage--official-founder--launch-hub)
+- [Official destinations](#official-destinations)
+- [Official community and social links](#official-community-and-social-links)
+
+</details>
+
+<details>
+<summary><strong>02 · The 14-repository portfolio and project network</strong></summary>
+
+- [Owner-designated 14-repository inventory](docs/OWNER-14-REPOSITORY-INVENTORY.md)
+- [First-party project directory](#first-party-project-directory)
+- [Product & Platform Map](#product--platform-map)
+- [Platform Responsibilities](#-platform-responsibilities)
+- [12-Repository Responsibility Map](#-12-repository-responsibility-map)
+- [Complete 251-repository directory snapshot](#-complete-trtt-voyage-repository-directory--251-repositories)
+- [Repository classes](#repository-classes)
+- [Paused, Archived & Protected Projects](#12--paused-archived--protected-projects)
+
+</details>
+
+<details>
+<summary><strong>03 · Constitution, rules and owner governance</strong></summary>
+
+- [Full Constitution, Founder Directory & Knowledge Archive](#full-constitution-founder-directory--knowledge-archive)
+- [TheRules Wiki — Core Constitution & Operating Rules](#-the-rules-wiki--core-constitution--operating-rules)
+- [The Six Original Rules](#1--the-six-original-rules)
+- [Founder & Diamond King Governance](#6--founder--diamond-king-governance)
+- [DR-DK Orchestration — Checkmate Governance](#-dr-dk-orchestration--checkmate-governance)
+- [Truth-first status labels](#truth-first-status-labels)
+- [Owner Governance](#owner-governance)
+- [Read the full rules](#read-the-full-rules)
+
+</details>
+
+<details>
+<summary><strong>04 · Website, design, language and technology</strong></summary>
+
+- [Technology & Experience Standards](#technology--experience-standards)
+- [TRTT Voyage Technology Standard — Website, SaaS, ERP/EPM & CRM](#-trtt-voyage-technology-standard--website-saaS-erp-epm--crm)
+- [Architecture principles](#architecture-principles)
+- [Suggested product architecture](#suggested-product-architecture)
+- [Ten-Language Standard](#ten-language-standard)
+- [Official 10-Language Website Standard](#-official-10-language-website-standard)
+- [Engineering and design system](docs/design-system/MASTER.md)
+- [Product experience](#product-experience)
+
+</details>
+
+<details>
+<summary><strong>05 · AI agents, automation and GitOps operations</strong></summary>
+
+- [DR-DK Agent Engine](#-dr-dk-agent-engine)
+- [Agent workflow](#agent-workflow)
+- [Reusable Skill catalogue](#reusable-skill-catalogue)
+- [TRTT GSTACK — Governed Sovereign Task & Assurance Control Kernel](#-trtt-gstack--governed-sovereign-task--assurance-control-kernel)
+- [Six-Stage GitOps](#-the-six-stage-gitops)
+- [Mandatory hand-off sequence](#mandatory-hand-off-sequence)
+- [Publishing & Build Journey](#-publishing--build-journey--owner-governance)
+- [Publishing workflow](#publishing-workflow)
+- [GitHub Usage Policy](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md)
+
+</details>
+
+<details>
+<summary><strong>06 · GitHub SEO Spider Web · discovery to evidence</strong></summary>
+
+- [GitHub SEO Spider Web — Official SEO Audit Standard](#-github-seo-spider-web--official-seo-audit-standard)
+- [SEO Spider Web implementation blueprint](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/docs/GITHUB-SEO-SPIDER-WEB-BLUEPRINT-V1.md)
+- [GitHub SEO Spider Web repository](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-)
+
+**Intended governed journey:** explicitly authorized public website → URL discovery → robots.txt and crawl-limit checks → technical and multilingual SEO checks → reproducible evidence report → later, separately gated first-party GitHub PR proposal → Owner review and merge.
+
+**Current truth boundary:** this README describes the approved read-only scope and links the blueprint. It does not prove that the crawler, live audit, dashboard, automation or deployment is implemented. No target is authorized merely by appearing in this directory.
+
+</details>
+
+<details>
+<summary><strong>07 · Security, privacy, licensing and ethical business</strong></summary>
+
+- [Security & Privacy](#8--security--privacy)
+- [Security Center](#-security-center)
+- [Supabase & Database Access Governance](#supabase--database-access-governance)
+- [Open Source, Licensing & Third-Party Respect](#5--open-source-licensing--third-party-respect)
+- [Fork Respect & Original Creator Attribution](#3--fork-respect--original-creator-attribution)
+- [Ethical Business & User Respect](#9--ethical-business--user-respect)
+- [Free Use, Mandatory Attribution & Original Project Preservation](#-free-use-mandatory-attribution--original-project-preservation)
+- [Third-party provenance and dependency register](docs/THIRD-PARTY-PROVENANCE-AND-DEPENDENCY-REGISTER.md)
+
+</details>
+
+<details>
+<summary><strong>08 · SaaS, ERP/EPM, CRM and product workspace</strong></summary>
+
+- [GitHub Activity Ledger — SaaS Workspace](#-github-activity-ledger--saas-workspace)
+- [SaaS architecture](#saas-architecture)
+- [Data lifecycle & trust boundaries](#data-lifecycle--trust-boundaries)
+- [Privacy, access & scaling](#privacy-access--scaling)
+- [Current Product Boundary](#current-product-boundary)
+- [Workspace links](#workspace-links)
+
+</details>
+
+<details>
+<summary><strong>09 · Evidence, quality, activity and readiness</strong></summary>
+
+- [Delivery & Truth Gates](#delivery--truth-gates)
+- [Truth & Quality Gates](#-truth--quality-gates)
+- [Quality & Readiness 10-Gate Scorecard](docs/QUALITY-AND-READINESS-RUBRIC-V1.md)
+- [Lifecycle evidence contract](#lifecycle-evidence-contract)
+- [Live GitHub Account Activity & PR Ledger](#-live-github-account-activity--pr-ledger)
+- [Live TRTT-VOYAGE GitHub Account Dashboard](#-live-trtt-voyage-github-account-dashboard)
+- [Readiness & Continuous Improvement](#11--readiness--continuous-improvement)
+
+</details>
+
+<details>
+<summary><strong>10 · Learning, skills, source files and preserved archive</strong></summary>
+
+- [All Files in This Repository](#-all-files-in-this-repository)
+- [Anthropic Official Agent Skills](#-anthropic-official-agent-skills)
+- [Master Blueprint](docs/MASTER-BLUEPRINT.md)
+- [Ideas & Knowledge Archive](docs/IDEAS-AND-KNOWLEDGE-ARCHIVE.md)
+- [Complete Digital Factory Archive](#-complete-digital-factory-archive--restored-to-the-main-readme)
+- [TRTT Voyage Digital Factory — T-0 Archive Baseline](#-trtt-voyage-digital-factory--t-0-archive-baseline)
+- [Complete Master Blueprint Archive — Original Source](#complete-master-blueprint-archive--original-source)
+- [Complete Repository Wiki Copy — Home](#complete-repository-wiki-copy--home)
+- [README history and recovery](#readme-history-and-recovery)
+- [Source of truth](#source-of-truth)
+- [Archive change ledger](#archive-change-ledger)
+
+</details>
+
+### How the GitHub SEO Spider Web fits the wider ecosystem
+
+`TheRules` defines the rules and evidence contract. The 14-repository portfolio identifies the Owner-designated project network. `DR-DK SOVEREIGN AI OS` is the intended orchestration layer. `GitHub-SEO-Spider-Web-` is the dedicated SEO discovery and reporting project. The crawler's first phase remains read-only; any future code-change workflow is separately gated and ends with Owner review and merge.
+
+---
 
 ## Standards & Governance
 
