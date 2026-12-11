@@ -271,6 +271,38 @@ The documented portfolio sequence moves from catalogue integrity and opportunity
 
 **Blueprint evidence:** repository README, 30-tool catalogue, T-2 portfolio roadmap and GitHub Activity SaaS architecture. This is documentation only; no product source code or production service is changed.
 
+## Repository Blueprint — DK Ideas Godown Research Warehouse
+
+**Repository:** [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)  
+**Visibility:** Private. This public blueprint describes purpose and governance only; it does not disclose warehouse contents.
+
+### Mission and boundary
+DK Ideas Godown is the private intake and preservation layer for ideas, research references, reusable patterns and curated project snapshots. It is a planning and provenance warehouse—not an autonomous deployment service, not a product source of truth and not permission to modify other repositories.
+
+### Information architecture
+1. **Intake** — capture an idea or reference with a stable source identifier.
+2. **Classification** — group by domain, maturity, intended audience and potential destination.
+3. **Research** — record source, author, date, evidence quality and open questions.
+4. **Provenance and licensing** — distinguish original work, third-party references, forks and imported snapshots.
+5. **Preservation** — retain source history and relevant notices without silently overwriting originals.
+6. **Promotion review** — prepare a decision brief for Owner selection and OS-AI governance.
+7. **Destination handoff** — route approved, license-compatible work to an independent implementation repository.
+
+### Controlled promotion workflow
+Capture → classify → verify provenance and license → assess security and dependencies → prepare a proposal → obtain explicit Owner selection → route to the canonical destination → implement through that repository's own branch and PR.
+
+### Protection rules
+- Keep this repository private; do not copy private warehouse contents into public README pages.
+- A copied project is not automatically original TRTT work.
+- Preserve upstream copyright, license and attribution; check compatibility before reuse or commercial distribution.
+- Never expose credentials, personal records or confidential material.
+- Do not let an intake record trigger a cross-repository write or deployment.
+
+### Truth boundary
+The README establishes the warehouse's intended role and governance boundary. It does not prove that every stored idea has been reviewed, that all snapshots are complete, or that any imported code is safe or commercially reusable. Each candidate requires individual source, license, dependency and security review.
+
+**Blueprint evidence:** private repository root README. No private inventory, file listing, source snapshot or confidential content is reproduced here.
+
 ## Standards & Governance
 
 | Area | What it covers |
