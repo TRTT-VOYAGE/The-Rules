@@ -205,6 +205,332 @@ This is the complete navigation map for the material already preserved in this R
 
 ---
 
+## Repository Blueprint — TheRules Constitution & Master Portal
+
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Role:** Owner-authored constitution, operating standards, repository directory, evidence rules and preserved project archive.
+
+### Mission and boundary
+TheRules is the governance and public handbook layer for the TRTT Voyage portfolio. It explains the Owner's principles, project boundaries, review expectations and navigation to canonical repositories. It is not a substitute for repository-level branch protection, CI, access controls or legal review.
+
+### Website-style information architecture
+1. **Home and identity** — Start Here, vision, canonical brand copy and official destinations.
+2. **Portfolio and project network** — the Owner-designated 14-repository inventory, first-party directory and responsibility map.
+3. **Constitution and governance** — original rules, Owner authority, truth-first status labels and change-control expectations.
+4. **Technology and experience** — architecture, design, language, accessibility and platform standards.
+5. **Engineering and delivery** — GitHub workflow, pull requests, tests, security, licensing and release evidence.
+6. **Community and support** — official channels and support destinations, with external links treated as references.
+7. **Preserved documentation archive** — historical blueprints and source records retained without silent replacement.
+
+### Governance lifecycle
+Owner instruction → identify canonical repository → inspect source and permissions → scope a feature branch → review diff → run relevant checks → read back changed files → open PR → Owner review and merge → separately authorized release or deployment.
+
+### Content integrity and navigation rules
+- Preserve historical source material and distinguish current policy from archived context.
+- Link to canonical project sources rather than claiming that a README copy is the source of truth for every implementation.
+- Mark missing verification as NOT TESTED or NOT VERIFIED.
+- Keep private repositories, personal records, credentials and confidential material out of public pages.
+- Treat the repository directory as an Owner-designated inventory; verify current visibility and permissions independently before sensitive actions.
+
+### Quality gates and truth boundary
+Markdown structure, links, archive preservation, policy consistency and navigation should be reviewed on every change. A README navigation map is a handbook experience, not proof of a deployed website, enforced technical control or fully automated governance system. Browser rendering, accessibility and every external destination require separate testing.
+
+**Blueprint evidence:** based on the current README structure and linked portfolio/governance sections. This addition documents the repository; it does not change policy enforcement or repository settings.
+
+## Repository Blueprint — DR-DK SaaS NEW Product Platform
+
+**Repository:** [TRTT-VOYAGE/DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
+**Role:** Product workspace for browser-based utilities, product discovery and staged SaaS candidates.
+
+### Mission and product boundaries
+The repository contains standalone HTML tools and product experiments. Its catalogue describes business/finance, travel, developer/data, design/content, productivity and security-related utilities. The 500 Tools Command Center is documented as a browser-local MVP; the GitHub Activity & PR Ledger is a public-data founding-tenant MVP. Neither description implies a production multi-user SaaS.
+
+### Website-style navigation
+1. **Product home** — current featured tools and launcher.
+2. **Tool catalogue** — categorized standalone pages with direct source links.
+3. **Business workflows** — invoice/quote, margin/VAT and loan calculations.
+4. **Travel utilities** — eSIM, flight information, aviation units and time utilities.
+5. **Developer workspace** — JSON/CSV, trace inspection, Markdown, diff, regex and encoding helpers.
+6. **Design and publishing** — image, QR, SEO/OpenGraph, UTM, CSS and text tools.
+7. **Product discovery** — original 500-idea source, shortlist workspace and T-2 portfolio roadmap.
+8. **GitHub Activity SaaS** — public-data tenant view and future multi-tenant architecture.
+
+### Product lifecycle
+Preserve source idea IDs → group related ideas into customer workflows → validate pain and willingness to pay → select one focused vertical → implement and test the end-to-end journey → complete privacy/security/accessibility review → add authentication and tenant isolation only when required → verify billing, support, backups and operations before commercial release.
+
+### Architecture and trust controls
+- Keep standalone tools independent until an integration has a clear user benefit.
+- Keep credentials server-side; never embed OAuth secrets or tokens in browser code.
+- For future multi-tenant services, derive tenant identity from verified sessions, scope every query/cache/job/export, and require cross-tenant denial tests.
+- Honor provider rate limits, display data freshness and avoid overstating public events as complete contribution history.
+- Preserve the original 500-idea source and trace roadmap work to source idea IDs.
+- Distinguish EXISTS, MVP, ROADMAP, BLOCKED and NOT TESTED.
+
+### Roadmap and truth boundary
+The documented portfolio sequence moves from catalogue integrity and opportunity validation to a focused product, multi-user foundation and commercial operations. Auth, cloud database, billing, team collaboration, private GitHub access and production hosting are not implied by a local browser MVP. Each tool's actual source and runtime must be tested separately.
+
+**Blueprint evidence:** repository README, 30-tool catalogue, T-2 portfolio roadmap and GitHub Activity SaaS architecture. This is documentation only; no product source code or production service is changed.
+
+## Repository Blueprint — DK Ideas Godown Research Warehouse
+
+**Repository:** [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
+**Visibility:** Private. This public blueprint describes purpose and governance only; it does not disclose warehouse contents.
+
+### Mission and boundary
+DK Ideas Godown is the private intake and preservation layer for ideas, research references, reusable patterns and curated project snapshots. It is a planning and provenance warehouse—not an autonomous deployment service, not a product source of truth and not permission to modify other repositories.
+
+### Information architecture
+1. **Intake** — capture an idea or reference with a stable source identifier.
+2. **Classification** — group by domain, maturity, intended audience and potential destination.
+3. **Research** — record source, author, date, evidence quality and open questions.
+4. **Provenance and licensing** — distinguish original work, third-party references, forks and imported snapshots.
+5. **Preservation** — retain source history and relevant notices without silently overwriting originals.
+6. **Promotion review** — prepare a decision brief for Owner selection and OS-AI governance.
+7. **Destination handoff** — route approved, license-compatible work to an independent implementation repository.
+
+### Controlled promotion workflow
+Capture → classify → verify provenance and license → assess security and dependencies → prepare a proposal → obtain explicit Owner selection → route to the canonical destination → implement through that repository's own branch and PR.
+
+### Protection rules
+- Keep this repository private; do not copy private warehouse contents into public README pages.
+- A copied project is not automatically original TRTT work.
+- Preserve upstream copyright, license and attribution; check compatibility before reuse or commercial distribution.
+- Never expose credentials, personal records or confidential material.
+- Do not let an intake record trigger a cross-repository write or deployment.
+
+### Truth boundary
+The README establishes the warehouse's intended role and governance boundary. It does not prove that every stored idea has been reviewed, that all snapshots are complete, or that any imported code is safe or commercially reusable. Each candidate requires individual source, license, dependency and security review.
+
+**Blueprint evidence:** private repository root README. No private inventory, file listing, source snapshot or confidential content is reproduced here.
+
+## Repository Blueprint — TRTT Voyage Learning Journey
+
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
+**Role:** Public learning journal, curated project history, practical learning paths and product discovery documentation.
+
+### Mission and boundary
+This repository records what was learned, built, tested and corrected. It is not the central governance system, Owner control desk or proof that a roadmap product is live.
+
+### Website-style learning navigation
+1. **Wiki home** — learning index and related project map.
+2. **Git and GitHub** — branches, commits, pull requests, CI and release evidence.
+3. **Web foundations** — semantic HTML, responsive CSS, JavaScript and accessibility.
+4. **Python automation** — scripts, validation, structured data and testing.
+5. **AI-assisted development** — prompt design, source verification, evaluation and safety.
+6. **Product building** — user problem, prototype, MVP, feedback, security and operations.
+7. **Publishing and SEO** — editorial research, structured content, metadata and analytics.
+8. **Project milestones** — curated history with evidence and corrections.
+
+### Lesson publishing standard
+Every lesson should identify prerequisites, learning outcome, step-by-step exercise, expected result, tested status and references. Experiments, proposals and unfinished work must be labeled clearly. Reusable learning material should avoid private conversation transcripts and personal data.
+
+### Relationship to the ecosystem
+TheRules supplies governance principles; OS-AI describes governed orchestration; the Command Center is the Owner-facing control workspace; the Learning Journey publishes curated educational material. These roles remain separate.
+
+### Quality and truth boundary
+Review links, commands, code examples and version-sensitive instructions before publication. A learning page or milestone is not proof of a production integration, live SaaS capability or complete project history. Browser rendering, accessibility and all lesson exercises require their own tests.
+
+**Blueprint evidence:** repository README, Wiki Home and Learning Paths. This PR documents the learning experience; it does not claim that every exercise has been executed.
+
+## Repository Blueprint — ABU TAHER Founder Profile
+
+**Repository:** [TRTT-VOYAGE/ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)
+**Role:** Public founder identity, mission, ecosystem orientation and an explanation of governed collaboration.
+
+### Mission and visitor journey
+The profile introduces the TRTT Voyage founder identity and directs visitors to canonical public destinations. It should help visitors understand the mission, project network and authoritative sources without exposing private operational data.
+
+### Website-style navigation
+1. Founder introduction — approved public identity, mission and brand statement.
+2. TRTT Voyage — official public website and publishing destination.
+3. Sovereign AI OS — governance and orchestration architecture.
+4. Command Center — Owner-facing control and continuity workspace.
+5. Publishing and SaaS — independent product and publishing repositories.
+6. Learning Journey — public lessons, curated milestones and evidence.
+7. TheRules — Owner-authored principles and operating standards.
+8. Community links — verified official public channels only.
+
+### Governed collaboration journey
+Founder instruction → repository identity and permission check → scoped feature branch and PR → relevant tests → diff and read-back review → Owner approval → separately authorized release or deployment.
+
+### Content and privacy rules
+- Keep public biography and approved brand material separate from private records and credentials.
+- Do not expose private repository contents beyond references already approved for public use.
+- Do not describe intended automation as live without service-level evidence.
+- Keep external links accurate and label unverified destinations.
+- Preserve canonical Owner wording when making additive documentation changes.
+
+### Truth boundary
+The README documents a founder profile and ecosystem narrative. It does not independently verify every biographical claim, repository permission, live deployment or autonomous workflow. External destinations, responsive rendering and accessibility need separate checks.
+
+**Blueprint evidence:** current founder-profile README and its ecosystem/GitOps sections. No profile image, personal record or source implementation was modified.
+
+## Repository Blueprint — Diamond King Private Vault
+
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)
+**Visibility:** Private. This section documents only its high-level role and does not expose vault contents.
+
+### Mission and boundary
+The Private Vault is the protected continuity workspace for Owner-controlled project memory, append-only decisions and recovery guidance. It remains separate from public handbooks, product source repositories and the OS-AI governance layer.
+
+### Protected information architecture
+1. Canonical identity and operating principles — Owner-approved continuity context.
+2. Decision ledger — append-only decisions with dates, rationale and evidence references.
+3. Project continuity — scoped summaries pointing to canonical source repositories.
+4. Recovery guidance — non-secret recovery procedures and evidence requirements.
+5. Access and privacy controls — least-privilege access and public/private boundaries.
+6. Review and retention — Owner-directed correction, retention and recovery review.
+
+### Access and change lifecycle
+Owner instruction → verify exact repository and access scope → inspect only required material → make a minimal additive change on a feature branch → review diff and read back → open PR → Owner review and merge.
+
+### Security and trust controls
+- Never copy vault contents into public repositories or public reports.
+- Never place passwords, tokens, private keys or recovery codes in documentation.
+- No silent cross-repository write fan-out.
+- Preserve append-only decision history; corrections should be traceable.
+- Identity wording does not override privacy, security, repository boundaries or Owner approval.
+
+### Truth boundary
+The repository README describes an Owner-led private continuity role. It does not independently verify encryption, backups, collaborator controls, access logs, retention enforcement or restore readiness. Those controls remain NOT VERIFIED without separate evidence.
+
+**Blueprint evidence:** private repository root README only. No private notes, records, credentials, file inventory or vault content is reproduced.
+
+## Repository Blueprint — TRTT Voyage Backup and Recovery
+
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)
+**Visibility:** Private. This blueprint documents recovery governance, not backup contents.
+
+### Mission and boundary
+This repository is a private recovery copy for selected TRTT Voyage / DR-DK materials. Canonical repositories remain authoritative for their own code, issues, pull requests, releases and histories. A backup copy is not the canonical source and is not proof of successful recovery.
+
+### Backup information architecture
+1. Source register — canonical repository identity and immutable repository ID.
+2. Snapshot record — branch/ref, source commit SHA, capture timestamp and backup method.
+3. Provenance register — licenses, copyright notices, attribution and upstream source.
+4. Integrity evidence — checksums or equivalent integrity result for each capture.
+5. Recovery procedure — isolated restore environment and step-by-step runbook.
+6. Restore evidence — restored commit/state, test results, operator and timestamp.
+7. Security baseline — access review, secret handling, independent backup and retention boundaries.
+
+### Safe backup lifecycle
+Identify canonical source → record exact ref and SHA → verify license/provenance → capture without destructive overwrite → verify integrity → retain snapshot → restore in an isolated environment → run relevant tests → record evidence.
+
+### Protection rules
+- Keep the repository private and review collaborator access.
+- Do not store active credentials, private keys, passwords or recovery codes.
+- Avoid destructive synchronization and force-overwrite operations.
+- Preserve source identity, commit SHAs and license provenance.
+- Maintain an independent backup where appropriate and test restoration.
+- Use feature branches and PRs for documentation/tooling changes.
+
+### Truth boundary
+The existence of a backup file does not prove integrity or restore readiness. Branch protection, secret scanning, push protection, off-platform encryption, historical secret scans and restore testing are NOT VERIFIED / NOT TESTED without separate evidence.
+
+**Blueprint evidence:** repository README and Security Baseline. No backup archive, private file listing or recovery secret is included.
+
+## Repository Blueprint — TRTT-Python-100
+
+**Repository:** [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)
+**Role:** Small, tested, reusable Python engineering examples and a practical learning path.
+
+### Mission and technical foundation
+The current foundation uses Python's standard library, a text-normalization module under src/, unit tests with unittest, and pull-request CI for compilation and tests. Python 3.11 or newer is recommended.
+
+### Website-style learning navigation
+1. Start here — purpose, supported Python version and setup.
+2. Lessons — small concepts with runnable examples.
+3. Reusable utilities — focused modules with clear input/output contracts.
+4. Tests — standard-library unit tests and edge-case coverage.
+5. Security and contribution — safe input handling, no secrets and focused PRs.
+6. Quality evidence — compile, test, diff-check and read-back results.
+
+### Contributor workflow
+Create a feature branch → explain the learning or engineering purpose → implement focused code → add/update tests → avoid unnecessary runtime dependencies → run unittest and compileall → inspect diff and diff-check → open PR with exact commands/results → wait for Owner approval.
+
+### Quality gates
+- Validate type and input boundaries.
+- Preserve intentional line breaks when normalizing text.
+- Test empty input, Unicode normalization and whitespace behavior.
+- Keep dependencies minimal and disclose any new dependency.
+- Never commit credentials, private keys, tokens, personal data or local environment files.
+
+### Truth boundary
+The README documents a small standard-library foundation and CI intent. A successful CI run proves only the checks actually executed; it is not a security certification or proof of deployment. This blueprint does not claim that every planned lesson or utility exists.
+
+**Blueprint evidence:** repository README and CONTRIBUTING.md. Runtime tests were not run as part of this documentation change.
+
+## Repository Blueprint — TRTTVOYAGE Main Ecosystem Hub
+
+**Repository:** [TRTT-VOYAGE/TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE)
+**Role:** Proposed central public entry point and navigation hub for the TRTT Voyage ecosystem.
+
+### Mission and boundary
+TRTTVOYAGE is intended to give visitors one memorable entry point to discover the ecosystem. It does not absorb, replace or take ownership of independent repositories. Each project retains its own source history, permissions, release process and deployment unless a separately reviewed migration is approved.
+
+### Intended visitor navigation
+- Home — brand introduction and ecosystem orientation.
+- Rules — TheRules constitution and standards.
+- Travel — travel discovery and tools; canonical source mapping remains TODO until verified.
+- SaaS — DR-DK SaaS NEW and Free Utility Hub.
+- News — Publishing Website and verified editorial routes.
+- Journey — public Learning Journey.
+- Founder — ABU-TAHER public profile.
+
+These are target routes, not a claim that the paths already resolve. Before enabling a route, verify its real source, content, domain, accessibility and deployment behavior.
+
+### Ecosystem architecture
+Public hub → canonical project destination. Governance stays in TheRules; orchestration stays in OS-AI; product implementation stays in product repositories; publishing stays in its editorial source; learning and founder pages remain independent.
+
+### Route-release workflow
+Choose route → identify canonical source → verify destination ownership and current content → test HTTP/navigation behavior → validate mobile/accessibility and language behavior → review SEO metadata → deploy only with explicit authorization → monitor and record evidence.
+
+### Protection rules
+- Do not invent a destination or point a route at an unrelated site.
+- Do not silently migrate or duplicate canonical project content.
+- Preserve independent repository boundaries and release ownership.
+- Label missing route mappings and integrations TODO / NOT VERIFIED.
+- Keep analytics and personal data collection subject to privacy review and consent requirements.
+
+### Truth boundary
+The README describes the Hub plan and target route architecture. Production Hub pages, forwarding, multilingual routes, cross-platform deployment and live integrations are NOT IMPLEMENTED / NOT VERIFIED by this blueprint. Browser behavior, responsive design, accessibility and SEO require separate tests.
+
+**Blueprint evidence:** current TRTTVOYAGE README and its route/architecture sections. This PR does not deploy the Hub or alter DNS.
+
+## Repository Blueprint — Private Algorithm Free Utility Hub
+
+**Repository:** [TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub)
+**Role:** Bangladesh-first, mobile-first utility experience with a Bangla-first and English-ready product direction.
+
+### Mission and user journey
+Provide lightweight, understandable tools for everyday calculations and small-business tasks. Keep core utilities useful without requiring unnecessary accounts or data collection. Monetization should focus on optional workflows that create clear value, not dark patterns.
+
+### Website-style navigation
+1. Home — mission, trust principles and current tool status.
+2. Calculators — basic and percentage calculations.
+3. Converters — length, weight, temperature and data-size conversion.
+4. Language — Bangla-first experience with English-ready direction.
+5. Offline experience — PWA manifest and service-worker behavior, pending real-device verification.
+6. Roadmap — reliability, additional free tools, first paid workflow and small-business toolkit.
+7. Privacy and trust — local processing, data minimization, consent and transparent payment rules.
+8. Support and policy — clear user support, cancellation, refund and data export expectations before paid features.
+
+### Product and revenue lifecycle
+Validate calculator edge cases → test mobile and offline behavior → improve language and accessibility → interview target users → prototype invoice/quotation workflow → validate pricing → define support/refund/data export → choose a payment provider only after eligibility and fees are checked.
+
+### Privacy and ethical design
+- Keep calculations in the browser whenever possible.
+- Do not require an account for simple local utilities.
+- Do not transmit inputs unless a clearly described feature requires it.
+- Do not add analytics, ads, session replay or tracking by default.
+- Never store raw payment-card data or expose payment secrets.
+- Explain cloud storage, retention, export and deletion before saved workspaces are introduced.
+- Avoid regulated financial advice and unverified live rates.
+
+### Truth boundary
+The README and roadmap identify calculator/converter source features and a PWA implementation presence, while browser-level offline installation, accessibility and real-device behavior remain unverified. ERP/CRM replacement, payments, subscriptions and paid features are not claimed as live.
+
+**Blueprint evidence:** repository README, Product Roadmap and Privacy & Trust policy. This is documentation only; no tool behavior, payment system or deployment is changed.
 ## Diamond King Command Center — Full Repository Blueprint
 
 **Portfolio project:** [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
