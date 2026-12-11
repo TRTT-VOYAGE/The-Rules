@@ -2987,8 +2987,7 @@ The clock may be stopped or the task marked BLOCKED when access is missing, the 
 - [x] Checked open PR search for this repository; none were returned.
 - [x] Identified initial duplication and cross-section reconciliation candidates without deleting content.
 - [x] Restricted this Trigger to the Archive file only.
-- [ ] Owner review of this T-0 baseline PR.
-- [ ] Owner merge — **not performed by the assistant**.
+- [x] Owner review and merge — [PR #110](https://github.com/TRTT-VOYAGE/TheRules/pull/110) merged the T-0 baseline into `main` on 2026-12-10; merge authority remained with the Owner.
 
 ### 6. Truth and change-control contract
 
