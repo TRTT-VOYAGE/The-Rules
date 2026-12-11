@@ -365,6 +365,37 @@ The README documents a founder profile and ecosystem narrative. It does not inde
 
 **Blueprint evidence:** current founder-profile README and its ecosystem/GitOps sections. No profile image, personal record or source implementation was modified.
 
+## Repository Blueprint — Diamond King Private Vault
+
+**Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)  
+**Visibility:** Private. This section documents only its high-level role and does not expose vault contents.
+
+### Mission and boundary
+The Private Vault is the protected continuity workspace for Owner-controlled project memory, append-only decisions and recovery guidance. It remains separate from public handbooks, product source repositories and the OS-AI governance layer.
+
+### Protected information architecture
+1. Canonical identity and operating principles — Owner-approved continuity context.
+2. Decision ledger — append-only decisions with dates, rationale and evidence references.
+3. Project continuity — scoped summaries pointing to canonical source repositories.
+4. Recovery guidance — non-secret recovery procedures and evidence requirements.
+5. Access and privacy controls — least-privilege access and public/private boundaries.
+6. Review and retention — Owner-directed correction, retention and recovery review.
+
+### Access and change lifecycle
+Owner instruction → verify exact repository and access scope → inspect only required material → make a minimal additive change on a feature branch → review diff and read back → open PR → Owner review and merge.
+
+### Security and trust controls
+- Never copy vault contents into public repositories or public reports.
+- Never place passwords, tokens, private keys or recovery codes in documentation.
+- No silent cross-repository write fan-out.
+- Preserve append-only decision history; corrections should be traceable.
+- Identity wording does not override privacy, security, repository boundaries or Owner approval.
+
+### Truth boundary
+The repository README describes an Owner-led private continuity role. It does not independently verify encryption, backups, collaborator controls, access logs, retention enforcement or restore readiness. Those controls remain NOT VERIFIED without separate evidence.
+
+**Blueprint evidence:** private repository root README only. No private notes, records, credentials, file inventory or vault content is reproduced.
+
 ## Standards & Governance
 
 | Area | What it covers |
