@@ -186,7 +186,11 @@ GitHub SEO Spider Web is the proposed, Owner-approved SEO crawler and evidence-r
 - [Pinterest — TRTT Voyage](https://pin.it/7DnLyFrIa)
 - [CodePen — Abu Taher](https://codepen.io/Abu-Taher-the-styleful)
 
-### Owner-Designated Repository Inventory\n\nThe current 14-repository portfolio count and customer-repository exclusion are recorded in the [Owner-Designated Repository Inventory](docs/OWNER-14-REPOSITORY-INVENTORY.md).\n\n## First-party project directory
+### Owner-Designated Repository Inventory
+
+The current 14-repository portfolio count and customer-repository exclusion are recorded in the [Owner-Designated Repository Inventory](docs/OWNER-14-REPOSITORY-INVENTORY.md).
+
+### First-party project directory
 
 This directory lists public repositories designated for public discovery. Private repositories are not part of the public directory; an Owner-authorized private reference, if listed separately below, does not make the repository or its contents public.
 
