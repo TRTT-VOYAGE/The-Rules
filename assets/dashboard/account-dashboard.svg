@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
 <title id="title">TRTT-VOYAGE live GitHub account dashboard</title>
-<desc id="desc">Live public repository metrics retrieved from GitHub REST API for TRTT-VOYAGE. Private repository data is intentionally excluded. Captured 2026-12-10T10:33:55.352Z.</desc>
+<desc id="desc">Live public repository metrics retrieved from GitHub REST API for TRTT-VOYAGE. Private repository data is intentionally excluded. Captured 2026-12-11T03:50:47.351Z.</desc>
 <rect width="1100" height="430" rx="20" fill="#11152d"/>
 <text x="32" y="38" font-size="22" font-weight="700" fill="#ffffff">TRTT VOYAGE · GITHUB ACCOUNT DASHBOARD</text>
 <text x="32" y="60" font-size="11" fill="#b9c3e6">LIVE PUBLIC DATA · SOURCE: GITHUB REST API · REFRESH TARGET: 15 MINUTES</text>
@@ -8,12 +8,12 @@
 
   <rect x="32" y="82" width="238" height="90" rx="14" fill="#1b2140" stroke="#424b72"/>
   <text x="50" y="109" font-size="12" fill="#c6cbe0">PUBLIC REPOSITORIES</text>
-  <text x="50" y="141" font-size="27" font-weight="700" fill="#ffffff">249</text>
+  <text x="50" y="141" font-size="27" font-weight="700" fill="#ffffff">251</text>
   <text x="50" y="160" font-size="10" fill="#aeb7d8">Owner repositories · forks included</text>
 
   <rect x="286" y="82" width="238" height="90" rx="14" fill="#1b2140" stroke="#424b72"/>
   <text x="304" y="109" font-size="12" fill="#c6cbe0">PUBLIC STARS</text>
-  <text x="304" y="141" font-size="27" font-weight="700" fill="#ffffff">10</text>
+  <text x="304" y="141" font-size="27" font-weight="700" fill="#ffffff">11</text>
   <text x="304" y="160" font-size="10" fill="#aeb7d8">Across listed public repositories</text>
 
   <rect x="540" y="82" width="238" height="90" rx="14" fill="#1b2140" stroke="#424b72"/>
@@ -29,46 +29,46 @@
 <text x="42" y="247" font-size="11" fill="#e8eaf5">HTML</text>
     <rect x="142" y="237" width="150" height="8" rx="4" fill="#343d62"/>
     <rect x="142" y="237" width="150" height="8" rx="4" fill="#67e8f9"/>
-    <text x="302" y="247" font-size="10" fill="#b9c3e6">6</text>
+    <text x="302" y="247" font-size="10" fill="#b9c3e6">8</text>
 <text x="42" y="269" font-size="11" fill="#e8eaf5">Python</text>
     <rect x="142" y="259" width="150" height="8" rx="4" fill="#343d62"/>
-    <rect x="142" y="259" width="75" height="8" rx="4" fill="#67e8f9"/>
+    <rect x="142" y="259" width="56" height="8" rx="4" fill="#67e8f9"/>
     <text x="302" y="269" font-size="10" fill="#b9c3e6">3</text>
 <text x="42" y="291" font-size="11" fill="#e8eaf5">CSS</text>
     <rect x="142" y="281" width="150" height="8" rx="4" fill="#343d62"/>
-    <rect x="142" y="281" width="25" height="8" rx="4" fill="#67e8f9"/>
+    <rect x="142" y="281" width="19" height="8" rx="4" fill="#67e8f9"/>
     <text x="302" y="291" font-size="10" fill="#b9c3e6">1</text>
 <text x="42" y="313" font-size="11" fill="#e8eaf5">JavaScript</text>
     <rect x="142" y="303" width="150" height="8" rx="4" fill="#343d62"/>
-    <rect x="142" y="303" width="25" height="8" rx="4" fill="#67e8f9"/>
+    <rect x="142" y="303" width="19" height="8" rx="4" fill="#67e8f9"/>
     <text x="302" y="313" font-size="10" fill="#b9c3e6">1</text>
 <text x="42" y="335" font-size="11" fill="#e8eaf5">TypeScript</text>
     <rect x="142" y="325" width="150" height="8" rx="4" fill="#343d62"/>
-    <rect x="142" y="325" width="25" height="8" rx="4" fill="#67e8f9"/>
+    <rect x="142" y="325" width="19" height="8" rx="4" fill="#67e8f9"/>
     <text x="302" y="335" font-size="10" fill="#b9c3e6">1</text>
 <text x="390" y="218" font-size="14" font-weight="700" fill="#ffffff">TOP PUBLIC REPOSITORIES · BY STARS</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTTVOYAGE"><text x="390" y="244" font-size="11" fill="#67e8f9">TRTTVOYAGE</text></a>
+<a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-"><text x="390" y="244" font-size="11" fill="#67e8f9">GitHub-SEO-Spider-Web-</text></a>
     <text x="390" y="257" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-"><text x="390" y="268" font-size="11" fill="#67e8f9">TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-</text></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="390" y="268" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
     <text x="390" y="281" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="390" y="292" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-"><text x="390" y="292" font-size="11" fill="#67e8f9">TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-</text></a>
     <text x="390" y="305" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
-<a href="https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW"><text x="390" y="316" font-size="11" fill="#67e8f9">DR-DK-SAAS-NEW</text></a>
+<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER"><text x="390" y="316" font-size="11" fill="#67e8f9">ABU-TAHER</text></a>
     <text x="390" y="329" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-"><text x="390" y="340" font-size="11" fill="#67e8f9">TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-</text></a>
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS"><text x="390" y="340" font-size="11" fill="#67e8f9">DR-DK-SOVEREIGN-AI-OS</text></a>
     <text x="390" y="353" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
 <text x="760" y="218" font-size="14" font-weight="700" fill="#ffffff">RECENTLY UPDATED</text>
 <a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-"><text x="760" y="244" font-size="11" fill="#67e8f9">GitHub-SEO-Spider-Web-</text></a>
-    <text x="760" y="257" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-10</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTTVOYAGE"><text x="760" y="268" font-size="11" fill="#67e8f9">TRTTVOYAGE</text></a>
+    <text x="760" y="257" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
+<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="760" y="268" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
     <text x="760" y="281" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
 <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-"><text x="760" y="292" font-size="11" fill="#67e8f9">TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-</text></a>
     <text x="760" y="305" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
-<a href="https://github.com/TRTT-VOYAGE/TRTT-Python-100"><text x="760" y="316" font-size="11" fill="#67e8f9">TRTT-Python-100</text></a>
+<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER"><text x="760" y="316" font-size="11" fill="#67e8f9">ABU-TAHER</text></a>
     <text x="760" y="329" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
-<a href="https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW"><text x="760" y="340" font-size="11" fill="#67e8f9">DR-DK-SAAS-NEW</text></a>
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS"><text x="760" y="340" font-size="11" fill="#67e8f9">DR-DK-SOVEREIGN-AI-OS</text></a>
     <text x="760" y="353" font-size="9" fill="#aeb7d8">★ 1 · updated 2026-12-10</text>
 <line x1="32" y1="390" x2="1068" y2="390" stroke="#424b72"/>
-<text x="32" y="410" font-size="10" fill="#b9c3e6">Captured: 2026-12-10T10:33:55.352Z · Public repositories only; private repos and private activity are not included.</text>
+<text x="32" y="410" font-size="10" fill="#b9c3e6">Captured: 2026-12-11T03:50:47.351Z · Public repositories only; private repos and private activity are not included.</text>
 <text x="1068" y="410" text-anchor="end" font-size="10" fill="#b9c3e6">TRTT VOYAGE · THE RULES</text>
 </svg>
