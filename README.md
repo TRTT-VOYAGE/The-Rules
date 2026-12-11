@@ -205,6 +205,38 @@ This is the complete navigation map for the material already preserved in this R
 
 ---
 
+## Repository Blueprint — TheRules Constitution & Master Portal
+
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
+**Role:** Owner-authored constitution, operating standards, repository directory, evidence rules and preserved project archive.
+
+### Mission and boundary
+TheRules is the governance and public handbook layer for the TRTT Voyage portfolio. It explains the Owner's principles, project boundaries, review expectations and navigation to canonical repositories. It is not a substitute for repository-level branch protection, CI, access controls or legal review.
+
+### Website-style information architecture
+1. **Home and identity** — Start Here, vision, canonical brand copy and official destinations.
+2. **Portfolio and project network** — the Owner-designated 14-repository inventory, first-party directory and responsibility map.
+3. **Constitution and governance** — original rules, Owner authority, truth-first status labels and change-control expectations.
+4. **Technology and experience** — architecture, design, language, accessibility and platform standards.
+5. **Engineering and delivery** — GitHub workflow, pull requests, tests, security, licensing and release evidence.
+6. **Community and support** — official channels and support destinations, with external links treated as references.
+7. **Preserved documentation archive** — historical blueprints and source records retained without silent replacement.
+
+### Governance lifecycle
+Owner instruction → identify canonical repository → inspect source and permissions → scope a feature branch → review diff → run relevant checks → read back changed files → open PR → Owner review and merge → separately authorized release or deployment.
+
+### Content integrity and navigation rules
+- Preserve historical source material and distinguish current policy from archived context.
+- Link to canonical project sources rather than claiming that a README copy is the source of truth for every implementation.
+- Mark missing verification as NOT TESTED or NOT VERIFIED.
+- Keep private repositories, personal records, credentials and confidential material out of public pages.
+- Treat the repository directory as an Owner-designated inventory; verify current visibility and permissions independently before sensitive actions.
+
+### Quality gates and truth boundary
+Markdown structure, links, archive preservation, policy consistency and navigation should be reviewed on every change. A README navigation map is a handbook experience, not proof of a deployed website, enforced technical control or fully automated governance system. Browser rendering, accessibility and every external destination require separate testing.
+
+**Blueprint evidence:** based on the current README structure and linked portfolio/governance sections. This addition documents the repository; it does not change policy enforcement or repository settings.
+
 ## Standards & Governance
 
 | Area | What it covers |
