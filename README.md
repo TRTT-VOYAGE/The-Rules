@@ -332,6 +332,39 @@ Review links, commands, code examples and version-sensitive instructions before 
 
 **Blueprint evidence:** repository README, Wiki Home and Learning Paths. This PR documents the learning experience; it does not claim that every exercise has been executed.
 
+## Repository Blueprint — ABU TAHER Founder Profile
+
+**Repository:** [TRTT-VOYAGE/ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)  
+**Role:** Public founder identity, mission, ecosystem orientation and an explanation of governed collaboration.
+
+### Mission and visitor journey
+The profile introduces the TRTT Voyage founder identity and directs visitors to canonical public destinations. It should help visitors understand the mission, project network and authoritative sources without exposing private operational data.
+
+### Website-style navigation
+1. Founder introduction — approved public identity, mission and brand statement.
+2. TRTT Voyage — official public website and publishing destination.
+3. Sovereign AI OS — governance and orchestration architecture.
+4. Command Center — Owner-facing control and continuity workspace.
+5. Publishing and SaaS — independent product and publishing repositories.
+6. Learning Journey — public lessons, curated milestones and evidence.
+7. TheRules — Owner-authored principles and operating standards.
+8. Community links — verified official public channels only.
+
+### Governed collaboration journey
+Founder instruction → repository identity and permission check → scoped feature branch and PR → relevant tests → diff and read-back review → Owner approval → separately authorized release or deployment.
+
+### Content and privacy rules
+- Keep public biography and approved brand material separate from private records and credentials.
+- Do not expose private repository contents beyond references already approved for public use.
+- Do not describe intended automation as live without service-level evidence.
+- Keep external links accurate and label unverified destinations.
+- Preserve canonical Owner wording when making additive documentation changes.
+
+### Truth boundary
+The README documents a founder profile and ecosystem narrative. It does not independently verify every biographical claim, repository permission, live deployment or autonomous workflow. External destinations, responsive rendering and accessibility need separate checks.
+
+**Blueprint evidence:** current founder-profile README and its ecosystem/GitOps sections. No profile image, personal record or source implementation was modified.
+
 ## Standards & Governance
 
 | Area | What it covers |
