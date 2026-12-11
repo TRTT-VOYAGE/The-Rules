@@ -186,6 +186,7 @@ This is the complete navigation map for the material already preserved in this R
 <summary><strong>10 · Learning, skills, source files and preserved archive</strong></summary>
 
 - [All Files in This Repository](#-all-files-in-this-repository)
+- [README content reconciliation map](docs/README-CONTENT-RECONCILIATION.md)
 - [Anthropic Official Agent Skills](#-anthropic-official-agent-skills)
 - [Master Blueprint](docs/MASTER-BLUEPRINT.md)
 - [Ideas & Knowledge Archive](docs/IDEAS-AND-KNOWLEDGE-ARCHIVE.md)
