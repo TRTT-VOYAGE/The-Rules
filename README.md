@@ -2830,7 +2830,7 @@ On Android/Redmi, open the raw file in Chrome and use the browser menu to save/d
 
 > **Owner:** Abu Taher · **Repository:** `TRTT-VOYAGE/TheRules`
 > **Purpose:** A navigable, preservation-first index for the engineering and design knowledge archive.
-> **Status:** Portal/index prepared; source-material extraction and full classification remain in progress.
+> **Status:** Portal merged in [PR #108](https://github.com/TRTT-VOYAGE/TheRules/pull/108). Structural mapping and integrity work progressed through T-3 to T-8; physical migration of all source content remains incomplete.
 
 ## Source of truth
 
@@ -2838,7 +2838,7 @@ The original Owner blueprint and baseline remain preserved here:
 
 - [Pre-Portal Blueprint and T-0 Baseline](docs/archive/README-PRE-PORTAL-2026-12-10.md)
 
-This portal does not replace, rewrite, or delete that source. It gives the archive a stable entry point while future Triggers classify the existing material.
+This portal does not replace, rewrite, or delete that source. T-3 through T-8 add structural mapping and integrity evidence; bounded physical migration remains a separate, Owner-reviewed task.
 
 ## Archive operating rules
 
@@ -2857,16 +2857,16 @@ This portal does not replace, rewrite, or delete that source. It gives the archi
 
 | ID | System | Scope | Current status | Next archive action |
 |---|---|---|---|---|
-| 01 | Factory Architecture & Repository Passport | Repository roles, ownership, boundaries, dependencies, onboarding records | INVENTORIED — not yet extracted | Build a canonical repository passport template and reconcile existing repository maps |
-| 02 | Design System & Pattern Library | Brand tokens, UI patterns, navigation, responsive and accessible components | INVENTORIED — not yet extracted | Inventory design references and create a source-linked pattern index |
-| 03 | Engineering Standards | Approved stacks, folder conventions, coding patterns, API contracts and recipes | INVENTORIED — not yet extracted | Group standards by stack and identify conflicts without deleting source material |
-| 04 | Production & GitOps | Issue-to-PR lifecycle, branch strategy, automation, release and deployment gates | INVENTORIED — not yet extracted | Create one canonical lifecycle map and link supporting procedures |
-| 05 | Quality, Security & Compliance | Testing, accessibility, performance, threat model, privacy, licensing and dependencies | INVENTORIED — not yet extracted | Create a control/evidence matrix; retain legal source documents as authoritative |
-| 06 | SOP & Knowledge Library | Runbooks, troubleshooting, examples, decision records and change history | INVENTORIED — not yet extracted | Create a reusable SOP template and source-to-destination register |
-| 07 | Integration & Automation Factory | Approved integrations, triggers, data flows, service limits and free-first patterns | INVENTORIED — not yet extracted | Inventory integrations and record cost, permission, privacy and failure boundaries |
-| 08 | Evidence, Audit & Repository Passport Ledger | Repository state, tests, PRs, commits, deployment evidence and status vocabulary | INVENTORIED — not yet extracted | Define an evidence record with timestamp, source URL, exact result and status |
+| 01 | Factory Architecture & Repository Passport | Repository roles, ownership, boundaries, dependencies, onboarding records | HEADING-MAPPED — block migration pending | Continue block-level reconciliation; preserve repository passport evidence and provenance |
+| 02 | Design System & Pattern Library | Brand tokens, UI patterns, navigation, responsive and accessible components | HEADING-MAPPED — block migration pending | Continue block-level design-system mapping; validate responsive/accessibility evidence separately |
+| 03 | Engineering Standards | Approved stacks, folder conventions, coding patterns, API contracts and recipes | HEADING-MAPPED — block migration pending | Continue block-level standards reconciliation; record conflicts without deleting source material |
+| 04 | Production & GitOps | Issue-to-PR lifecycle, branch strategy, automation, release and deployment gates | HEADING-MAPPED — block migration pending | Continue block-level GitOps reconciliation; distinguish documented workflow from executed automation |
+| 05 | Quality, Security & Compliance | Testing, accessibility, performance, threat model, privacy, licensing and dependencies | HEADING-MAPPED — block migration pending | Continue block-level control mapping; retain legal source documents as authoritative |
+| 06 | SOP & Knowledge Library | Runbooks, troubleshooting, examples, decision records and change history | HEADING-MAPPED — block migration pending | Continue block-level SOP reconciliation and source-linked destination register |
+| 07 | Integration & Automation Factory | Approved integrations, triggers, data flows, service limits and free-first patterns | HEADING-MAPPED — block migration pending | Continue block-level integration mapping; verify cost, permission, privacy and failure boundaries |
+| 08 | Evidence, Audit & Repository Passport Ledger | Repository state, tests, PRs, commits, deployment evidence and status vocabulary | HEADING-MAPPED — block migration pending | Continue block-level evidence reconciliation; keep timestamps, source URLs and status evidence |
 
-**Status meaning:** INVENTORIED means the blueprint identifies the knowledge area. It does not mean the content has been extracted, consolidated, tested, or operationalized.
+**Status meaning:** HEADING-MAPPED means the T-4 crosswalk assigns the 92 source headings to first-pass Factory destinations and T-6 records section-level ownership. It does not mean every paragraph has been migrated, every system is operational, or the website has been tested.
 
 ## Preservation and reconciliation workflow
 
@@ -2887,7 +2887,7 @@ For each source section:
 | Date | Change | Evidence | Status |
 |---|---|---|---|
 | 2026-12-10 | T-0 baseline and eight-system catalog recorded in the preserved blueprint | [T-0 source](docs/archive/README-PRE-PORTAL-2026-12-10.md) | RECORDED — source document |
-| 2026-12-10 | Added this navigable archive portal without modifying the source blueprint | This pull request | PROPOSED — Owner review required |
+| 2026-12-10 | Added this navigable archive portal without modifying the source blueprint | [PR #108](https://github.com/TRTT-VOYAGE/TheRules/pull/108) | MERGED — 2026-12-10 |
 
 ## Readiness boundary
 
@@ -2895,9 +2895,9 @@ The 30-minute repository-readiness objective is a target, not a delivery guarant
 
 ## Next steps
 
-- [ ] Owner review and merge of the archive portal PR.
-- [ ] Inventory source headings and map them to the eight systems.
-- [ ] Create the source-to-destination reconciliation ledger.
+- [x] Owner review and merge of the archive portal PR — [PR #108](https://github.com/TRTT-VOYAGE/TheRules/pull/108).
+- [x] Inventory source headings and map them to the eight systems — [T-4 crosswalk](docs/archive/T-4-SECTION-CROSSWALK.md), 92 headings.
+- [x] Create the section-level source-to-destination ownership map — [T-6](docs/archive/T-6-CONTENT-OWNERSHIP-MAP.md).
 - [ ] Extract one bounded system per reviewed PR, preserving source history and unique content.
 - [ ] Run link, Markdown, and repository-specific checks after each change.
 - [ ] Publish completion status only when the mapping and verification evidence are available.
