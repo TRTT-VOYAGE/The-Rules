@@ -1,3 +1,92 @@
+<!-- TRTT STANDARD GITHUB LANDING PAGE : START -->
+<div align="center">
+
+<img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — TheRules" width="100%">
+
+# THE RULES · TRTT VOYAGE
+
+### Truth · Code · Respect · Love · Contribution
+
+**The public operating guide for the TRTT Voyage ecosystem.**
+
+[Start Here](#start-here) · [Projects](#featured-projects) · [Standards](#standards--governance) · [Repository Directory](#repository-directory) · [Community](#community) · [Full Archive](#preserved-documentation-archive)
+
+[GitHub Repository](https://github.com/TRTT-VOYAGE/TheRules) · [Wiki](https://github.com/TRTT-VOYAGE/TheRules/wiki) · [Issues](https://github.com/TRTT-VOYAGE/TheRules/issues) · [Discussions](https://github.com/TRTT-VOYAGE/TheRules/discussions)
+
+</div>
+
+---
+
+## Start Here
+
+Welcome to **TheRules**, the governance and documentation home for TRTT Voyage. This page is the front door: use the navigation below to find the project network, working standards, repository index and preserved source material.
+
+| I want to… | Go to |
+|---|---|
+| Understand the mission and operating principles | [The Vision](#the-vision) |
+| Explore products and platform responsibilities | [Featured Projects](#featured-projects) |
+| Read engineering, security and GitOps standards | [Standards & Governance](#standards--governance) |
+| Browse the 251-entry repository inventory | [Repository Directory](#repository-directory) |
+| Find social channels and support links | [Community](#community) |
+| Access original blueprints and historical material | [Preserved Documentation Archive](#preserved-documentation-archive) |
+
+## Featured Projects
+
+| Project | Purpose | Source |
+|---|---|---|
+| **DR-DK Sovereign AI OS** | AI orchestration, governed GitOps and automation vision | [Repository](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) |
+| **DR-DK SaaS** | SaaS product workspace and application experiments | [Repository](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) |
+| **Command Center** | Founder-facing command and coordination hub | [Repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) |
+| **GitHub SEO Spider Web** | Read-only public-site discovery and SEO evidence workflow | [Repository](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) |
+| **Publishing Website** | TRTT Voyage publishing website project | [Repository](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) |
+| **Ideas Godown** | Project ideas and source-reference warehouse | [Repository](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) |
+
+*These links identify project repositories; they do not claim that every project is deployed, audited or production-ready.*
+
+## Standards & Governance
+
+| Area | What it covers |
+|---|---|
+| **Founder & Agent Constitution** | Roles, authorization, owner approval and project boundaries |
+| **Engineering Standards** | Code quality, architecture, documentation and testing |
+| **GitOps & Change Management** | Branches, pull requests, review and release discipline |
+| **Security & Privacy** | Least privilege, secrets handling and responsible disclosure |
+| **Open-Source Respect** | License checks, attribution and upstream preservation |
+| **Truth & Quality Gates** | Evidence-based PASS / FAIL / NOT TESTED / BLOCKED reporting |
+| **Ethical Business** | Respectful treatment and honest business practices |
+
+Read the [full operating rules](#read-the-full-rules) and the [technology standard](#trtt-voyage-technology-standard--website-saa-erp-epm--crm).
+
+## Repository Directory
+
+<details>
+<summary><strong>Browse the complete repository menu — 251 recorded entries</strong></summary>
+
+The complete inventory is organized into expandable alphabetical menus. It records **247 public entries and 4 private placeholders** in the dated 08 Dec 2026 snapshot. The count is not a live account total and does not imply that every repository has been audited.
+
+[Open the full 251-repository directory](#complete-trtt-voyage-repository-directory--251-repositories)
+
+</details>
+
+## Community
+
+- [Official WhatsApp Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M)
+- [Telegram](https://t.me/trttnews24bd)
+- [LinkedIn](https://www.linkedin.com/in/trttvoyage787950/)
+- [Facebook](https://www.facebook.com/profile.php?id=61595319351601)
+- [Pinterest](https://pin.it/7DnLyFrIa)
+- [CodePen](https://codepen.io/Abu-Taher-the-styleful)
+- [Website](https://trttvoyage.com)
+
+## Preserved Documentation Archive
+
+The original README material, master blueprint, Wiki copy, repository inventory, historical records and source links are retained below. This archive is intentionally preserved; use the navigation above for the curated landing-page experience.
+
+<details>
+<summary><strong>Open the complete preserved README and documentation archive</strong></summary>
+
+<!-- TRTT STANDARD GITHUB LANDING PAGE : END -->
+
 ### **How to Train an AI Agent to Become a Proper Agent**
 
 **Operating Constitution:** “I created these Rules to govern how ChatGPT works. Instead of repeatedly prompting it, I will provide the link to the Rules.”
@@ -3690,3 +3779,6 @@ We never take credit for work that is not ours.
 **Business will happen. No cheating!**
 
 <!-- TRTT-WIKI-HOME-COPY:END -->
+
+
+</details>
