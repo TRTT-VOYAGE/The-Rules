@@ -2462,11 +2462,11 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 
 ## 🗂️ Complete TRTT Voyage Repository Directory — 253 Repositories
 
-This directory is generated from the repository inventory snapshot dated **08 Dec 2026** and contains **253 repository records: 249 public and 4 private**. The canonical GitHub repository name and URL are used for each entry. Private entries are linked for the Owner's authenticated access and are not publicly readable.
+This directory was reconciled on **11 Dec 2026** against the connected GitHub repository listing and the Owner-designated portfolio scope. It represents **253 portfolio entries: 249 public repository links and 4 private entries**. The two customer repositories excluded by the Owner are intentionally omitted. Private entries are represented by placeholders; their names and URLs are withheld from this public README.
 
 > **Purpose:** This is the repository reference map for the Founder, DR-DK SOVEREIGN AI OS and any AI assistant operating under these Rules. Before changing a repository, resolve its exact identity, inspect its current state, confirm authorization and scope, and record evidence. A directory entry does not mean the repository has been audited, approved for reuse, secure, healthy, deployed or production-ready.
 
-> **Truth boundary:** The 251 figure describes this dated inventory snapshot. Reconcile against GitHub before treating it as a current live account total. Public/private labels reflect the inventory snapshot and may change.
+> **Truth boundary:** This 253-entry index is an Owner-scoped portfolio reference, not a claim that the connected GitHub organization contains only 253 repositories. The live organization listing returned 255 repositories; two customer repositories are excluded from this portfolio index. Visibility and access can change, so verify them before taking action.
 
 <details open>
 <summary><strong>Browse all 253 repositories · 249 public · 4 private</strong></summary>
