@@ -13,7 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>{children}<footer className="site-copyright">© 2027 TRTT Voyage · Original TRTT Voyage materials only.</footer></body>
     </html>
   );
 }
