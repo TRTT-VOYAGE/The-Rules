@@ -2427,7 +2427,7 @@ A platform is **NOT CONNECTED** until permissions, configuration, integration te
 
 <img src="assets/governance/publishing-owner-governance.svg" alt="TRTT Voyage publishing workflow, coverage lanes, private diary safeguards and six Owner governance rules" width="100%">
 
-<details>
+<details open>
 <summary>Read the publishing and governance rules as text</summary>
 
 ### Publishing workflow
