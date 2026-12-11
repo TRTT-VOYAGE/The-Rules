@@ -1,6 +1,8 @@
 <!-- TRTT STANDARD GITHUB LANDING PAGE : START -->
 <div align="center">
 
+<img src="Ashes%20king%202027%20github%20target.jpg" alt="Ashes King 2027 — TRTT Voyage portfolio vision and target" width="100%">
+
 <img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — TheRules" width="100%">
 
 # THE RULES · TRTT VOYAGE
@@ -208,6 +210,9 @@ This is the complete navigation map for the material already preserved in this R
 
 ## Repository Blueprint — TheRules Constitution & Master Portal
 
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
+
 **Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
 **Role:** Owner-authored constitution, operating standards, repository directory, evidence rules and preserved project archive.
 
@@ -239,6 +244,9 @@ Markdown structure, links, archive preservation, policy consistency and navigati
 **Blueprint evidence:** based on the current README structure and linked portfolio/governance sections. This addition documents the repository; it does not change policy enforcement or repository settings.
 
 ## Repository Blueprint — DR-DK SaaS NEW Product Platform
+
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
 
 **Repository:** [TRTT-VOYAGE/DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
 **Role:** Product workspace for browser-based utilities, product discovery and staged SaaS candidates.
@@ -274,6 +282,9 @@ The documented portfolio sequence moves from catalogue integrity and opportunity
 
 ## Repository Blueprint — DK Ideas Godown Research Warehouse
 
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
+
 **Repository:** [TRTT-VOYAGE/DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN)
 **Visibility:** Private. This public blueprint describes purpose and governance only; it does not disclose warehouse contents.
 
@@ -306,6 +317,9 @@ The README establishes the warehouse's intended role and governance boundary. It
 
 ## Repository Blueprint — TRTT Voyage Learning Journey
 
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
+
 **Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 **Role:** Public learning journal, curated project history, practical learning paths and product discovery documentation.
 
@@ -334,6 +348,9 @@ Review links, commands, code examples and version-sensitive instructions before 
 **Blueprint evidence:** repository README, Wiki Home and Learning Paths. This PR documents the learning experience; it does not claim that every exercise has been executed.
 
 ## Repository Blueprint — ABU TAHER Founder Profile
+
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
 
 **Repository:** [TRTT-VOYAGE/ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)
 **Role:** Public founder identity, mission, ecosystem orientation and an explanation of governed collaboration.
@@ -368,6 +385,9 @@ The README documents a founder profile and ecosystem narrative. It does not inde
 
 ## Repository Blueprint — Diamond King Private Vault
 
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
+
 **Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT)
 **Visibility:** Private. This section documents only its high-level role and does not expose vault contents.
 
@@ -398,6 +418,9 @@ The repository README describes an Owner-led private continuity role. It does no
 **Blueprint evidence:** private repository root README only. No private notes, records, credentials, file inventory or vault content is reproduced.
 
 ## Repository Blueprint — TRTT Voyage Backup and Recovery
+
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
 
 **Repository:** [TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP)
 **Visibility:** Private. This blueprint documents recovery governance, not backup contents.
@@ -432,6 +455,9 @@ The existence of a backup file does not prove integrity or restore readiness. Br
 
 ## Repository Blueprint — TRTT-Python-100
 
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
+
 **Repository:** [TRTT-VOYAGE/TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)
 **Role:** Small, tested, reusable Python engineering examples and a practical learning path.
 
@@ -462,6 +488,9 @@ The README documents a small standard-library foundation and CI intent. A succes
 **Blueprint evidence:** repository README and CONTRIBUTING.md. Runtime tests were not run as part of this documentation change.
 
 ## Repository Blueprint — TRTTVOYAGE Main Ecosystem Hub
+
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
 
 **Repository:** [TRTT-VOYAGE/TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE)
 **Role:** Proposed central public entry point and navigation hub for the TRTT Voyage ecosystem.
@@ -500,6 +529,9 @@ The README describes the Hub plan and target route architecture. Production Hub 
 
 ## Repository Blueprint — Private Algorithm Free Utility Hub
 
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
+
 **Repository:** [TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub)
 **Role:** Bangladesh-first, mobile-first utility experience with a Bangla-first and English-ready product direction.
 
@@ -533,6 +565,9 @@ The README and roadmap identify calculator/converter source features and a PWA i
 
 **Blueprint evidence:** repository README, Product Roadmap and Privacy & Trust policy. This is documentation only; no tool behavior, payment system or deployment is changed.
 ## Diamond King Command Center — Full Repository Blueprint
+
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
 
 **Portfolio project:** [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
 
@@ -617,6 +652,9 @@ Templates should make routine work repeatable without turning placeholders into 
 
 ### 9. Delivery status and evidence contract
 ## DR-DK SOVEREIGN AI OS — Full Repository Blueprint
+
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
 
 **Portfolio project:** [TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
 
@@ -792,6 +830,9 @@ Do not infer that a connected service is live from a badge, README link, workflo
 - [Owner-directed worker execution rules](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/docs/OWNER-DIRECTED-WORKER-EXECUTION-RULES.md)
 ## TRTT Voyage Publishing Website — Full Repository Blueprint
 
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
+
 **Portfolio project:** [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
 
 > **Blueprint basis:** the repository's current README and documented source layout, inspected for this change. This is a navigational architecture blueprint, not a claim that every integration or production workflow is currently operational.
@@ -899,6 +940,9 @@ Use `PASS`, `FAIL`, `NOT TESTED`, `NOT VERIFIED`, `BLOCKED` and `WAITING FOR OWN
 - [AGENTS.md](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/AGENTS.md)
 - [TheRules — canonical governance](https://github.com/TRTT-VOYAGE/TheRules)
 ## GitHub SEO Spider Web — Complete Repository Blueprint
+
+> **2027 portfolio target:** Treat 2027 as the forward-looking year for this repository's website identity, visible current-year presentation, roadmap and design direction. This is a blueprint target only—not evidence of implementation, deployment or production readiness. Preserve genuine historical dates and records unchanged.
+
 
 **Portfolio project:** [TRTT-VOYAGE/GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-)
 
