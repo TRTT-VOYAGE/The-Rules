@@ -7,6 +7,8 @@
 
 # THE RULES · TRTT VOYAGE
 
+## HOW TO TRAIN STUPID CHATGPT-6
+
 ### Truth · Code · Respect · Love · Contribution
 
 **The public operating guide for the TRTT Voyage ecosystem.**
