@@ -2,6 +2,8 @@
 
 <img src="How%20to%20train%20chatgpt6.jpeg" alt="How to train ChatGPT-6" width="100%">
 
+<img src="Warnning%20for%20stupid%20chatgpt6.jpeg" alt="Warning for ChatGPT-6" width="100%">
+
 </div>
 
 <!-- TRTT STANDARD GITHUB LANDING PAGE : START -->
