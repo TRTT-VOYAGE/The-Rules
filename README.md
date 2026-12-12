@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="How%20to%20train%20chatgpt6.jpeg" alt="How to train ChatGPT-6" width="100%">
+
+</div>
+
 <!-- TRTT STANDARD GITHUB LANDING PAGE : START -->
 <div align="center">
 
