@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/Dont%20Belive%20chatgpt6.jpg" alt="Dont Believe ChatGPT-6 — Owner training photo" width="100%">
+
 <img src="How%20to%20train%20chatgpt6.jpeg" alt="How to train ChatGPT-6" width="100%">
 
 <img src="Warnning%20for%20stupid%20chatgpt6.jpeg" alt="Warning for ChatGPT-6" width="100%">
